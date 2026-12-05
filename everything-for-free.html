@@ -111,6 +111,10 @@ bdi{unicode-bidi:isolate}
 .cat-list .cf{flex:1;min-width:0;display:flex;justify-content:space-between;align-items:baseline;width:100%;padding:5px 12px;border-radius:6px;font-size:14px;text-align:start}
 .cat-list .cf:hover{background:var(--tint)}
 .cat-list .cf[aria-pressed="true"]{background:var(--accent-bg);color:var(--accent);font-weight:500}
+.cat-list .cat-sec{padding:12px 12px 2px;font-size:12px;font-weight:600;color:var(--ink-3)}
+.topic-sec{font-size:13px;font-weight:600;color:var(--ink-2);margin:18px 20px 2px}
+.signup .sgn-body{padding:16px 20px 20px}
+.signup .sgn-body .small{display:block;margin-top:12px;color:var(--ink-3)}
 .cat-list span{color:var(--ink-3);font-size:12px}
 
 .rail .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 0 6px;margin-bottom:16px}
@@ -551,6 +555,14 @@ const RAW = [["100milionseek","https://100milionseek.top","۱۰۰ میلیون �
 const PROFILES = [["axtrivc","site","axtrivc.com","","axtrivc.com","https://axtrivc.com","روزنامه روزانه چینی آفرهای رایگان؛ شماره ۴ دسامبر ۱۶۴ آیتم داشت؛ روزنامه روزانه چینی 白嫖日报 با هر روز حدود ۲۹ مورد تازه از VPS و GPU و کردیت AI و دامین"],["bodhieco","x","@bodhieco","bodhieco","x.com","https://x.com/bodhieco/status/2129117320224153641",""],["aiclub_id","telegram","@aiclub_id","aiclub_id","t.me","https://t.me/aiclub_id","کانال اندونزیایی «AI Gratis»؛ هر روز ابزار و اعتبار رایگان می‌گذارد؛ سایت aiclub.ai.id با ۵۰۰+ ابزار رایگان؛ کامیونیتی اندونزیایی AI رایگان با ابزار و اعتبار رایگان هر روز و وب و ساب‌دامین رایگان"],["lowendtalk_new","telegram","@lowendtalk_new","lowendtalk_new","t.me","https://t.me/lowendtalk_new","بهترین منبع پیشنهادهای VPS و هاست و قرعه‌کشی در تلگرام"],["bansos","site","bansos.dev","","bansos.dev","https://bansos.dev","جمع‌کننده اندونزیایی «Bansos Developer & AI»؛ لیست زنده ده‌ها کردیت و API رایگان با لینک «Lihat Cara Klaim»"],["linuxdo","site","linux.do","","linux.do","https://linux.do","مهم‌ترین مرکز API رایگان چینی؛ بخش 福利羊毛 با تاپیک‌های نوامبر تا دسامبر ۲۰۲۶"],["freellmapi","site","freellmapi.link","","freellmapi.link","https://freellmapi.link/new","تازه‌های روزانه گیت‌وی FreeLLMAPI"],["taofai","site","taofai.com","","taofai.com","https://taofai.com","سایت جمع‌کننده با ۳۵۷ منبع تاییدشده و خبرهای روزانه آفرهای رایگان؛ مجموعه دائمی پلن‌های رایگان"],["aifree","site","aifree.dev","","aifree.dev","https://aifree.dev",""],["perq","site","perq.sh","","perq.sh","https://perq.sh","ردیاب زنده کردیت‌ها و پروموهای تازه"],["alstack","telegram","@alstack","alstack","t.me","https://t.me/alstack","کانال روسی شکار ابوز سرویس‌های AI پولی؛ کلید و کردیت و پروموکد رایگان هر روز"],["schpd","telegram","@schpd","schpd","t.me","https://t.me/schpd","تریال‌های رایگان فرودگاه چینی مثل ۵۰ گیگ در ۳۰ روز و ۱۲۸ گیگ در ۱۵ روز، هر روز"],["go4sharing","telegram","@go4sharing","go4sharing","t.me","https://t.me/go4sharing","فهرست روزانه ده‌ها فرودگاه رایگان با کد سفید و اشتراک دائمی تست‌شده؛ مثلاً ۵۰۰ گیگ در ماه"],["silasthorne25","x","@SilasThorne25","SilasThorne25","x.com","https://x.com/SilasThorne25/status/2129062763150573968",""],["aipromonow","site","aipromonow.com","","aipromonow.com","https://aipromonow.com","ردیاب روزانه پروموها و کردیت‌ها"],["tokenmost","site","tokenmost.com","","tokenmost.com","https://tokenmost.com/en.html","ردیاب روزانه آفرها؛ تایید ۵ دسامبر"]]; // [شناسه، نوع، نام، کاربر، دامنه، لینک، درباره]
 const NOTE = "گردآوری ۴ تا ۵ دسامبر ۲۰۲۶ — تایید شده در ۵ دسامبر ۲۰۲۶. تیرهای رایگان هفتگی عوض می‌شوند؛ قبل از ساختن چیزی روی سایت خودش دوباره چک کن. رله‌های چینی ترافیک را می‌بینند — داده حساس نفرست. کد ورود تلگرام را به هیچ ربات نده.";
 const EXPIRED = CATS.indexOf('منقضی‌شده');
+const CAT_GROUPS = [
+  {t:'هوش مصنوعی', cats:['API و مدل AI']},
+  {t:'هاست و دامنه', cats:['VPS و هاستینگ', 'دامین']},
+  {t:'ابزار و آموزش', cats:['ابزار اوپن‌سورس', 'دوره و گواهی']},
+  {t:'شبکه و رسانه', cats:['VPN و پروکسی', 'موزیک و عکس و ویدیو']},
+  {t:'جامعه', cats:['کانال‌های تلگرام', 'اکانت‌های شکارچی', 'ردیاب‌ها']},
+  {t:'بایگانی', cats:['منقضی‌شده']},
+].map(g => ({t:g.t, cats:g.cats.map(c => CATS.indexOf(c)).filter(i => i >= 0)}));
 const ST_KEYS = ['ok', 'uns', 'rej'];
 const ST_LABEL = {ok:'تاییدشده', uns:'مطمئن نیستیم', rej:'رد شده', new:'بررسی‌نشده'};
 const KIND_LABEL = {site:'سایت', telegram:'کانال تلگرام', x:'حساب X'};
@@ -577,7 +589,7 @@ const KEY = 'eff:v1', IMGK = 'eff:img:', LOGO_KEY = 'eff:logos', THEME_KEY = 'ef
 let storageOK = true;
 function uid(p){ return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
 function newAccount(){ return {id:uid('a'), name:'مهمان', handle:'user' + Math.floor(1000 + Math.random() * 9000), bio:'', joined:new Date().toISOString().slice(0, 10)}; }
-function blank(){ const m = newAccount(); return {v:1, accounts:[m], current:m.id, posts:[], likes:{}, saves:{}, comments:{}, reports:{}, views:{}, follows:{}, topics:{}}; }
+function blank(){ return {v:1, accounts:[], current:null, posts:[], likes:{}, saves:{}, comments:{}, reports:{}, views:{}, follows:{}, topics:{}}; }
 function lsGet(k){ try { return localStorage.getItem(k); } catch (e) { storageOK = false; return null; } }
 function load(){
   let raw = lsGet(KEY);
@@ -713,6 +725,8 @@ document.addEventListener('error', e => { const im = e.target; if (im.classList 
 
 /* ---------- حساب‌ها ---------- */
 function me(){ return S.accounts.find(a => a.id === S.current); }
+function isGuest(a){ return a && a.name === 'مهمان' && /^user\d{4}$/.test(a.handle); }
+function needsAccount(){ const m = me(); return !m || isGuest(m); }
 function account(id){ return id === 'sys' ? SYSTEM : (SOURCE_BY_ID.get(id) || S.accounts.find(a => a.id === id) || {id, name:'حساب حذف‌شده', handle:'deleted', joined:'2026-12-05'}); }
 function byHandle(h){ h = String(h).toLowerCase(); if (h === SYSTEM.handle) return SYSTEM; return SOURCES.find(s => s.handle.toLowerCase() === h) || S.accounts.find(a => a.handle.toLowerCase() === h); }
 function avatar(a, size = ''){
@@ -901,8 +915,9 @@ function renderChrome(){
   posts.forEach(p => { counts[p.cat]++; stc[status(p).k]++; });
   $('#chips').innerHTML = [`<button class="chip" data-act="cat" data-cat="-1" aria-pressed="${F.cat < 0}">همه</button>`]
     .concat(CATS.map((c, i) => `<button class="chip" data-act="cat" data-cat="${i}" aria-pressed="${F.cat === i}">${esc(c)}</button>`)).join('');
-  $('#catList').innerHTML = [`<li><button class="cf" data-act="cat" data-cat="-1" aria-pressed="${F.cat < 0}">همه <span>${fa(posts.length)}</span></button><span style="width:28px"></span></li>`]
-    .concat(CATS.map((c, i) => `<li><button class="cf" data-act="cat" data-cat="${i}" aria-pressed="${F.cat === i}">${esc(c)} <span>${fa(counts[i])}</span></button>${i === EXPIRED ? '<span style="width:28px"></span>' : `<button class="tf${followsTopic(i) ? ' on' : ''}" data-act="topic" data-cat="${i}" aria-pressed="${followsTopic(i)}" title="${followsTopic(i) ? 'دنبال می‌کنی؛ برای لغو بزن' : 'دنبال کردن این موضوع'}" aria-label="دنبال کردن ${esc(c)}">${icon(followsTopic(i) ? 'check' : 'plus')}</button>`}</li>`)).join('');
+  const catLi = i => `<li><button class="cf" data-act="cat" data-cat="${i}" aria-pressed="${F.cat === i}">${esc(CATS[i])} <span>${fa(counts[i])}</span></button>${i === EXPIRED ? '<span style="width:28px"></span>' : `<button class="tf${followsTopic(i) ? ' on' : ''}" data-act="topic" data-cat="${i}" aria-pressed="${followsTopic(i)}" title="${followsTopic(i) ? 'دنبال می‌کنی؛ برای لغو بزن' : 'دنبال کردن این موضوع'}" aria-label="دنبال کردن ${esc(CATS[i])}">${icon(followsTopic(i) ? 'check' : 'plus')}</button>`}</li>`;
+  $('#catList').innerHTML = `<li><button class="cf" data-act="cat" data-cat="-1" aria-pressed="${F.cat < 0}">همه <span>${fa(posts.length)}</span></button><span style="width:28px"></span></li>`
+    + CAT_GROUPS.map(g => `<li class="cat-sec"><span>${esc(g.t)}</span></li>` + g.cats.map(catLi).join('')).join('');
   $('#legend').innerHTML = ['ok', 'uns', 'rej', 'new'].filter(k => k !== 'new' || stc.new).map(k =>
     `<button data-act="st" data-v="${k}" aria-pressed="${F.st === k}"><span class="stamp ${k}" style="transform:none">${k === 'ok' ? icon('check') + 'تایید' : k === 'uns' ? icon('question') + 'مطمئن نیستیم' : k === 'rej' ? icon('x') + 'رد شده' : 'بررسی‌نشده'}</span><span class="n">${fa(stc[k])}</span></button>`).join('');
   const rk = ranking();
@@ -1030,7 +1045,8 @@ function topicRow(i){
 }
 function renderTopics(view){
   view.innerHTML = barHTML('موضوع‌ها', fa(myTopics().length) + ' دنبال‌شده') +
-    '<p class="note-line">پست‌های موضوع‌هایی که دنبال کنی در «دنبال‌شده‌ها» می‌آیند.</p>' + TOPICS.map(topicRow).join('');
+    '<p class="note-line">پست‌های موضوع‌هایی که دنبال کنی در «دنبال‌شده‌ها» می‌آیند.</p>' +
+    CAT_GROUPS.map(g => `<h3 class="topic-sec">${esc(g.t)}</h3>` + g.cats.map(topicRow).join('')).join('');
 }
 function renderTop(view){
   const rk = ranking();
@@ -1061,6 +1077,7 @@ function parseRoute(){
 }
 function setNav(n){ $$('[data-nav]').forEach(a => a.dataset.nav === n ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); }
 function render(){
+  if (needsAccount()) { showSignup(); return; }
   const r = parseRoute(), feed = $('#viewFeed'), other = $('#viewOther');
   const wasFeed = curRoute.name === 'feed' && !feed.hidden;
   if (wasFeed && r.name !== 'feed') feedScroll = window.scrollY;
@@ -1248,7 +1265,7 @@ document.addEventListener('submit', e => {
 /* ---------- ساخت پست ---------- */
 let pendingImg = null, pvHost = null;
 const POST_CATS = CATS.map((c, i) => i).filter(i => i !== EXPIRED);
-$('#fCat').innerHTML = '<option value="">انتخاب کن</option>' + POST_CATS.map(i => `<option value="${i}">${esc(CATS[i])}</option>`).join('');
+$('#fCat').innerHTML = '<option value="">انتخاب کن</option>' + CAT_GROUPS.map(g => { const opts = g.cats.filter(i => POST_CATS.includes(i)); return opts.length ? `<optgroup label="${esc(g.t)}">` + opts.map(i => `<option value="${i}">${esc(CATS[i])}</option>`).join('') + '</optgroup>' : ''; }).join('');
 function normalizeUrl(raw){
   let s = String(raw || '').trim();
   if (!s || /\s/.test(s)) return null;
@@ -1384,6 +1401,41 @@ $('#prfForm').addEventListener('submit', e => {
   toast('ذخیره شد');
 });
 
+/* ---------- ساخت اکانت اجباری ---------- */
+function showSignup(){
+  const feed = $('#viewFeed'), other = $('#viewOther');
+  feed.hidden = true; other.hidden = false;
+  setNav('');
+  other.innerHTML = `<section class="panel signup"><div class="bar"><h1 style="flex:1">ساخت اکانت<small>برای ورود به فید</small></h1></div><div class="sgn-body">`
+    + `<p class="note-line">برای دیدن پست‌ها و انتشار در فید، اول یک اکانت بساز. نام و شناسه‌ات زیر پست‌ها و کامنت‌هایت دیده می‌شود.</p>`
+    + `<form id="sgnForm" novalidate>`
+    + `<div class="field" data-f="name"><label for="sgnName">نام نمایشی <span class="req">*</span></label><input id="sgnName" type="text" maxlength="40" autocomplete="off" placeholder="مثلاً: علی"><p class="err"></p></div>`
+    + `<div class="field" data-f="handle"><label for="sgnHandle">نام کاربری <span class="req">*</span></label><input id="sgnHandle" type="text" maxlength="15" dir="ltr" autocomplete="off" placeholder="username"><p class="help"><span>فقط حرف انگلیسی، عدد یا _، بین ۳ تا ۱۵ نویسه</span></p><p class="err"></p></div>`
+    + `<div class="field" data-f="bio"><label for="sgnBio">درباره (اختیاری)</label><input id="sgnBio" type="text" maxlength="120" autocomplete="off" placeholder="یک جمله درباره خودت"></div>`
+    + `<button class="btn btn-primary" type="submit">ساخت اکانت و ورود به فید</button></form>`
+    + `<p class="small">اکانت روی همین مرورگر ذخیره می‌شود؛ اگر حافظهٔ مرورگر پاک شود، اکانت هم پاک می‌شود.</p>`
+    + `</div></section>`;
+  document.title = 'ساخت اکانت — Everything for Free';
+  window.scrollTo(0, 0);
+  $('#sgnName').focus();
+  $('#sgnForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const form = e.target; clearErrs(form);
+    const name = $('#sgnName').value.trim(), handle = $('#sgnHandle').value.trim().replace(/^@/, ''), bio = $('#sgnBio').value.trim();
+    let ok = true;
+    if (!name) { fieldErr(form, 'name', 'نام خالی نباشد.'); ok = false; }
+    if (!/^[A-Za-z0-9_]{3,15}$/.test(handle)) { fieldErr(form, 'handle', 'فقط حرف انگلیسی، عدد یا _، بین ۳ تا ۱۵ نویسه.'); ok = false; }
+    else { const o = byHandle(handle), m0 = me(); if ((o && (!m0 || o.id !== m0.id)) || handle.toLowerCase() === 'deleted') { fieldErr(form, 'handle', 'این شناسه گرفته شده.'); ok = false; } }
+    if (!ok) return;
+    const m = me();
+    if (m) Object.assign(m, {name, handle, bio});
+    else { const a = {id:uid('a'), name, handle, bio, joined:new Date().toISOString().slice(0, 10)}; S.accounts.push(a); S.current = a.id; }
+    if (!save()) return;
+    toast('خوش آمدی ' + name);
+    render();
+  });
+}
+
 /* ---------- پیام کوتاه ---------- */
 let tT;
 function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tT); tT = setTimeout(() => t.classList.remove('show'), 2400); }
@@ -1397,7 +1449,7 @@ try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ev =
 /* ---------- شروع ---------- */
 hydrateIcons();
 applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-$('#foot').innerHTML = 'داده‌ها: ۴ و ۵ دسامبر ۲۰۲۶. لایک، کامنت، گزارش و پست‌ها روی همین مرورگر ذخیره می‌شوند. <a href="index.html">درباره Everything for Free</a>';
+$('#foot').innerHTML = 'داده‌ها: ۴ و ۵ دسامبر ۲۰۲۶. اکانت، لایک، کامنت، گزارش و پست‌ها روی همین مرورگر ذخیره می‌شوند. <a href="index.html">درباره Everything for Free</a>';
 if (!storageOK) toast('حافظه مرورگر در دسترس نیست؛ تغییرها ذخیره نمی‌شوند.');
 save();
 { const r0 = parseRoute(); F.src = r0.src || 'all'; F.page = r0.page || 1; }
