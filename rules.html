@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>قوانین و حریم خصوصی — Everything for Free</title>
+<meta name="description" content="قوانین انتشار پست در Everything for Free و توضیح سادهٔ اینکه چه داده‌ای کجا ذخیره می‌شود.">
+<meta name="theme-color" content="#F3F0E8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/svg+xml" href="/logo/eff-logo.svg">
+<link rel="canonical" href="https://everything4free.dpdns.org/rules.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://everything4free.dpdns.org/rules.html">
+<meta property="og:title" content="قوانین و حریم خصوصی — Everything for Free">
+<meta property="og:description" content="قوانین انتشار پست در Everything for Free و توضیح سادهٔ اینکه چه داده‌ای کجا ذخیره می‌شود.">
+<meta property="og:image" content="https://everything4free.dpdns.org/logo/eff-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('eff:theme');if(t!=='dark'&&t!=='light')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=t}catch(e){document.documentElement.dataset.theme='light'}</script>
+<style>
+/*
+  صفحهٔ مستقل قوانین و حریم خصوصی (فایل استاتیک؛ به build.py ربطی ندارد).
+  سبک بصری از لندینگ گرفته شده (src/landing-template.html):
+  فونت وزیرمتن، رنگ‌های کاغذی/شنگرفی، حالت تیره. بدون وابستگی خارجی:
+  هیچ فونت یا اسکریپتی از بیرون لود نمی‌شود؛ اگر وزیرمتن نصب نباشد،
+  فونت سیستمی جایگزین می‌شود.
+*/
+:root{
+  --paper:#F3F0E8; --surface:#FBFAF7; --raise:#FFFFFF; --tint:#ECE7DB; --line:#DCD6C8; --line-2:#CFC8B8;
+  --ink:#1D1C1A; --ink-2:#5E5A52; --ink-3:#6F6A60;
+  --accent:#C2410C; --accent-2:#9A3412; --on-accent:#FFFFFF; --accent-bg:#F6E6DA;
+  --warn-bg:#F5E9CC; --warn-ink:#6E4B00; --warn-line:#C79A2E;
+  --shadow:0 1px 0 rgba(29,28,26,.04),0 12px 34px -12px rgba(29,28,26,.22);
+  --font:"Vazirmatn",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;
+  color-scheme:light;
+}
+[data-theme="dark"]{
+  --paper:#121211; --surface:#1A1917; --raise:#211F1C; --tint:#272521; --line:#2F2C28; --line-2:#3B3833;
+  --ink:#EDE9E1; --ink-2:#A8A296; --ink-3:#8C867B;
+  --accent:#F07A43; --accent-2:#F5955F; --on-accent:#17120F; --accent-bg:#3A2418;
+  --warn-bg:#2A2416; --warn-ink:#E6C77E; --warn-line:#8A6A1F;
+  --shadow:0 0 0 1px var(--line),0 14px 34px -14px rgba(0,0,0,.7);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{font-family:var(--font);background:var(--paper);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-size:16px;line-height:1.9}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2{margin:0;line-height:1.4}
+p,ul{margin:0}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.top{border-bottom:1px solid var(--line);background:var(--surface)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{font-weight:700;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.top nav{margin-inline-start:auto;display:flex;gap:4px}
+.top nav a{padding:6px 13px;border-radius:999px;font-size:15px;color:var(--ink-2)}
+.top nav a:hover{color:var(--ink);background:var(--tint);text-decoration:none}
+main{padding:44px 0 64px}
+h1{font-size:clamp(26px,4.5vw,36px);font-weight:800;margin-bottom:8px}
+.lead{color:var(--ink-2);margin-bottom:32px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:24px 26px;margin-bottom:20px}
+.card h2{font-size:20px;margin-bottom:14px}
+.card h2::before{content:"";display:inline-block;width:18px;height:2px;background:var(--accent);border-radius:2px;vertical-align:middle;margin-inline-end:8px}
+.card ul{list-style:none;padding:0;display:grid;gap:12px}
+.card li{display:flex;gap:10px}
+.card li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-top:.85em}
+.card li b{font-weight:700}
+.card li span{display:block;color:var(--ink-2);font-size:15px}
+.note{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn-ink);border-radius:12px;padding:14px 18px;font-size:15px;margin-bottom:20px}
+footer{border-top:1px solid var(--line);padding:26px 0 34px;color:var(--ink-3);font-size:14px}
+footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer nav a{color:var(--ink-3)}
+footer nav a:hover{color:var(--ink)}
+@media (max-width:560px){ .card{padding:20px} main{padding-top:32px} }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/">Everything for Free</a>
+    <nav aria-label="پیوندها">
+      <a href="/everything-for-free.html">فید</a>
+      <a href="/">معرفی</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <h1>قوانین و حریم خصوصی</h1>
+    <p class="lead">اینجا قرار است همه بدانند چه چیزی را می‌شود پست کرد، چه چیزی را نه، و داده‌هایشان کجا می‌رود. کوتاه و بدون زبان حقوقی نوشته شده است.</p>
+
+    <section class="card" aria-labelledby="rules-title">
+      <h2 id="rules-title">قوانین انتشار پست</h2>
+      <ul>
+        <li><div><b>نسخهٔ کرک‌شده ممنوع است.</b><span>نرم‌افزار، بازی یا سرویسی که کرک شده یا لایسنس آن دور زده شده، پست نمی‌شود.</span></div></li>
+        <li><div><b>اکانت اشتراکی دزدی ممنوع است.</b><span>اکانت‌هایی که بدون اجازهٔ صاحبشان به اشتراک گذاشته شده‌اند، پست نمی‌شوند.</span></div></li>
+        <li><div><b>لینک دعوت و رفرال پنهان ممنوع است.</b><span>اگر لینک، رفرال یا دعوت‌نامه است، باید آشکارا گفته شود؛ لینک پنهان در متن یا پشت کوتاه‌کننده، حذف می‌شود.</span></div></li>
+        <li><div><b>«رایگان» در برابر اطلاعات حساس، ممنوع است.</b><span>هر چیزی که برای رایگان بودن، اطلاعات حساس کاربر (رمز، کد، مدارک، دسترسی به اکانت) را می‌خواهد، پست نمی‌شود.</span></div></li>
+        <li><div><b>دقیق بنویس چه چیزی رایگان است و شرطش چیست.</b><span>در پست مشخص کن دقیقاً چه چیزی رایگان است، تا کی، و چه شرطی دارد (مثلاً ثبت‌نام، محدودیت حجم، فقط برای کشور خاص). وعدهٔ کلیِ «کاملاً رایگان» بدون توضیح شرط، کافی نیست.</span></div></li>
+        <li><div><b>لینک مرده را گزارش کن، پست نکن.</b><span>اگر لینکی کار نمی‌کند، آن را به‌عنوان پست جدید منتشر نکن؛ با گزارش خرابی، بررسی و اصلاح می‌شود تا فید پر از لینک مرده نشود.</span></div></li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">حریم خصوصی — دادهٔ تو کجا می‌رود؟</h2>
+      <ul>
+        <li><div><b>اکانت تو روی سرور ماست.</b><span>نام نمایشی، هندل و رمز عبور (فقط به‌صورت هش‌شده، نه خود رمز) در دیتابیس سرور سایت ذخیره می‌شود. رمز عبور تو را هیچ‌کس — حتی ما — نمی‌تواند بخواند. برای ماندن در حساب، یک کوکی نشست (HttpOnly) در مرورگرت گذاشته می‌شود.</span></div></li>
+        <li><div><b>پست‌ها، لایک‌ها، کامنت‌ها، ذخیره‌ها، گزارش‌ها، دنبال‌کردن‌ها و بازدیدها هنوز روی سرور نیستند.</b><span>در وضعیت فعلی، این‌ها فقط در مرورگر خودت (localStorage) ذخیره می‌شوند؛ یعنی روی دستگاه دیگری دیده نمی‌شوند و با پاک شدن دادهٔ مرورگر از بین می‌روند. این موقتی است و قرار است سروری شود؛ تا آن موقع همین را صادقانه می‌گوییم.</span></div></li>
+        <li><div><b>تبلیغ نداریم، ابزار آمار و ردیابی نداریم، داده نمی‌فروشیم.</b><span>سایت تبلیغ نشان نمی‌دهد، هیچ اسکریپت آمار یا ردیابی ندارد و دادهٔ کاربران را به هیچ‌کس نمی‌فروشد یا نمی‌دهد.</span></div></li>
+        <li><div><b>چند درخواست به سرویس‌های بیرونی می‌رود.</b><span>صفحهٔ فید فونت وزیرمتن را از Google Fonts می‌گیرد و برای نشان دادن لوگوی سایت‌ها از فاوآیکون گوگل، DuckDuckGo، خود همان سایت‌ها و unavatar.io (برای عکس کانال‌ها و حساب‌ها) استفاده می‌کند. این سرویس‌ها نشانی IP تو و نام دامنهٔ سایتی را که لوگویش نمایش داده می‌شود می‌بینند. این صفحه (قوانین) هیچ درخواست بیرونی ندارد.</span></div></li>
+        <li><div><b>حذف اکانت با درخواست تو.</b><span>اگر بخواهی اکانتت حذف شود، به مالک سایت بگو تا اکانت و داده‌های مربوط به آن را حذف کند.</span></div></li>
+      </ul>
+    </section>
+
+    <p class="note">اگر پستی خلاف این قوانین دیدی، گزارشش کن. قوانین ممکن است با رشد جامعه به‌روز شوند؛ آخرین نسخه همین صفحه است.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Everything for Free — فهرست مشترک سرویس‌های رایگان</span>
+    <nav aria-label="پیوندها">
+      <a href="/everything-for-free.html">فید</a>
+      <a href="/">معرفی</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

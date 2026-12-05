@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://everything4free.dpdns.org/sitemap.xml

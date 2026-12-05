@@ -2,3 +2,12 @@
 src/rows.json
 __pycache__/
 *.pyc
+
+# Review/ops material — contains server IP, AWS ids and internal paths.
+# The web root is a git clone, so anything committed is also served publicly.
+AUDIT.md
+CONTEXT_FOR_REVIEWER.md
+REVIEW_REPORT.fa.md
+project-ops/
+patches/
+src/.check-app.js

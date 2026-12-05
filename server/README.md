@@ -17,12 +17,21 @@ server only — never commit the database or the session secret.
 handle /api/* {
     reverse_proxy 127.0.0.1:8471
 }
+# Required: the web root is a git clone — never serve its internals or backend code.
+@blocked path /.git/* /server/*
+handle @blocked {
+    respond 404
+}
 handle {
     root * /var/www/everything-for-free
     file_server
 }
 encode gzip
 ```
+
+The full recommended site block (security headers, `-Server`, more blocked
+paths) is in `project-ops/Caddyfile`. Order matters: `/api/*` first, then
+`@blocked`, then the catch-all `handle`.
 
 ## API (JSON, same-origin only)
 

@@ -33,7 +33,14 @@ for i, l in enumerate(lines, 1):
     assert re.match(r"^https?://", url) and re.match(r"^https?://", src)
     items.append(dict(name=name, url=url, desc=desc, warn=warn, src=src, date=date, cat=cur))
 
-assert len(items) == 1248 == sum(c[1] for c in cats)
+# تعداد هر دسته از سربرگ «## نام (n)» خوانده می‌شود؛ عدد ثابتی در کد نیست.
+assert len(items) == sum(c[1] for c in cats), f"تعداد ردیف‌ها ({len(items)}) با جمع سربرگ دسته‌ها ({sum(c[1] for c in cats)}) نمی‌خواند"
+for ci, (cname, cn) in enumerate(cats):
+    got = sum(1 for it in items if it["cat"] == ci)
+    assert got == cn, f"دستهٔ «{cname}»: سربرگ {cn} می‌گوید ولی {got} ردیف دارد"
+m_total = re.search(r"تعداد: \*\*(\d+) مورد\*\*", "\n".join(lines))
+if m_total:
+    assert int(m_total.group(1)) == len(items), f"سربرگ فایل {m_total.group(1)} مورد می‌گوید ولی {len(items)} ردیف هست"
 CAT = [c[0] for c in cats]
 EXPIRED = CAT.index("منقضی‌شده")
 SELF_CATS = {CAT.index("کانال‌های تلگرام"), CAT.index("اکانت‌های شکارچی"), CAT.index("ردیاب‌ها")}
@@ -41,7 +48,10 @@ SELF_CATS = {CAT.index("کانال‌های تلگرام"), CAT.index("اکان�
 # ---------- وضعیت تایید (فقط از روی متن خود فایل) ----------
 REJ = ["نرو سراغش", "در فهرست مرده‌ها"]
 UNS = ["تایید نشد", "تاییدنشده", "تایید نشده", "تایید نازک", "مشکوک", "نامشخص", "تناقض", "ناپایدار",
-       "پیدا نشد", "اعتماد نکن", "احتمالاً تمام", "ممکن است تمام", "زود تمام شده"]
+       "پیدا نشد", "اعتماد نکن", "احتمالاً تمام", "ممکن است تمام", "زود تمام شده",
+       # متن‌هایی که می‌گویند خود سرویس رایگان نیست (Fly.io، GenixNode و…)
+       "Free دائمی ندارد", "روی سفارش پولی", "پولی به‌ازای توکن"]
+NOT_FREE_WARN = re.compile(r"^(سرور )?رایگان نیست")  # هشداری که با «رایگان نیست» شروع می‌شود
 def clause(text, kw):
     for part in re.split(r"[؛]", text):
         if kw in part:
@@ -57,8 +67,15 @@ for it in items:
     else:
         hit = next((k for k in UNS if k in t), None)
         if hit: it["st"], it["why"] = 1, clause(t, hit)
+        elif NOT_FREE_WARN.match(it["warn"]): it["st"], it["why"] = 1, clause(it["warn"], "رایگان نیست")
         elif it["desc"].startswith("ادعای"): it["st"], it["why"] = 1, "فقط ادعای خود سرویس است"
         else: it["st"], it["why"] = 0, ""
+
+# ---------- لینک‌های غیرفعال ----------
+# ردیف‌های ردشده با «نرو سراغش» (کانال‌های اکانت کرک‌شده/دزدی) فقط به‌عنوان هشدار
+# می‌مانند؛ دکمهٔ «رفتن به سایت» و لینک قابل‌کلیک برایشان ساخته نمی‌شود (قوانین سایت).
+for it in items:
+    it["blk"] = 1 if (it["st"] == 2 and it["cat"] != EXPIRED and "نرو سراغش" in it["desc"] + "؛ " + it["warn"]) else 0
 
 # ---------- پروفایل‌های منبع ----------
 def ident(u):
@@ -70,7 +87,10 @@ def ident(u):
 def key(u):
     k, v = ident(u); return k + ":" + v.lower()
 
-PROFILES = [  # منبع‌هایی که حداقل ۴ مورد آورده‌اند؛ پلتفرم‌های عمومی (گیت‌هاب، یوتیوب، اینستاگرام) حساب نمی‌شوند
+# منبع‌هایی که حداقل ۴ مورد آورده‌اند. پلتفرم‌های عمومی (گیت‌هاب، یوتیوب، اینستاگرام،
+# Hugging Face، Threads، فیسبوک و…) و سایت رسمی خود سرویس‌ها (مثل azure.microsoft.com)
+# حساب نمی‌شوند، چون «منبع» نیستند و پروفایل‌شان معنایی ندارد. فهرست دستی است.
+PROFILES = [
     ("site:axtrivc.com", "axtrivc"), ("x:bodhieco", "bodhieco"), ("telegram:aiclub_id", "aiclub_id"),
     ("telegram:lowendtalk_new", "lowendtalk_new"), ("site:bansos.dev", "bansos"), ("site:linux.do", "linuxdo"),
     ("site:freellmapi.link", "freellmapi"), ("site:taofai.com", "taofai"), ("site:aifree.dev", "aifree"),
@@ -98,7 +118,7 @@ for it in items:
 cnt = collections.Counter(it["by"] for it in items)
 for i, p in enumerate(profs): p["n"] = cnt[i]
 
-rows = [[it["name"], it["url"], it["desc"], it["warn"], 0 if it["src"] == it["url"] else it["src"], it["date"], it["cat"], it["st"], it["why"], it["by"]] for it in items]
+rows = [[it["name"], it["url"], it["desc"], it["warn"], 0 if it["src"] == it["url"] else it["src"], it["date"], it["cat"], it["st"], it["why"], it["by"], it["blk"]] for it in items]
 prow = [[p["handle"], p["kind"], p["name"], p["user"], p["host"], p["link"], p["bio"]] for p in profs]
 
 def js(o): return json.dumps(o, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -112,4 +132,12 @@ out = (out.replace("/*__CATS__*/[]", js(CAT)).replace("/*__DATA__*/[]", js(rows)
 assert "/*__" not in out
 open(str(ROOT / "everything-for-free.html"), "w", encoding="utf-8").write(out)
 json.dump(rows, open(str(ROOT / "src" / "rows.json"), "w", encoding="utf-8"), ensure_ascii=False)
+def indirect(u):
+    p = urlparse(u); h = (p.hostname or "").replace("www.", "")
+    if h == "github.com" and p.path.startswith("/search"): return "github-search"
+    if h in ("x.com", "twitter.com") and "/status/" in p.path: return "x-post"
+    if h == "linux.do" and p.path in ("", "/"): return "linuxdo-home"
+    return None
+ind = collections.Counter(filter(None, (indirect(it["url"]) for it in items)))
+print("indirect main links (need manual direct URL):", dict(ind), "blocked links:", sum(it["blk"] for it in items))
 print("items", len(rows), "status", collections.Counter(r[7] for r in rows), "profiles", [(p["handle"], p["n"]) for p in profs], "archive", cnt[-1], "bytes", len(out.encode()))

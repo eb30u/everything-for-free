@@ -1,7 +1,7 @@
 'use strict';
 /* ---------- داده ---------- */
 const CATS = /*__CATS__*/[];
-const RAW = /*__DATA__*/[];          // [نام، لینک، توضیح، هشدار، منبع(۰=همان لینک)، تاریخ تایید، دسته، وضعیت(۰ تایید،۱ نامطمئن،۲ رد)، دلیل، پروفایل منبع(-۱=رسمی)]
+const RAW = /*__DATA__*/[];          // [نام، لینک، توضیح، هشدار، منبع(۰=همان لینک)، تاریخ تایید، دسته، وضعیت(۰ تایید،۱ نامطمئن،۲ رد)، دلیل، پروفایل منبع(-۱=رسمی)، لینک غیرفعال(۱=فقط هشدار، بدون لینک)]
 const PROFILES = /*__PROFILES__*/[]; // [شناسه، نوع، نام، کاربر، دامنه، لینک، درباره]
 const NOTE = /*__NOTE__*/"";
 const EXPIRED = CATS.indexOf('منقضی‌شده');
@@ -27,7 +27,7 @@ const SEED = (() => {
   return RAW.map((r, i) => {
     const g = r[5] + '|' + r[6], rank = k[g] = (k[g] ?? -1) + 1;
     return {id:'s' + (i + 1), author: r[9] >= 0 ? SOURCES[r[9]].id : 'sys', name:r[0], url:r[1], desc:r[2], warn:r[3] || '',
-      src: r[4] === 0 ? r[1] : r[4], verified:r[5], cat:r[6], st:ST_KEYS[r[7]], why:r[8] || '',
+      src: r[4] === 0 ? r[1] : r[4], verified:r[5], cat:r[6], st:ST_KEYS[r[7]], why:r[8] || '', blocked:r[10] === 1,
       ts: Date.parse(r[5] + 'T12:00:00Z') - (rank * CATS.length + r[6]) * 1000};
   });
 })();
@@ -129,6 +129,7 @@ const IC = {
   globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>',
   hash:'<path d="M9.5 3.5 7.5 20.5M16.5 3.5l-2 17M4 8.5h16.5M3.5 15.5H20"/>',
   trophy:'<path d="M7.5 4h9v5a4.5 4.5 0 0 1-9 0zM7.5 6H4.5a3 3 0 0 0 3 4M16.5 6h3a3 3 0 0 1-3 4M12 13.5V17M8.5 20.5h7M9.5 17h5v3.5h-5z"/>',
+  shield:'<path d="M12 3.2 19.5 6v5.6c0 4.4-3.1 8-7.5 9.2-4.4-1.2-7.5-4.8-7.5-9.2V6z"/><path d="M9.5 12h5"/>',
   moon:'<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
   sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>'
 };
@@ -286,6 +287,21 @@ function byHTML(p){
   const a = account(p.author), src = srcHTML(p);
   return `<div class="p-by"><a class="who" href="#/u/${esc(a.handle)}">${avatar(a, 'xs')}<bdi>${esc(a.name)}</bdi></a>${p.verified ? '' : `<span>· ${rel(p.ts)}</span>`}${src ? '<span aria-hidden="true">·</span>' + src : ''}</div>`;
 }
+/* لینک اصلی بعضی پست‌ها صفحهٔ خود سرویس نیست (سرچ گیت‌هاب، صفحهٔ اول انجمن linux.do، پست X)؛
+   برچسب دکمه همین را صادقانه می‌گوید. پست‌های «نرو سراغش» (اکانت کرک‌شده/دزدی) اصلاً لینک ندارند. */
+function visitLabel(url){
+  let u; try { u = new URL(url); } catch (e) { return 'رفتن به سایت'; }
+  const h = u.hostname.replace(/^www\./, '');
+  if (h === 'github.com' && u.pathname.startsWith('/search')) return 'جستجو در گیت‌هاب';
+  if (h === 'linux.do' && (u.pathname === '' || u.pathname === '/')) return 'انجمن linux.do';
+  if ((h === 'x.com' || h === 'twitter.com') && u.pathname.includes('/status/')) return 'پست در X';
+  return 'رفتن به سایت';
+}
+const BLOCKED_TITLE = 'لینک عمداً غیرفعال است: طبق قوانین سایت به کانال اکانت کرک‌شده یا دزدی لینک نمی‌دهیم. این پست فقط هشدار است.';
+function visitHTML(p){
+  if (p.blocked) return `<span class="visit off" title="${esc(BLOCKED_TITLE)}">${icon('x')}<span>لینک غیرفعال</span></span>`;
+  return `<a class="visit" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer nofollow" data-act="visit" data-id="${p.id}" title="${esc(p.url)}"><span>${visitLabel(p.url)}</span>${icon('ext')}</a>`;
+}
 function actionsHTML(p, withVisit = true){
   const c = (S.comments[p.id] || []).length, l = (S.likes[p.id] || []).length;
   const liked = has(S.likes[p.id], S.current), saved = has(S.saves[S.current], p.id), rep = has(S.reports[p.id], S.current), v = views(p.id);
@@ -296,7 +312,7 @@ function actionsHTML(p, withVisit = true){
     <button class="act" data-act="share" data-id="${p.id}" aria-label="اشتراک‌گذاری">${icon('share')}</button>
     <button class="act act-dead${rep ? ' on' : ''}" data-act="report" data-id="${p.id}" aria-pressed="${rep}" title="${rep ? 'پس گرفتن گزارش' : 'گزارش مرده بودن: دیگر رایگان نیست'}">${icon('flag', rep)}<span class="lbl">${rep ? 'گزارش دادی' : 'گزارش مرده'}</span></button>
     ${v ? `<span class="views" title="بازدید روی همین مرورگر">${icon('eye')}${fa(v)}</span>` : ''}
-    ${withVisit ? `<a class="visit" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer nofollow" data-act="visit" data-id="${p.id}" title="${esc(p.url)}"><span>رفتن به سایت</span>${icon('ext')}</a>` : ''}
+    ${withVisit ? visitHTML(p) : ''}
   </div>`;
 }
 function cardHTML(p){
@@ -450,8 +466,8 @@ function detailHTML(p){
     ${reasonHTML(s)}
     ${imgHTML(p)}
     <dl class="facts">
-      <dt>لینک</dt><dd><a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer nofollow" data-act="visit" data-id="${p.id}" dir="ltr">${esc(p.url)}</a></dd>
-      ${p.src ? `<dt>منبع</dt><dd><a href="${esc(p.src)}" target="_blank" rel="noopener noreferrer nofollow" dir="ltr">${esc(p.src)}</a></dd>` : ''}
+      <dt>لینک</dt><dd>${p.blocked ? `<span dir="ltr">${esc(p.url)}</span> <span class="small">(${esc(BLOCKED_TITLE)})</span>` : `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer nofollow" data-act="visit" data-id="${p.id}" dir="ltr">${esc(p.url)}</a>`}</dd>
+      ${p.src ? `<dt>منبع</dt><dd>${p.blocked && p.src === p.url ? 'خود همین کانال' : `<a href="${esc(p.src)}" target="_blank" rel="noopener noreferrer nofollow" dir="ltr">${esc(p.src)}</a>`}</dd>` : ''}
       <dt>وضعیت</dt><dd>${ST_LABEL[s.k]}${p.verified ? ' · بررسی ' + fmtDayFull(p.verified) : ''}</dd>
       <dt>دسته</dt><dd><button class="cat-link" data-act="cat" data-cat="${p.cat}">${esc(CATS[p.cat])}</button></dd>
       <dt>ارسال</dt><dd><a href="#/u/${esc(a.handle)}"><bdi>${esc(a.name)}</bdi></a>${p.verified ? '' : ' · ' + dFmtY.format(new Date(p.ts))}</dd>
@@ -520,11 +536,13 @@ function renderSources(view){
 
 function topicRow(i){
   const n = allPosts().filter(p => p.cat === i).length;
-  return `<div class="topic"><span class="ti" style="--h:${hueOf('t' + i)}">${icon('hash')}</span><div class="t"><button data-act="cat" data-cat="${i}">${esc(CATS[i])}</button><span>${fa(n)} پست</span></div>${topicBtn(i, true)}</div>`;
+  return `<div class="topic"><span class="ti" style="--h:${hueOf('t' + i)}">${icon('hash')}</span><div class="t"><button data-act="cat" data-cat="${i}">${esc(CATS[i])}</button><span>${fa(n)} پست</span></div>${TOPICS.includes(i) ? topicBtn(i, true) : ''}</div>`;
 }
 function renderTopics(view){
   view.innerHTML = barHTML('موضوع‌ها', fa(myTopics().length) + ' دنبال‌شده') +
     '<p class="note-line">پست‌های موضوع‌هایی که دنبال کنی در «دنبال‌شده‌ها» می‌آیند.</p>' +
+    /* در موبایل سایدبار پنهان است؛ این سه مسیر جز از اینجا ورودی دیگری در ناوبری پایین ندارند */
+    `<nav class="m-links" aria-label="بخش‌های دیگر"><a href="#/following">${icon('users')}دنبال‌شده‌ها</a><a href="#/top">${icon('trophy')}برترین کاربرها</a><a href="#/sources">${icon('grid')}منبع‌ها</a><a href="/rules.html">${icon('shield')}قوانین</a></nav>` +
     CAT_GROUPS.map(g => `<h3 class="topic-sec">${esc(g.t)}</h3>` + g.cats.map(topicRow).join('')).join('');
 }
 function renderTop(view){
@@ -640,7 +658,7 @@ function applyTheme(t){
 async function share(p){
   const url = location.href.split('#')[0] + '#/post/' + p.id;
   if (navigator.share) {
-    try { await navigator.share({title:p.name, text:p.name + ': ' + p.desc + '\n' + p.url, url}); return; }
+    try { await navigator.share({title:p.name, text:p.name + ': ' + p.desc + (p.blocked ? '' : '\n' + p.url), url}); return; }
     catch (e) { if (e && e.name === 'AbortError') return; }
   }
   try { await navigator.clipboard.writeText(url); toast('لینک کپی شد'); }
@@ -865,7 +883,7 @@ $('#cmpForm').addEventListener('submit', e => {
   F.src = 'all'; F.sort = 'new'; F.cat = -1; F.q = ''; F.st = 'all'; F.page = 1; justPosted = post.id;
   renderFeed();
   if (curRoute.name !== 'feed' || curRoute.src !== 'all') { feedScroll = 0; location.hash = '#/'; } else window.scrollTo(0, 0);
-  toast('منتشر شد');
+  toast('در همین مرورگر ذخیره شد؛ فعلاً فقط خودت آن را می‌بینی');
 });
 
 /* ---------- حساب‌ها ---------- */
@@ -1016,9 +1034,16 @@ window.addEventListener('storage', e => {
 try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ev => { if (!lsGet(THEME_KEY)) applyTheme(ev.matches ? 'dark' : 'light'); }); } catch (e) {}
 
 /* ---------- شروع ---------- */
+const LOCAL_NOTE = 'اکانت روی سرور سایت ذخیره می‌شود؛ پست‌ها، لایک‌ها، کامنت‌ها، ذخیره‌ها، گزارش‌ها، دنبال‌کردن‌ها و بازدیدها فعلاً فقط روی همین مرورگر می‌مانند.';
 hydrateIcons();
 applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-$('#foot').innerHTML = 'داده‌ها: ۴ و ۵ دسامبر ۲۰۲۶. اکانت روی سرور سایت ذخیره می‌شود؛ لایک، کامنت، گزارش و پست‌ها فعلاً روی همین مرورگر می‌مانند. <a href="index.html">درباره Everything for Free</a>';
+{ // تاریخ‌ها از خود داده خوانده می‌شود، نه عدد ثابت
+  const ds = SEED.map(p => p.verified).filter(Boolean).sort(), last = ds[ds.length - 1] || '';
+  const prev = last ? new Date(Date.parse(last + 'T00:00:00Z') - 86400000).toISOString().slice(0, 10) : '';
+  const older = ds.filter(d => d < prev).length;
+  $('#foot').innerHTML = 'آخرین بررسی داده‌ها: ' + (last ? fmtDayFull(last) : '—') + (older ? '؛ ' + fa(older) + ' مورد تاریخ بررسی قدیمی‌تری دارند' : '') + '. ' + LOCAL_NOTE +
+    ' <a href="index.html">درباره Everything for Free</a> · <a href="/rules.html">قوانین و حریم خصوصی</a>';
+}
 if (!storageOK) toast('حافظه مرورگر در دسترس نیست؛ تغییرها ذخیره نمی‌شوند.');
 save();
 { const r0 = parseRoute(); F.src = r0.src || 'all'; F.page = r0.page || 1; }
