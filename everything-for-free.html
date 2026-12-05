@@ -7,7 +7,7 @@
 -->
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
 <title>Everything for Free — سرویس‌های رایگان</title>
 <meta name="description" content="Everything for Free: فهرست سایت‌ها و سرویس‌های رایگان که کاربرها پیدا و بررسی می‌کنند.">
 <meta name="theme-color" content="#F3F0E8" media="(prefers-color-scheme: light)">
@@ -35,7 +35,7 @@
 <style>
 :root{
   --paper:#F3F0E8; --surface:#FBFAF7; --raise:#FFFFFF; --hover:#F6F3EC; --tint:#ECE7DB; --line:#DCD6C8; --line-2:#CFC8B8;
-  --ink:#1D1C1A; --ink-2:#5E5A52; --ink-3:#8A857A;
+  --ink:#1D1C1A; --ink-2:#5E5A52; --ink-3:#6F6A60;
   --accent:#C2410C; --accent-2:#9A3412; --on-accent:#FFFFFF; --accent-bg:#F6E6DA;
   --ok:#2F6A4F; --ok-bg:rgba(47,106,79,.06);
   --uns:#8E5F00; --uns-bg:rgba(142,95,0,.07);
@@ -48,7 +48,7 @@
 }
 [data-theme="dark"]{
   --paper:#121211; --surface:#1A1917; --raise:#211F1C; --hover:#1F1E1B; --tint:#272521; --line:#2F2C28; --line-2:#3B3833;
-  --ink:#EDE9E1; --ink-2:#A8A296; --ink-3:#7C776D;
+  --ink:#EDE9E1; --ink-2:#A8A296; --ink-3:#8C867B;
   --accent:#F07A43; --accent-2:#F5955F; --on-accent:#17120F; --accent-bg:#3A2418;
   --ok:#74C69D; --ok-bg:rgba(116,198,157,.07);
   --uns:#E3B341; --uns-bg:rgba(227,179,65,.08);
@@ -92,7 +92,7 @@ bdi{unicode-bidi:isolate}
 .tb-act{display:flex;align-items:center;justify-content:flex-end;gap:8px}
 .icon-btn{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;color:var(--ink);flex:none}
 .icon-btn:hover{background:var(--tint)}
-.me-btn{display:flex;align-items:center;gap:8px;padding:3px;border-radius:999px}
+.me-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:3px;border-radius:999px;min-width:40px;min-height:40px}
 .me-btn:hover{background:var(--tint)}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:8px 18px;font-weight:500;font-size:15px;line-height:1.5;white-space:nowrap}
@@ -200,7 +200,7 @@ bdi{unicode-bidi:isolate}
 .site{font-size:17px;font-weight:600;line-height:1.45;word-break:break-word}
 .site a{color:var(--ink)}
 .p-sub{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px;font-size:13px;color:var(--ink-2);line-height:1.7}
-.p-sub .host{direction:ltr;unicode-bidi:isolate}
+.p-sub .host{direction:ltr;unicode-bidi:isolate;min-width:0;overflow-wrap:anywhere}
 .cat-link{color:var(--ink-2);font-size:13px}
 .cat-link:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .desc{margin:6px 0 0;white-space:pre-line;word-break:break-word}
@@ -227,6 +227,7 @@ bdi{unicode-bidi:isolate}
 .visit.off{color:var(--ink-3);border-style:dashed;cursor:not-allowed}
 .visit.off:hover{border-color:var(--line-2)}
 .m-links{display:none}
+.m-foot{display:none}
 .side-foot{margin:14px 12px 0;font-size:12px;color:var(--ink-3)}
 .side-foot a{color:var(--ink-3)}
 .dlg-rules{font-size:12px;color:var(--ink-3);margin:0;padding:0 20px 4px}
@@ -368,39 +369,110 @@ dialog::backdrop{background:rgba(10,10,9,.5)}
   .tb-act{grid-column:auto}
   .tb{grid-template-columns:220px minmax(0,1fr) auto}
   .rail{display:none}
+  /* ستون کناری (و فوترش) زیر ۱۲۰۰px پنهان است؛ همان اطلاعات زیر ستون اصلی می‌آید */
+  .m-foot{display:block;margin:0;padding:16px 18px 4px;font-size:12.5px;line-height:1.95;color:var(--ink-3)}
+  .m-foot a{color:var(--ink-2);text-decoration:underline;text-decoration-color:var(--line-2);text-underline-offset:3px}
 }
 @media (max-width:899px){
-  .tb{grid-template-columns:1fr auto;gap:8px 10px;padding:8px 12px}
-  .tb .search{grid-column:1 / -1;grid-row:2;height:40px}
+  :root{--bn-h:62px}
+  html{scroll-padding-top:120px;scroll-padding-bottom:calc(var(--bn-h) + 16px + env(safe-area-inset-bottom))}
+  body{-webkit-tap-highlight-color:transparent}
+  .tb{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding:8px max(12px,env(safe-area-inset-right)) 10px max(12px,env(safe-area-inset-left))}
+  .tb .search{grid-column:1 / -1;grid-row:2;height:42px}
   .tb .new-btn{display:none}
-  .layout{display:block;padding:0 0 calc(64px + env(safe-area-inset-bottom))}
+  /* فاصلهٔ پایین = ارتفاع ناوبری پایین + فاصلهٔ امن گوشی + کمی هوا، تا آخرین پست و صفحه‌بندی زیر ناوبری نروند */
+  .layout{display:block;padding:0 0 calc(var(--bn-h) + 20px + env(safe-area-inset-bottom))}
   .side{display:none}
   .panel{border-radius:0;border-inline:0;border-top:0}
-  .chips{display:flex}
-  .feed-head{padding:12px 14px 10px}
+  .m-foot{padding:16px 14px 4px}
+
+  /* سرستون فید: مرتب‌سازی و وضعیت در یک ردیف کامل با هدف لمسی ۴۰px */
+  .feed-head{padding:12px 14px 12px;gap:10px}
+  .feed-head h1{font-size:18px}
+  .toolbar{flex:1 1 100%;flex-wrap:nowrap;gap:8px}
+  .seg{flex:1;min-width:0}
+  .seg button{flex:1;min-width:0;min-height:34px;padding:0 10px;white-space:nowrap}
+  .sel{flex:none;max-width:48%;height:40px;padding:0 8px;border-radius:999px}
+
+  /* ردیف دسته‌ها: اسکرول افقی تمیز، لبهٔ محوشونده که نشان می‌دهد ادامه دارد، چیپ‌های بلندتر برای لمس */
+  .chips{display:flex;gap:8px;padding:10px 14px 10px 32px;scroll-padding-inline:14px;overscroll-behavior-x:contain;
+    -webkit-mask-image:linear-gradient(to right,transparent 0,#000 30px);mask-image:linear-gradient(to right,transparent 0,#000 30px)}
+  .chip{flex:none;display:inline-flex;align-items:center;min-height:36px;padding:0 14px;border-radius:999px;font-size:13.5px;line-height:1.4}
+  .chip[aria-pressed="true"]{font-weight:600}
   .filters,.note-line{padding-inline:14px}
-  .post{padding:14px 14px 6px;gap:12px}
+  .filters{gap:8px}
+  .pill{min-height:32px;padding:0 8px 0 12px;border-radius:999px}
+
+  /* کارت پست: لوگو و تیتر در ردیف اول، توضیح و دکمه‌ها تمام‌عرض (روی ۳۶۰px حدود ۵۰px جای بیشتر برای متن) */
+  .post{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:12px;align-items:start;padding:14px 14px 6px}
+  .post .p-main{display:contents}
+  .post .p-head{grid-column:2;min-width:0;min-height:42px;align-items:center;gap:10px}
+  .post .p-head ~ *{grid-column:1 / -1}
   .logo{width:42px;height:42px}
-  .act-dead .lbl,.visit span{display:none}
-  .visit{padding:6px 8px}
+  .post .desc{margin-top:10px;line-height:1.9}
+  .p-by{margin-top:8px}
+  .post.st-rej{padding-inline-start:11px}
+
+  /* دکمه‌های کارت: هر کدام حداقل ۴۰×۴۰؛ «رفتن به سایت» برچسبش را نگه می‌دارد */
+  .actions{flex-wrap:wrap;gap:0;row-gap:4px;margin:4px -8px 0}
+  .act{min-width:40px;min-height:40px;justify-content:center;padding:0 8px}
+  .act-dead .lbl{display:none}
+  .views{padding:0 4px}
+  .visit{min-height:38px;padding:0 12px}
   .detail,.profile{padding-inline:14px}
   .tabs{margin-inline:-14px}
   .c-form,.comment,.panel .person,.topic{padding-inline:14px}
-  .post.st-rej{padding-inline-start:11px}
-  .m-links{display:flex;flex-wrap:wrap;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}
-  .m-links a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:13px;color:var(--ink)}
-  .m-links a:hover{text-decoration:none;border-color:var(--accent)}
-  .m-links .i{width:16px;height:16px}
-  .bottom-nav{display:flex;position:fixed;z-index:25;inset-inline:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:4px 6px calc(4px + env(safe-area-inset-bottom))}
-  .bottom-nav a,.bottom-nav button{flex:1;display:flex;flex-direction:column;align-items:center;padding:5px 0 3px;color:var(--ink-2);font-size:11px;line-height:1.5}
+  .btn-sm{min-height:36px;padding:0 14px}
+
+  /* صفحهٔ موضوع‌ها: ردیف لینک‌های موبایل به‌صورت کاشی ۲×۲ */
+  .m-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:12px 14px;border-bottom:1px solid var(--line);background:var(--paper)}
+  .m-links a{display:flex;align-items:center;gap:8px;min-width:0;min-height:46px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px;font-weight:500;color:var(--ink);line-height:1.4}
+  .m-links a:hover{text-decoration:none;border-color:var(--line-2)}
+  .m-links a:active{background:var(--tint)}
+  .m-links .i{width:18px;height:18px;color:var(--accent)}
+  .topic-sec{margin:18px 14px 4px}
+  .topic{min-height:60px}
+  .topic .t button{display:block;width:100%;padding:2px 0}
+
+  /* ناوبری پایین: ۵ آیتم ثابت، هدف لمسی ۵۲px، نشانگر فعال پشت آیکون، رعایت safe-area از هر سه طرف */
+  .bottom-nav{display:flex;position:fixed;z-index:25;inset-inline:0;bottom:0;align-items:stretch;gap:2px;background:var(--surface);border-top:1px solid var(--line);
+    padding:4px max(6px,env(safe-area-inset-right)) calc(4px + env(safe-area-inset-bottom)) max(6px,env(safe-area-inset-left))}
+  .bottom-nav a,.bottom-nav button{flex:1 1 0;min-width:0;min-height:54px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:2px 0;border-radius:12px;color:var(--ink-2);font-size:12px;font-weight:500;line-height:1.4;white-space:nowrap}
   .bottom-nav a:hover{text-decoration:none}
-  .bottom-nav [aria-current="page"]{color:var(--accent);font-weight:600;background:var(--accent-bg);border-radius:10px}
-  .bottom-nav .i{width:23px;height:23px}
-  .bottom-nav .post-btn .i{background:var(--accent);color:var(--on-accent);border-radius:999px;width:46px;height:30px;padding:4px 12px;stroke-width:2.2}
-  dialog{width:100vw;max-width:100vw;max-height:94vh;margin:auto 0 0;border-radius:16px 16px 0 0}
-  .toast{bottom:calc(78px + env(safe-area-inset-bottom))}
+  .bottom-nav .i{width:52px;height:28px;padding:2.5px 14.5px;border-radius:999px}
+  .bottom-nav [aria-current="page"]{color:var(--accent);font-weight:600}
+  .bottom-nav [aria-current="page"] .i{background:var(--accent-bg)}
+  .bottom-nav .post-btn{color:var(--ink)}
+  .bottom-nav .post-btn .i{background:var(--accent);color:var(--on-accent);stroke-width:2.2}
+  /* وقتی کیبورد برای تایپ باز است، ناوبری پایین روی فیلد و کیبورد نمی‌نشیند */
+  body:has(:is(input:not([type=checkbox],[type=radio],[type=file],[type=button],[type=submit]),textarea):focus) .bottom-nav{display:none}
+
+  /* دیالوگ‌ها: برگهٔ پایین صفحه؛ ارتفاع با کیبورد کم می‌شود، سر و پای دیالوگ همیشه در دسترس */
+  html:has(dialog[open]){overflow:hidden}
+  dialog{width:100%;max-width:100%;max-height:92vh;max-height:calc(100dvh - 16px);margin:auto 0 0;border-radius:18px 18px 0 0;overscroll-behavior:contain}
+  .dlg-head{padding:8px 10px}
+  .dlg-body{padding:14px 16px 4px}
+  .dlg-rules{padding:0 16px 8px;line-height:1.85}
+  .dlg-foot{position:sticky;bottom:0;z-index:1;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+  .dlg-foot .btn{min-height:44px;padding-inline:24px}
+  .dlg-foot .small{margin:0;min-width:0}
+  dialog .field input[type=text],dialog .field input[type=url],dialog .field select{min-height:46px;font-size:16px}
+  dialog .field textarea{font-size:16px}
+  .drop{flex-wrap:wrap}
+  .pv{min-height:80px;padding:10px 12px}
+  .toast{bottom:calc(var(--bn-h) + 14px + env(safe-area-inset-bottom))}
+}
+/* روی صفحهٔ لمسی، حالت hover بعد از لمس می‌چسبد؛ فقط بازخورد لحظهٔ لمس می‌ماند */
+@media (hover:none){
+  .post:hover{background:transparent}
+  .act:hover{background:transparent}
+  .act:not(.on):hover{color:var(--ink-2)}
+  .act:active{background:var(--accent-bg);color:var(--accent)}
+  .bottom-nav a:active,.bottom-nav button:active,.chip:active,.pg:active{background:var(--tint)}
 }
 @media (max-width:420px){ .wm span{display:none} .wm{font-size:15px} }
+/* ۳۶۰px با شمارندهٔ بازدید: برچسب «رفتن به سایت» جا نمی‌شود، فقط آیکون می‌ماند تا ردیف دکمه‌ها دو خط نشود */
+@media (max-width:380px){ .actions:has(.views) .visit > span{display:none} .actions:has(.views) .visit{padding:0 11px} }
 </style>
 </head>
 <body>
@@ -461,6 +533,7 @@ dialog::backdrop{background:rgba(10,10,9,.5)}
       <div id="feedList" data-list></div>
     </section>
     <section class="panel" id="viewOther" hidden></section>
+    <p class="m-foot" id="mFoot"></p>
   </main>
 
   <aside class="rail" aria-label="پروفایل‌ها و وضعیت‌ها">
@@ -995,6 +1068,7 @@ function renderChrome(){
   $('#legend').innerHTML = ['ok', 'uns', 'rej', 'new'].filter(k => k !== 'new' || stc.new).map(k =>
     `<button data-act="st" data-v="${k}" aria-pressed="${F.st === k}"><span class="stamp ${k}" style="transform:none">${k === 'ok' ? icon('check') + 'تایید' : k === 'uns' ? icon('question') + 'مطمئن نیستیم' : k === 'rej' ? icon('x') + 'رد شده' : 'بررسی‌نشده'}</span><span class="n">${fa(stc[k])}</span></button>`).join('');
   const rk = ranking();
+  centerActiveChip();
   $('#railTop').innerHTML = rk.length ? rk.slice(0, 5).map((x, i) => rankRow(x, i, true)).join('') : '<p class="empty-sm">هنوز کسی پست نگذاشته. اولین پست، اولین رتبه است.</p>';
   $$('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === F.sort)));
   $('#stSel').value = F.st;
@@ -1003,6 +1077,16 @@ function renderChrome(){
   $('#q').placeholder = 'جستجو در ' + fa(posts.length) + ' پست، مثلاً هاست یا VPN';
   const nf = (S.follows[S.current] || []).length + myTopics().length, ns = (S.saves[S.current] || []).length;
   $('#nFollow').textContent = nf ? fa(nf) : ''; $('#nSaved').textContent = ns ? fa(ns) : '';
+}
+/* موبایل: اگر دسته از جای دیگری (موضوع‌ها، برچسب کارت) انتخاب شد، چیپ فعالش در ردیف افقی دیده شود.
+   فقط وقتی دسته عوض شده و ردیف واقعاً دیده می‌شود؛ با لایک و ذخیره اسکرول ردیف به هم نمی‌خورد. */
+let chipCat = null;
+function centerActiveChip(){
+  const c = $('#chips');
+  if (F.cat === chipCat || !c.offsetParent) return;
+  const on = c.querySelector('[aria-pressed="true"]');
+  if (on) { const a = on.getBoundingClientRect(), b = c.getBoundingClientRect(); c.scrollLeft += (a.left + a.width / 2) - (b.left + b.width / 2); }
+  chipCat = F.cat;
 }
 function renderFeed(){
   renderChrome();
@@ -1622,6 +1706,7 @@ applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
   const older = ds.filter(d => d < prev).length;
   $('#foot').innerHTML = 'آخرین بررسی داده‌ها: ' + (last ? fmtDayFull(last) : '—') + (older ? '؛ ' + fa(older) + ' مورد تاریخ بررسی قدیمی‌تری دارند' : '') + '. ' + LOCAL_NOTE +
     ' <a href="index.html">درباره Everything for Free</a> · <a href="/rules.html">قوانین و حریم خصوصی</a>';
+  $('#mFoot').innerHTML = $('#foot').innerHTML; // زیر ۱۲۰۰px ستون کناری پنهان است
 }
 if (!storageOK) toast('حافظه مرورگر در دسترس نیست؛ تغییرها ذخیره نمی‌شوند.');
 save();

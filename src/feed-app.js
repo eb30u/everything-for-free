@@ -416,6 +416,7 @@ function renderChrome(){
   $('#legend').innerHTML = ['ok', 'uns', 'rej', 'new'].filter(k => k !== 'new' || stc.new).map(k =>
     `<button data-act="st" data-v="${k}" aria-pressed="${F.st === k}"><span class="stamp ${k}" style="transform:none">${k === 'ok' ? icon('check') + 'تایید' : k === 'uns' ? icon('question') + 'مطمئن نیستیم' : k === 'rej' ? icon('x') + 'رد شده' : 'بررسی‌نشده'}</span><span class="n">${fa(stc[k])}</span></button>`).join('');
   const rk = ranking();
+  centerActiveChip();
   $('#railTop').innerHTML = rk.length ? rk.slice(0, 5).map((x, i) => rankRow(x, i, true)).join('') : '<p class="empty-sm">هنوز کسی پست نگذاشته. اولین پست، اولین رتبه است.</p>';
   $$('.seg button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === F.sort)));
   $('#stSel').value = F.st;
@@ -424,6 +425,16 @@ function renderChrome(){
   $('#q').placeholder = 'جستجو در ' + fa(posts.length) + ' پست، مثلاً هاست یا VPN';
   const nf = (S.follows[S.current] || []).length + myTopics().length, ns = (S.saves[S.current] || []).length;
   $('#nFollow').textContent = nf ? fa(nf) : ''; $('#nSaved').textContent = ns ? fa(ns) : '';
+}
+/* موبایل: اگر دسته از جای دیگری (موضوع‌ها، برچسب کارت) انتخاب شد، چیپ فعالش در ردیف افقی دیده شود.
+   فقط وقتی دسته عوض شده و ردیف واقعاً دیده می‌شود؛ با لایک و ذخیره اسکرول ردیف به هم نمی‌خورد. */
+let chipCat = null;
+function centerActiveChip(){
+  const c = $('#chips');
+  if (F.cat === chipCat || !c.offsetParent) return;
+  const on = c.querySelector('[aria-pressed="true"]');
+  if (on) { const a = on.getBoundingClientRect(), b = c.getBoundingClientRect(); c.scrollLeft += (a.left + a.width / 2) - (b.left + b.width / 2); }
+  chipCat = F.cat;
 }
 function renderFeed(){
   renderChrome();
@@ -1043,6 +1054,7 @@ applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
   const older = ds.filter(d => d < prev).length;
   $('#foot').innerHTML = 'آخرین بررسی داده‌ها: ' + (last ? fmtDayFull(last) : '—') + (older ? '؛ ' + fa(older) + ' مورد تاریخ بررسی قدیمی‌تری دارند' : '') + '. ' + LOCAL_NOTE +
     ' <a href="index.html">درباره Everything for Free</a> · <a href="/rules.html">قوانین و حریم خصوصی</a>';
+  $('#mFoot').innerHTML = $('#foot').innerHTML; // زیر ۱۲۰۰px ستون کناری پنهان است
 }
 if (!storageOK) toast('حافظه مرورگر در دسترس نیست؛ تغییرها ذخیره نمی‌شوند.');
 save();
