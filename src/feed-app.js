@@ -38,7 +38,6 @@ SOURCES.forEach(s => { s.n = SEED.filter(p => p.author === s.id).length; });
 const KEY = 'eff:v1', IMGK = 'eff:img:', LOGO_KEY = 'eff:logos', THEME_KEY = 'eff:theme';
 let storageOK = true;
 function uid(p){ return p + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
-function newAccount(){ return {id:uid('a'), name:'مهمان', handle:'user' + Math.floor(1000 + Math.random() * 9000), bio:'', joined:new Date().toISOString().slice(0, 10)}; }
 function blank(){ return {v:1, accounts:[], current:null, posts:[], likes:{}, saves:{}, comments:{}, reports:{}, views:{}, follows:{}, topics:{}}; }
 function lsGet(k){ try { return localStorage.getItem(k); } catch (e) { storageOK = false; return null; } }
 function load(){
@@ -175,8 +174,6 @@ document.addEventListener('error', e => { const im = e.target; if (im.classList 
 
 /* ---------- حساب‌ها ---------- */
 function me(){ return S.accounts.find(a => a.id === S.current); }
-function isGuest(a){ return a && a.name === 'مهمان' && /^user\d{4}$/.test(a.handle); }
-function needsAccount(){ const m = me(); return !m || isGuest(m); }
 
 /* ---------- اکانت سرور (بک‌اند واقعی) ---------- */
 let serverUser = null, authChecked = false, authDown = false;
@@ -188,7 +185,7 @@ async function api(path, opts){
 async function checkAuth(){
   try {
     const r = await api('/auth/me');
-    if (r.ok && r.data && r.data.user) serverUser = r.data.user;
+    if (r.ok && r.data && r.data.user) { serverUser = r.data.user; syncLocalAccount(serverUser); }
     else if (r.status === 401) serverUser = null;
     else authDown = true;
   } catch (e) { authDown = true; }
@@ -196,9 +193,15 @@ async function checkAuth(){
   return !!serverUser;
 }
 function syncLocalAccount(u){
-  const m = me();
-  if (m) Object.assign(m, {name:u.name, handle:u.handle, bio:u.bio || ''});
-  else { const a = {id:uid('a'), name:u.name, handle:u.handle, bio:u.bio || '', joined:new Date().toISOString().slice(0, 10)}; S.accounts.push(a); S.current = a.id; }
+  let a = S.accounts.find(x => x.srv === u.id)
+    || S.accounts.find(x => !x.srv && String(x.handle || '').toLowerCase() === String(u.handle).toLowerCase());
+  if (!a) {
+    a = {id:uid('a'), srv:u.id, name:u.name, handle:u.handle, bio:u.bio || '',
+         joined:(u.created_at || '').slice(0, 10) || new Date().toISOString().slice(0, 10)};
+    S.accounts.push(a);
+  }
+  Object.assign(a, {srv:u.id, name:u.name, handle:u.handle, bio:u.bio || ''});
+  S.current = a.id;
   save();
 }
 function showAuthErr(id, msg){ const el = document.getElementById(id); if (el) { el.textContent = msg; el.classList.add('show'); } }
@@ -554,13 +557,13 @@ function parseRoute(){
 function setNav(n){ $$('[data-nav]').forEach(a => a.dataset.nav === n ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); }
 function render(){
   if (!authChecked) return; // هنوز وضعیت ورود مشخص نشده
+  renderMe();
   if (authDown) { showAuthDown(); return; }
   if (!serverUser) { showSignup(); return; }
   const r = parseRoute(), feed = $('#viewFeed'), other = $('#viewOther');
   const wasFeed = curRoute.name === 'feed' && !feed.hidden;
   if (wasFeed && r.name !== 'feed') feedScroll = window.scrollY;
   curRoute = r;
-  renderMe();
   if (r.name === 'feed') {
     other.hidden = true; other.innerHTML = ''; feed.hidden = false;
     setNav(r.src === 'following' ? 'following' : 'feed');
@@ -599,10 +602,15 @@ function render(){
   window.scrollTo(0, 0);
 }
 function renderMe(){
-  const m = me();
-  $('#meBtn').innerHTML = avatar(m, 'sm');
-  $('#meBtn').setAttribute('aria-label', 'حساب: ' + m.name);
-  $('#meBtn').title = m.name + ' @' + m.handle;
+  const btn = $('#meBtn');
+  if (!serverUser) {
+    btn.innerHTML = icon('user');
+    btn.setAttribute('aria-label', 'ورود به حساب'); btn.title = 'ورود به حساب';
+    return;
+  }
+  btn.innerHTML = avatar(serverUser, 'sm');
+  btn.setAttribute('aria-label', 'حساب: ' + serverUser.name);
+  btn.title = serverUser.name + ' @' + serverUser.handle;
 }
 function refreshCards(id){
   const p = postById(id); if (!p) return;
@@ -699,11 +707,17 @@ document.addEventListener('click', async e => {
       break;
     }
     case 'accounts': openAccounts(); break;
-    case 'logout': { try { await api('/auth/logout', {method:'POST'}); } catch (e) {} serverUser = null; if ($('#dlgAccounts').open) $('#dlgAccounts').close(); render(); toast('خارج شدی'); break; }
-    case 'switch': S.current = t.dataset.uid; save(); $('#dlgAccounts').close(); renderFeed(); render(); toast('حساب عوض شد'); break;
-    case 'new-acc': {
-      const a = newAccount(); while (byHandle(a.handle)) a.handle = 'user' + Math.floor(1000 + Math.random() * 9000);
-      S.accounts.push(a); S.current = a.id; save(); $('#dlgAccounts').close(); renderFeed(); render(); openProfileEdit();
+    case 'logout': {
+      serverUser = null;
+      if ($('#dlgAccounts').open) $('#dlgAccounts').close();
+      render(); toast('خارج شدی');
+      try {
+        const r = await api('/auth/logout', {method:'POST', keepalive:true});
+        if (!r.ok) throw new Error('logout');
+      } catch (e) {
+        await checkAuth(); render();
+        toast('خروج انجام نشد؛ دوباره تلاش کن.');
+      }
       break;
     }
     case 'edit-profile': if ($('#dlgAccounts').open) $('#dlgAccounts').close(); openProfileEdit(); break;
@@ -781,6 +795,7 @@ let pvT;
 $('#fUrl').addEventListener('input', () => { clearTimeout(pvT); pvT = setTimeout(renderPv, 300); });
 $('#fName').addEventListener('input', e => { e.target.dataset.auto = e.target.value ? '0' : ''; const n = $('#pvName'); if (n) n.textContent = e.target.value.trim() || (pvHost ? guessName(pvHost) : ''); });
 function openCompose(){
+  if (!serverUser) { showSignup(); return; }
   $('#cmpForm').reset(); setImg(null); clearErrs($('#cmpForm'));
   $('#fName').dataset.auto = '';
   if (F.cat >= 0 && F.cat !== EXPIRED) $('#fCat').value = String(F.cat);
@@ -855,12 +870,12 @@ $('#cmpForm').addEventListener('submit', e => {
 
 /* ---------- حساب‌ها ---------- */
 function openAccounts(){
-  $('#accList').innerHTML = S.accounts.map(a => `<li>${avatar(a, 'sm')}<div class="t"><bdi>${esc(a.name)}</bdi><span>@${esc(a.handle)}</span></div>${a.id === S.current ? '<span class="small">فعلی</span>' : `<button class="btn btn-line btn-sm" data-act="switch" data-uid="${a.id}">ورود</button>`}</li>`).join('')
-    + (serverUser ? `<li>${avatar(serverUser, 'sm')}<div class="t"><bdi>خروج از اکانت سرور</bdi><span>@${esc(serverUser.handle)} — روی این دستگاه خارج می‌شوی</span></div><button class="btn btn-line btn-sm" data-act="logout">خروج</button></li>` : '');
+  if (!serverUser) { if (authDown) showAuthDown(); else showSignup(); return; }
+  $('#accList').innerHTML = `<li>${avatar(serverUser, 'sm')}<div class="t"><bdi>${esc(serverUser.name)}</bdi><span>@${esc(serverUser.handle)}</span></div><button class="btn btn-line btn-sm" data-act="logout">خروج</button></li>`;
   $('#dlgAccounts').showModal();
 }
 function openProfileEdit(){
-  const m = me(); clearErrs($('#prfForm'));
+  const m = me(); if (!m) return; clearErrs($('#prfForm'));
   $('#pName').value = m.name; $('#pHandle').value = m.handle; $('#pBio').value = m.bio || '';
   $('#pHandle').disabled = !!serverUser;
   $('#pHandle').title = serverUser ? 'نام کاربری سرور فعلاً قابل تغییر نیست' : '';
