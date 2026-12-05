@@ -115,6 +115,9 @@ bdi{unicode-bidi:isolate}
 .topic-sec{font-size:13px;font-weight:600;color:var(--ink-2);margin:18px 20px 2px}
 .signup .sgn-body{padding:16px 20px 20px}
 .signup .sgn-body .small{display:block;margin-top:12px;color:var(--ink-3)}
+.auth-err{display:none;margin:0 0 12px;padding:10px 12px;border:1px solid var(--dead);border-radius:8px;color:var(--dead);font-size:13px}
+.auth-err.show{display:block}
+.signup .alt{margin-top:14px;font-size:14px}
 .cat-list span{color:var(--ink-3);font-size:12px}
 
 .rail .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 0 6px;margin-bottom:16px}
@@ -509,7 +512,7 @@ dialog::backdrop{background:rgba(10,10,9,.5)}
     <h2 id="accTitle">حساب‌ها</h2>
   </div>
   <div class="dlg-body">
-    <p class="small">حساب‌ها فقط روی همین مرورگر ذخیره می‌شوند.</p>
+    <p class="small">اکانت سرور با ورود و خروج مدیریت می‌شود؛ پست‌ها و فعالیت‌ها روی همین مرورگر می‌مانند.</p>
     <ul class="acc-list" id="accList"></ul>
   </div>
   <div class="dlg-foot">
@@ -727,6 +730,32 @@ document.addEventListener('error', e => { const im = e.target; if (im.classList 
 function me(){ return S.accounts.find(a => a.id === S.current); }
 function isGuest(a){ return a && a.name === 'مهمان' && /^user\d{4}$/.test(a.handle); }
 function needsAccount(){ const m = me(); return !m || isGuest(m); }
+
+/* ---------- اکانت سرور (بک‌اند واقعی) ---------- */
+let serverUser = null, authChecked = false, authDown = false;
+async function api(path, opts){
+  const r = await fetch('/api' + path, Object.assign({credentials:'include', headers:{'Content-Type':'application/json'}}, opts || {}));
+  let d = null; try { d = await r.json(); } catch (e) {}
+  return {ok:r.ok, status:r.status, data:d};
+}
+async function checkAuth(){
+  try {
+    const r = await api('/auth/me');
+    if (r.ok && r.data && r.data.user) serverUser = r.data.user;
+    else if (r.status === 401) serverUser = null;
+    else authDown = true;
+  } catch (e) { authDown = true; }
+  authChecked = true;
+  return !!serverUser;
+}
+function syncLocalAccount(u){
+  const m = me();
+  if (m) Object.assign(m, {name:u.name, handle:u.handle, bio:u.bio || ''});
+  else { const a = {id:uid('a'), name:u.name, handle:u.handle, bio:u.bio || '', joined:new Date().toISOString().slice(0, 10)}; S.accounts.push(a); S.current = a.id; }
+  save();
+}
+function showAuthErr(id, msg){ const el = document.getElementById(id); if (el) { el.textContent = msg; el.classList.add('show'); } }
+function hideAuthErr(id){ const el = document.getElementById(id); if (el) el.classList.remove('show'); }
 function account(id){ return id === 'sys' ? SYSTEM : (SOURCE_BY_ID.get(id) || S.accounts.find(a => a.id === id) || {id, name:'حساب حذف‌شده', handle:'deleted', joined:'2026-12-05'}); }
 function byHandle(h){ h = String(h).toLowerCase(); if (h === SYSTEM.handle) return SYSTEM; return SOURCES.find(s => s.handle.toLowerCase() === h) || S.accounts.find(a => a.handle.toLowerCase() === h); }
 function avatar(a, size = ''){
@@ -1077,7 +1106,9 @@ function parseRoute(){
 }
 function setNav(n){ $$('[data-nav]').forEach(a => a.dataset.nav === n ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')); }
 function render(){
-  if (needsAccount()) { showSignup(); return; }
+  if (!authChecked) return; // هنوز وضعیت ورود مشخص نشده
+  if (authDown) { showAuthDown(); return; }
+  if (!serverUser) { showSignup(); return; }
   const r = parseRoute(), feed = $('#viewFeed'), other = $('#viewOther');
   const wasFeed = curRoute.name === 'feed' && !feed.hidden;
   if (wasFeed && r.name !== 'feed') feedScroll = window.scrollY;
@@ -1163,7 +1194,7 @@ async function share(p){
 function goFeed(){ if (curRoute.name !== 'feed') { feedScroll = 0; location.hash = F.src === 'following' ? '#/following' : '#/'; } else window.scrollTo(0, 0); }
 let navInside = false;
 
-document.addEventListener('click', e => {
+document.addEventListener('click', async e => {
   const c = e.target.closest('[data-close]');
   if (c) { c.closest('dialog').close(); return; }
   const t = e.target.closest('[data-act]');
@@ -1221,6 +1252,7 @@ document.addEventListener('click', e => {
       break;
     }
     case 'accounts': openAccounts(); break;
+    case 'logout': { try { await api('/auth/logout', {method:'POST'}); } catch (e) {} serverUser = null; if ($('#dlgAccounts').open) $('#dlgAccounts').close(); render(); toast('خارج شدی'); break; }
     case 'switch': S.current = t.dataset.uid; save(); $('#dlgAccounts').close(); renderFeed(); render(); toast('حساب عوض شد'); break;
     case 'new-acc': {
       const a = newAccount(); while (byHandle(a.handle)) a.handle = 'user' + Math.floor(1000 + Math.random() * 9000);
@@ -1376,15 +1408,18 @@ $('#cmpForm').addEventListener('submit', e => {
 
 /* ---------- حساب‌ها ---------- */
 function openAccounts(){
-  $('#accList').innerHTML = S.accounts.map(a => `<li>${avatar(a, 'sm')}<div class="t"><bdi>${esc(a.name)}</bdi><span>@${esc(a.handle)}</span></div>${a.id === S.current ? '<span class="small">فعلی</span>' : `<button class="btn btn-line btn-sm" data-act="switch" data-uid="${a.id}">ورود</button>`}</li>`).join('');
+  $('#accList').innerHTML = S.accounts.map(a => `<li>${avatar(a, 'sm')}<div class="t"><bdi>${esc(a.name)}</bdi><span>@${esc(a.handle)}</span></div>${a.id === S.current ? '<span class="small">فعلی</span>' : `<button class="btn btn-line btn-sm" data-act="switch" data-uid="${a.id}">ورود</button>`}</li>`).join('')
+    + (serverUser ? `<li>${avatar(serverUser, 'sm')}<div class="t"><bdi>خروج از اکانت سرور</bdi><span>@${esc(serverUser.handle)} — روی این دستگاه خارج می‌شوی</span></div><button class="btn btn-line btn-sm" data-act="logout">خروج</button></li>` : '');
   $('#dlgAccounts').showModal();
 }
 function openProfileEdit(){
   const m = me(); clearErrs($('#prfForm'));
   $('#pName').value = m.name; $('#pHandle').value = m.handle; $('#pBio').value = m.bio || '';
+  $('#pHandle').disabled = !!serverUser;
+  $('#pHandle').title = serverUser ? 'نام کاربری سرور فعلاً قابل تغییر نیست' : '';
   $('#dlgProfile').showModal(); $('#pName').focus();
 }
-$('#prfForm').addEventListener('submit', e => {
+$('#prfForm').addEventListener('submit', async e => {
   e.preventDefault();
   const form = e.target; clearErrs(form);
   const m = me(), name = $('#pName').value.trim(), handle = $('#pHandle').value.trim().replace(/^@/, ''), bio = $('#pBio').value.trim();
@@ -1393,6 +1428,11 @@ $('#prfForm').addEventListener('submit', e => {
   if (!/^[A-Za-z0-9_]{3,15}$/.test(handle)) { fieldErr(form, 'phandle', 'فقط حرف انگلیسی، عدد یا _، بین ۳ تا ۱۵ نویسه.'); ok = false; }
   else { const o = byHandle(handle); if ((o && o.id !== m.id) || handle.toLowerCase() === 'deleted') { fieldErr(form, 'phandle', 'این شناسه گرفته شده.'); ok = false; } }
   if (!ok) return;
+  if (serverUser) {
+    const r = await api('/auth/me', {method:'PATCH', body:JSON.stringify({name, bio})});
+    if (!r.ok) { toast('تغییرات روی سرور ذخیره نشد؛ دوباره تلاش کن.'); return; }
+    serverUser = r.data.user;
+  }
   const old = {name:m.name, handle:m.handle, bio:m.bio};
   Object.assign(m, {name, handle, bio});
   if (!save()) { Object.assign(m, old); return; }
@@ -1401,37 +1441,104 @@ $('#prfForm').addEventListener('submit', e => {
   toast('ذخیره شد');
 });
 
-/* ---------- ساخت اکانت اجباری ---------- */
+/* ---------- ساخت اکانت اجباری (سرور) ---------- */
+function showAuthDown(){
+  const feed = $('#viewFeed'), other = $('#viewOther');
+  feed.hidden = true; other.hidden = false;
+  setNav('');
+  other.innerHTML = `<section class="panel signup"><div class="bar"><h1 style="flex:1">ارتباط برقرار نشد</h1></div><div class="sgn-body">`
+    + `<p class="note-line">ارتباط با سرور اکانت برقرار نشد. اینترنتت را چک کن و دوباره تلاش کن.</p>`
+    + `<button class="btn btn-primary" id="authRetry">تلاش دوباره</button></div></section>`;
+  document.title = 'ارتباط برقرار نشد — Everything for Free';
+  window.scrollTo(0, 0);
+  $('#authRetry').addEventListener('click', async () => {
+    const b = $('#authRetry'); b.disabled = true; b.textContent = 'در حال بررسی…';
+    authDown = false; authChecked = false;
+    await checkAuth(); render();
+  });
+}
 function showSignup(){
   const feed = $('#viewFeed'), other = $('#viewOther');
   feed.hidden = true; other.hidden = false;
   setNav('');
   other.innerHTML = `<section class="panel signup"><div class="bar"><h1 style="flex:1">ساخت اکانت<small>برای ورود به فید</small></h1></div><div class="sgn-body">`
     + `<p class="note-line">برای دیدن پست‌ها و انتشار در فید، اول یک اکانت بساز. نام و شناسه‌ات زیر پست‌ها و کامنت‌هایت دیده می‌شود.</p>`
+    + `<p class="auth-err" id="sgnErr"></p>`
     + `<form id="sgnForm" novalidate>`
     + `<div class="field" data-f="name"><label for="sgnName">نام نمایشی <span class="req">*</span></label><input id="sgnName" type="text" maxlength="40" autocomplete="off" placeholder="مثلاً: علی"><p class="err"></p></div>`
     + `<div class="field" data-f="handle"><label for="sgnHandle">نام کاربری <span class="req">*</span></label><input id="sgnHandle" type="text" maxlength="15" dir="ltr" autocomplete="off" placeholder="username"><p class="help"><span>فقط حرف انگلیسی، عدد یا _، بین ۳ تا ۱۵ نویسه</span></p><p class="err"></p></div>`
+    + `<div class="field" data-f="password"><label for="sgnPass">گذرواژه <span class="req">*</span></label><input id="sgnPass" type="password" minlength="8" maxlength="128" autocomplete="new-password" placeholder="حداقل ۸ نویسه"><p class="help"><span>گذرواژه‌ات را جایی امن نگه دار؛ فراموشش کنی راه برگشت ندارد</span></p><p class="err"></p></div>`
     + `<div class="field" data-f="bio"><label for="sgnBio">درباره (اختیاری)</label><input id="sgnBio" type="text" maxlength="120" autocomplete="off" placeholder="یک جمله درباره خودت"></div>`
-    + `<button class="btn btn-primary" type="submit">ساخت اکانت و ورود به فید</button></form>`
-    + `<p class="small">اکانت روی همین مرورگر ذخیره می‌شود؛ اگر حافظهٔ مرورگر پاک شود، اکانت هم پاک می‌شود.</p>`
+    + `<button class="btn btn-primary" type="submit" id="sgnBtn">ساخت اکانت و ورود به فید</button></form>`
+    + `<p class="alt">قبلاً اکانت ساختی؟ <a href="#" id="goLogin">ورود</a></p>`
+    + `<p class="small">اکانت روی سرور سایت ذخیره می‌شود و با همان نام کاربری و گذرواژه از هر دستگاهی می‌توانی وارد شوی.</p>`
     + `</div></section>`;
   document.title = 'ساخت اکانت — Everything for Free';
   window.scrollTo(0, 0);
   $('#sgnName').focus();
-  $('#sgnForm').addEventListener('submit', e => {
+  $('#goLogin').addEventListener('click', e => { e.preventDefault(); showLogin(); });
+  $('#sgnForm').addEventListener('submit', async e => {
     e.preventDefault();
-    const form = e.target; clearErrs(form);
-    const name = $('#sgnName').value.trim(), handle = $('#sgnHandle').value.trim().replace(/^@/, ''), bio = $('#sgnBio').value.trim();
+    const form = e.target; clearErrs(form); hideAuthErr('sgnErr');
+    const name = $('#sgnName').value.trim(), handle = $('#sgnHandle').value.trim().replace(/^@/, ''), pass = $('#sgnPass').value, bio = $('#sgnBio').value.trim();
     let ok = true;
     if (!name) { fieldErr(form, 'name', 'نام خالی نباشد.'); ok = false; }
     if (!/^[A-Za-z0-9_]{3,15}$/.test(handle)) { fieldErr(form, 'handle', 'فقط حرف انگلیسی، عدد یا _، بین ۳ تا ۱۵ نویسه.'); ok = false; }
-    else { const o = byHandle(handle), m0 = me(); if ((o && (!m0 || o.id !== m0.id)) || handle.toLowerCase() === 'deleted') { fieldErr(form, 'handle', 'این شناسه گرفته شده.'); ok = false; } }
+    if (!pass || pass.length < 8) { fieldErr(form, 'password', 'گذرواژه باید حداقل ۸ نویسه باشد.'); ok = false; }
     if (!ok) return;
-    const m = me();
-    if (m) Object.assign(m, {name, handle, bio});
-    else { const a = {id:uid('a'), name, handle, bio, joined:new Date().toISOString().slice(0, 10)}; S.accounts.push(a); S.current = a.id; }
-    if (!save()) return;
-    toast('خوش آمدی ' + name);
+    const btn = $('#sgnBtn'); btn.disabled = true; btn.textContent = 'در حال ساخت…';
+    let r;
+    try { r = await api('/auth/signup', {method:'POST', body:JSON.stringify({name, handle, password:pass, bio})}); }
+    catch (err) { showAuthErr('sgnErr', 'ارتباط با سرور برقرار نشد؛ دوباره تلاش کن.'); btn.disabled = false; btn.textContent = 'ساخت اکانت و ورود به فید'; return; }
+    if (!r.ok) {
+      btn.disabled = false; btn.textContent = 'ساخت اکانت و ورود به فید';
+      if (r.status === 409 || (r.data && r.data.field === 'handle')) { fieldErr(form, 'handle', 'این نام کاربری گرفته شده است.'); return; }
+      if (r.data && r.data.field) { fieldErr(form, r.data.field, r.data.message || 'مقدار درست نیست.'); return; }
+      if (r.status === 429) { showAuthErr('sgnErr', 'تعداد تلاش‌ها زیاد شد؛ یک دقیقه صبر کن.'); return; }
+      showAuthErr('sgnErr', 'خطایی پیش آمد؛ دوباره تلاش کن.'); return;
+    }
+    serverUser = r.data.user; syncLocalAccount(serverUser);
+    toast('خوش آمدی ' + serverUser.name);
+    render();
+  });
+}
+function showLogin(){
+  const feed = $('#viewFeed'), other = $('#viewOther');
+  feed.hidden = true; other.hidden = false;
+  setNav('');
+  other.innerHTML = `<section class="panel signup"><div class="bar"><h1 style="flex:1">ورود<small>به اکانتت</small></h1></div><div class="sgn-body">`
+    + `<p class="note-line">با نام کاربری و گذرواژه‌ای که موقع ساخت اکانت دادی وارد شو.</p>`
+    + `<p class="auth-err" id="lgnErr"></p>`
+    + `<form id="lgnForm" novalidate>`
+    + `<div class="field" data-f="handle"><label for="lgnHandle">نام کاربری <span class="req">*</span></label><input id="lgnHandle" type="text" maxlength="15" dir="ltr" autocomplete="username" placeholder="username"><p class="err"></p></div>`
+    + `<div class="field" data-f="password"><label for="lgnPass">گذرواژه <span class="req">*</span></label><input id="lgnPass" type="password" autocomplete="current-password" placeholder="گذرواژه"><p class="err"></p></div>`
+    + `<button class="btn btn-primary" type="submit" id="lgnBtn">ورود</button></form>`
+    + `<p class="alt">حساب نداری؟ <a href="#" id="goSignup">ساخت اکانت</a></p>`
+    + `</div></section>`;
+  document.title = 'ورود — Everything for Free';
+  window.scrollTo(0, 0);
+  $('#lgnHandle').focus();
+  $('#goSignup').addEventListener('click', e => { e.preventDefault(); showSignup(); });
+  $('#lgnForm').addEventListener('submit', async e => {
+    e.preventDefault();
+    const form = e.target; clearErrs(form); hideAuthErr('lgnErr');
+    const handle = $('#lgnHandle').value.trim().replace(/^@/, ''), pass = $('#lgnPass').value;
+    let ok = true;
+    if (!handle) { fieldErr(form, 'handle', 'نام کاربری را بنویس.'); ok = false; }
+    if (!pass) { fieldErr(form, 'password', 'گذرواژه را بنویس.'); ok = false; }
+    if (!ok) return;
+    const btn = $('#lgnBtn'); btn.disabled = true; btn.textContent = 'در حال ورود…';
+    let r;
+    try { r = await api('/auth/login', {method:'POST', body:JSON.stringify({handle, password:pass})}); }
+    catch (err) { showAuthErr('lgnErr', 'ارتباط با سرور برقرار نشد؛ دوباره تلاش کن.'); btn.disabled = false; btn.textContent = 'ورود'; return; }
+    if (!r.ok) {
+      btn.disabled = false; btn.textContent = 'ورود';
+      if (r.status === 401) { showAuthErr('lgnErr', 'نام کاربری یا گذرواژه اشتباه است.'); return; }
+      if (r.status === 429) { showAuthErr('lgnErr', 'تعداد تلاش‌ها زیاد شد؛ یک دقیقه صبر کن.'); return; }
+      showAuthErr('lgnErr', 'خطایی پیش آمد؛ دوباره تلاش کن.'); return;
+    }
+    serverUser = r.data.user; syncLocalAccount(serverUser);
+    toast('خوش آمدی ' + serverUser.name);
     render();
   });
 }
@@ -1449,13 +1556,12 @@ try { matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ev =
 /* ---------- شروع ---------- */
 hydrateIcons();
 applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
-$('#foot').innerHTML = 'داده‌ها: ۴ و ۵ دسامبر ۲۰۲۶. اکانت، لایک، کامنت، گزارش و پست‌ها روی همین مرورگر ذخیره می‌شوند. <a href="index.html">درباره Everything for Free</a>';
+$('#foot').innerHTML = 'داده‌ها: ۴ و ۵ دسامبر ۲۰۲۶. اکانت روی سرور سایت ذخیره می‌شود؛ لایک، کامنت، گزارش و پست‌ها فعلاً روی همین مرورگر می‌مانند. <a href="index.html">درباره Everything for Free</a>';
 if (!storageOK) toast('حافظه مرورگر در دسترس نیست؛ تغییرها ذخیره نمی‌شوند.');
 save();
 { const r0 = parseRoute(); F.src = r0.src || 'all'; F.page = r0.page || 1; }
-renderFeed();
 window.addEventListener('hashchange', () => { navInside = true; render(); });
-render();
+checkAuth().then(() => { renderFeed(); render(); });
 
 </script>
 </body>

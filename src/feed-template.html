@@ -115,6 +115,9 @@ bdi{unicode-bidi:isolate}
 .topic-sec{font-size:13px;font-weight:600;color:var(--ink-2);margin:18px 20px 2px}
 .signup .sgn-body{padding:16px 20px 20px}
 .signup .sgn-body .small{display:block;margin-top:12px;color:var(--ink-3)}
+.auth-err{display:none;margin:0 0 12px;padding:10px 12px;border:1px solid var(--dead);border-radius:8px;color:var(--dead);font-size:13px}
+.auth-err.show{display:block}
+.signup .alt{margin-top:14px;font-size:14px}
 .cat-list span{color:var(--ink-3);font-size:12px}
 
 .rail .box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 0 6px;margin-bottom:16px}
@@ -509,7 +512,7 @@ dialog::backdrop{background:rgba(10,10,9,.5)}
     <h2 id="accTitle">حساب‌ها</h2>
   </div>
   <div class="dlg-body">
-    <p class="small">حساب‌ها فقط روی همین مرورگر ذخیره می‌شوند.</p>
+    <p class="small">اکانت سرور با ورود و خروج مدیریت می‌شود؛ پست‌ها و فعالیت‌ها روی همین مرورگر می‌مانند.</p>
     <ul class="acc-list" id="accList"></ul>
   </div>
   <div class="dlg-foot">
