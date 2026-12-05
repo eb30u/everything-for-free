@@ -25,6 +25,7 @@ import json
 import os
 import re
 import secrets
+import socket
 import sqlite3
 import threading
 import time
@@ -51,19 +52,32 @@ RESERVED = {
 }
 SITE_HOST = "everything4free.dpdns.org"
 
-# Rate limit: 5 attempts / 60 s per IP per endpoint (login, signup).
+BIO_MAX = 160          # same limit for signup and profile edit (F-5)
+SESSIONS_PER_USER = 10  # oldest active sessions beyond this are dropped (F-9)
+SOCKET_TIMEOUT = 10     # seconds; a half-sent body can't hold a thread forever (F-10)
+CTRL_RE = re.compile(r"[\x00-\x1f\x7f]")
+
+# Rate limits per IP: 5 / 60 s for login and signup; 60 / 60 s for every API
+# request as a gentle global limit (F-8).
 RLIMIT = 5
+RLIMIT_ALL = 60
 RWINDOW = 60.0
 _rl = {}
 _rl_lock = threading.Lock()
+_rl_sweep = [0.0]
 
 
-def rl_allow(ip, key):
+def rl_allow(ip, key, limit=RLIMIT):
     now = time.monotonic()
     k = (ip, key)
     with _rl_lock:
+        # Drop keys whose window is empty so the dict can't grow forever (F-6).
+        if now - _rl_sweep[0] > RWINDOW:
+            for kk in [kk for kk, v in _rl.items() if not v or now - v[-1] >= RWINDOW]:
+                del _rl[kk]
+            _rl_sweep[0] = now
         ts = [t for t in _rl.get(k, []) if now - t < RWINDOW]
-        if len(ts) >= RLIMIT:
+        if len(ts) >= limit:
             _rl[k] = ts
             return False
         ts.append(now)
@@ -121,10 +135,12 @@ def pub_user(row):
 
 def _pw_hash(password):
     digest = hashlib.sha256(password.encode("utf-8")).digest()
-    return bcrypt.hashpw(digest, bcrypt.gensalt()).decode()
+    return bcrypt.hashpw(digest, bcrypt.gensalt(rounds=12)).decode()
 
 
 def _pw_check(password, stored):
+    if not isinstance(password, str) or not isinstance(stored, str):
+        return False  # e.g. {"password": 123} must be a clean 401, not a crash (F-3)
     digest = hashlib.sha256(password.encode("utf-8")).digest()
     try:
         return bcrypt.checkpw(digest, stored.encode())
@@ -144,7 +160,12 @@ def new_session(user_id, ip, ua):
         DB.execute(
             "INSERT INTO sessions(id, user_id, created_at, expires_at, ip, user_agent)"
             " VALUES(?,?,?,?,?,?)",
-            (_sid(token), user_id, now_iso(), exp.isoformat(timespec="seconds"), ip, ua),
+            (_sid(token), user_id, now_iso(), exp.isoformat(timespec="seconds"), ip, ua[:300]),
+        )
+        DB.execute(
+            "DELETE FROM sessions WHERE user_id = ? AND id NOT IN ("
+            " SELECT id FROM sessions WHERE user_id = ? ORDER BY created_at DESC, rowid DESC LIMIT ?)",
+            (user_id, user_id, SESSIONS_PER_USER),
         )
         DB.commit()
     return token
@@ -179,11 +200,25 @@ def session_cookie(token, max_age=None):
     )
 
 
+def _text(body, key):
+    """Strings only: {"name": 123} is rejected instead of silently becoming "123"."""
+    v = body.get(key)
+    if v is None:
+        return ""
+    if not isinstance(v, str):
+        return None
+    return v.strip()
+
+
 def validate_signup(body):
-    name = str(body.get("name") or "").strip()
-    handle = str(body.get("handle") or "").strip()
+    name = _text(body, "name")
+    handle = _text(body, "handle")
     password = body.get("password") or ""
-    bio = str(body.get("bio") or "").strip()
+    bio = _text(body, "bio")
+    if name is None or handle is None or bio is None:
+        return None, ("name" if name is None else "handle" if handle is None else "bio", "مقدار نامعتبر است.")
+    if CTRL_RE.search(name) or CTRL_RE.search(bio):
+        return None, ("name" if CTRL_RE.search(name) else "bio", "نویسهٔ کنترلی (مثل خط جدید) مجاز نیست.")
     if not name or len(name) > 40:
         return None, ("name", "نام نمایشی باید ۱ تا ۴۰ نویسه باشد.")
     if not HANDLE_RE.match(handle):
@@ -192,17 +227,21 @@ def validate_signup(body):
         return None, ("handle", "این نام کاربری رزرو شده است.")
     if not isinstance(password, str) or not (8 <= len(password) <= 128):
         return None, ("password", "گذرواژه باید حداقل ۸ نویسه باشد.")
-    if len(bio) > 120:
-        return None, ("bio", "درباره حداکثر ۱۲۰ نویسه.")
+    if len(bio) > BIO_MAX:
+        return None, ("bio", "درباره حداکثر ۱۶۰ نویسه.")
     return {"name": name, "handle": handle, "password": password, "bio": bio}, None
 
 
 def validate_profile(body):
-    name = str(body.get("name") or "").strip()
-    bio = str(body.get("bio") or "").strip()
+    name = _text(body, "name")
+    bio = _text(body, "bio")
+    if name is None or bio is None:
+        return None, ("name" if name is None else "bio", "مقدار نامعتبر است.")
+    if CTRL_RE.search(name) or CTRL_RE.search(bio):
+        return None, ("name" if CTRL_RE.search(name) else "bio", "نویسهٔ کنترلی (مثل خط جدید) مجاز نیست.")
     if not name or len(name) > 40:
         return None, ("name", "نام نمایشی باید ۱ تا ۴۰ نویسه باشد.")
-    if len(bio) > 160:
+    if len(bio) > BIO_MAX:
         return None, ("bio", "درباره حداکثر ۱۶۰ نویسه.")
     return {"name": name, "bio": bio}, None
 
@@ -212,24 +251,55 @@ class Handler(BaseHTTPRequestHandler):
     # avoids the BaseHTTPRequestHandler keep-alive races (spurious 400s seen
     # with pooled proxy connections). Auth traffic is low-volume; fine.
     protocol_version = "HTTP/1.0"
+    timeout = SOCKET_TIMEOUT          # F-10: StreamRequestHandler sets this on the socket
+    def version_string(self):  # F-12: no "BaseHTTP/0.6 Python/3.x" banner
+        return "eff-api"
 
     def log_message(self, fmt, *args):
-        # One line per request into stderr (journald), standard format.
-        print(f"{self.address_string()} {fmt % args}", flush=True)
+        # One line per request into stderr (journald), with the real client IP.
+        print(f"{self.client_ip()} {fmt % args}", flush=True)
 
     def client_ip(self):
         # Behind Caddy (localhost peer) the real client IP is X-Forwarded-For.
-        # The backend only listens on 127.0.0.1, so the peer is always Caddy.
+        # Caddy >= 2.5 ignores a client-sent X-Forwarded-For and sets its own;
+        # if it ever appended instead, the LAST value is the one Caddy added,
+        # so take that one — never the first, which a client controls (F-2).
         if self.client_address[0] in ("127.0.0.1", "::1"):
             xff = self.headers.get("X-Forwarded-For")
             if xff:
-                return xff.split(",")[0].strip()
+                last = xff.split(",")[-1].strip()
+                if last:
+                    return last
         return self.client_address[0]
 
+    def handle_one_request(self):
+        # Any unexpected error (DB locked, bcrypt, bug) becomes a JSON 500
+        # instead of a dropped connection (F-44). Socket timeouts just close.
+        try:
+            super().handle_one_request()
+        except (socket.timeout, TimeoutError, ConnectionError):
+            self.close_connection = True
+        except Exception as e:  # noqa: BLE001
+            print(f"ERROR {type(e).__name__}: {e}", flush=True)
+            try:
+                self.send_json(500, {"error": "server_error"})
+            except Exception:
+                pass
+            self.close_connection = True
+
+    def too_many(self):
+        body = {"error": "too_many", "message": "تعداد تلاش‌ها زیاد شد؛ یک دقیقه صبر کن."}
+        return self.send_json(429, body, extra_headers={"Retry-After": str(int(RWINDOW))})  # F-7
+
+    def global_limit_ok(self):
+        return rl_allow(self.client_ip(), "*", RLIMIT_ALL)
+
     # ---- helpers ----
-    def send_json(self, status, obj, cookies=None):
+    def send_json(self, status, obj, cookies=None, extra_headers=None):
         body = json.dumps(obj, ensure_ascii=False).encode("utf-8")
         self.send_response(status)
+        for k, v in (extra_headers or {}).items():
+            self.send_header(k, v)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Cache-Control", "no-store")
         self.send_header("X-Content-Type-Options", "nosniff")
@@ -272,6 +342,8 @@ class Handler(BaseHTTPRequestHandler):
     # ---- routes ----
     def do_GET(self):
         path = urlparse(self.path).path
+        if path != "/api/health" and not self.global_limit_ok():
+            return self.too_many()
         if path == "/api/health":
             return self.send_json(200, {"ok": True})
         if path == "/api/auth/me":
@@ -283,25 +355,30 @@ class Handler(BaseHTTPRequestHandler):
 
     def do_POST(self):
         path = urlparse(self.path).path
+        if path not in ("/api/auth/signup", "/api/auth/login", "/api/auth/logout"):
+            return self.send_json(404, {"error": "not_found"})  # 404 before the Origin check
         if not self.origin_ok():
             return self.send_json(403, {"error": "forbidden"})
+        if not self.global_limit_ok():
+            return self.too_many()
         ip = self.client_ip()
         if path == "/api/auth/signup":
             if not rl_allow(ip, "signup"):
-                return self.send_json(429, {"error": "too_many", "message": "تعداد تلاش‌ها زیاد شد؛ یک دقیقه صبر کن."})
+                return self.too_many()
             body = self.read_json()
             if body is None:
                 return self.send_json(400, {"error": "bad_json"})
             data, err = validate_signup(body)
             if err:
                 return self.send_json(400, {"error": "validation", "field": err[0], "message": err[1]})
+            pw_hash = _pw_hash(data["password"])  # ~250 ms; outside the DB lock (F-4)
             with _db_lock:
                 try:
                     cur = DB.execute(
                         "INSERT INTO users(handle, name, bio, password_hash, created_at)"
                         " VALUES(?,?,?,?,?)",
                         (data["handle"], data["name"], data["bio"],
-                         _pw_hash(data["password"]), now_iso()),
+                         pw_hash, now_iso()),
                     )
                     DB.commit()
                 except sqlite3.IntegrityError:
@@ -312,12 +389,16 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(201, {"user": pub_user(row)}, [session_cookie(token)])
         if path == "/api/auth/login":
             if not rl_allow(ip, "login"):
-                return self.send_json(429, {"error": "too_many", "message": "تعداد تلاش‌ها زیاد شد؛ یک دقیقه صبر کن."})
+                return self.too_many()
             body = self.read_json()
             if body is None:
                 return self.send_json(400, {"error": "bad_json"})
-            handle = str(body.get("handle") or "").strip()
-            password = body.get("password") or ""
+            handle = body.get("handle")
+            password = body.get("password")
+            if not isinstance(handle, str) or not isinstance(password, str):  # F-3
+                return self.send_json(400, {"error": "validation", "field": "password",
+                                            "message": "نام کاربری و گذرواژه باید متن باشند."})
+            handle = handle.strip()
             with _db_lock:
                 row = DB.execute(
                     "SELECT * FROM users WHERE handle = ? COLLATE NOCASE", (handle,)
@@ -338,6 +419,8 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(404, {"error": "not_found"})
         if not self.origin_ok():
             return self.send_json(403, {"error": "forbidden"})
+        if not self.global_limit_ok():
+            return self.too_many()
         user = user_from_token(self.cookie_token())
         if not user:
             return self.send_json(401, {"error": "unauthorized"})
@@ -353,6 +436,26 @@ class Handler(BaseHTTPRequestHandler):
             DB.commit()
             row = DB.execute("SELECT * FROM users WHERE id = ?", (user["id"],)).fetchone()
         return self.send_json(200, {"user": pub_user(row)})
+
+    # F-11: other methods get JSON, not Python's default HTML 501 page.
+    def _method_not_allowed(self):
+        path = urlparse(self.path).path
+        allow = {"/api/health": "GET", "/api/auth/me": "GET, PATCH",
+                 "/api/auth/signup": "POST", "/api/auth/login": "POST", "/api/auth/logout": "POST"}
+        if path not in allow:
+            return self.send_json(404, {"error": "not_found"})
+        return self.send_json(405, {"error": "method_not_allowed"}, extra_headers={"Allow": allow[path]})
+
+    do_PUT = do_DELETE = do_OPTIONS = do_TRACE = do_CONNECT = _method_not_allowed
+
+    def do_HEAD(self):
+        # Same status/headers as GET would give for health; no body.
+        path = urlparse(self.path).path
+        self.send_response(200 if path == "/api/health" else 404)
+        self.send_header("Content-Type", "application/json; charset=utf-8")
+        self.send_header("Cache-Control", "no-store")
+        self.send_header("Content-Length", "0")
+        self.end_headers()
 
 
 if __name__ == "__main__":
