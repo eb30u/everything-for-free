@@ -1,12 +1,12 @@
 # رایگان‌ها — اطلاعات خام (بدون تکرار)
 
-گردآوری ۴ تا ۸ دسامبر ۲۰۲۶؛ بیشتر موارد در ۴ و ۵ دسامبر بررسی شده‌اند؛ ۸۸ مورد تازه در موج ۱۶ (۶ و ۷ دسامبر) و ۱۰۴ مورد تازه در موج ۱۷ (۸ دسامبر) اضافه شد؛ دسته «موزیک و عکس و ویدیو» به موزیک، عکس، ویدیو و «سه‌بعدی و طراحی» جدا شد؛ بخش «اخبار هوش مصنوعی» با ۱۶ خبر در ۸ دسامبر اضافه شد؛ ۳۰ مورد تاریخ بررسی قدیمی‌تری دارند (تاریخ هر مورد کنار خودش آمده). تیرهای رایگان هفتگی عوض می‌شوند؛ قبل از ساختن چیزی روی سایت خودش دوباره چک کن. رله‌های چینی ترافیک را می‌بینند — داده حساس نفرست. کد ورود تلگرام را به هیچ ربات نده.
+گردآوری ۴ تا ۸ دسامبر ۲۰۲۶؛ بیشتر موارد در ۴ و ۵ دسامبر بررسی شده‌اند؛ ۸۸ مورد تازه در موج ۱۶ (۶ و ۷ دسامبر) و ۱۰۴ مورد تازه در موج ۱۷ (۸ دسامبر) اضافه شد؛ دسته «موزیک و عکس و ویدیو» به موزیک، عکس، ویدیو و «سه‌بعدی و طراحی» جدا شد؛ بخش «اخبار هوش مصنوعی» با ۱۶ خبر در ۸ دسامبر اضافه شد؛ بخش «هارنس‌های AI» با ۲۰ مورد در ۸ دسامبر اضافه شد؛ ۳۰ مورد تاریخ بررسی قدیمی‌تری دارند (تاریخ هر مورد کنار خودش آمده). تیرهای رایگان هفتگی عوض می‌شوند؛ قبل از ساختن چیزی روی سایت خودش دوباره چک کن. رله‌های چینی ترافیک را می‌بینند — داده حساس نفرست. کد ورود تلگرام را به هیچ ربات نده.
 
-تعداد: **1457 مورد** در 15 دسته.
+تعداد: **1475 مورد** در 16 دسته.
 
 
 
-## API و مدل AI (458)
+## API و مدل AI (456)
 
 - **100milionseek** — https://100milionseek.top — ۱۰۰ میلیون توکن در روز فقط برای DeepSeek V4.1 Flash با کانتکست ۱۹۸ هزار و ۵ درخواست در دقیقه؛ فقط ایمیل + چک انسانی بدون کارت؛ شروع ۱۲ نوامبر ۲۰۲۶ — ⚠️ رله است؛ داده حساس نفرست؛ وضعیت degraded با تاخیر زیاد — منبع: https://linux.do — تایید: 2026-12-05
 - **66API** — https://66api.ai — ادعای ۱۰ یوان کردیت آزمایشی API — ⚠️ سایت جدید تاییدنشده — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
@@ -92,7 +92,6 @@
 - **Dahono Router — Bansos Desember** — https://router.dahono.com/bansos — استخر ۱ میلیارد توکنی دسامبر ۲۰۲۶؛ هر اکانت تأییدشده یک بار قرعه با تا ۴ ری‌رول، جایزه ۳۰۰ هزار تا ۵۰ میلیون توکن برای مدل‌های پولی (Claude Opus 5.5، GPT-6 Luna و…) بدون مصرف موجودی؛ تا ۳۱ دسامبر ۲۰۲۶ ۲۳:۵۹ WIB — منبع: https://router.dahono.com/bansos — تایید: 2026-12-08
 - **DataFluxor** — https://datafluxor.com — ۲۵۰ کردیت در ماه بدون کارت — منبع: https://datafluxor.com — تایید: 2026-12-05
 - **Decodo** — https://decodo.com — ۱۰ هزار کردیت در ماه — منبع: https://decodo.com — تایید: 2026-12-04
-- **DeepAI Code** — https://deepai.org — اپ رایگان با روزی ۶۵ واحد و ۱۱ مدل رایگان از جمله Claude Opus 5.5 و GPT-6.1 و Gemini 4 — منبع: https://t.me/alstack — تایید: 2026-12-05
 - **DeepSeek** — https://platform.deepseek.com — ۵ میلیون توکن ثبت‌نام با ۳۰ روز اعتبار؛ خودش خیلی ارزان است — ⚠️ سطح رایگان دائمی ندارد، فقط اعتبار ثبت‌نام — منبع: https://platform.deepseek.com — تایید: 2026-12-04
 - **DeepSeek-OCR-2** — https://huggingface.co/deepseek-ai/DeepSeek-OCR-2 — مدل OCR باز؛ ۳ میلیارد پارامتر، Apache-2.0 — منبع: https://huggingface.co/deepseek-ai/DeepSeek-OCR-2 — تایید: 2026-12-05
 - **Devin SWE 2.1** — https://devin.ai — مدل Devin SWE 2.1 برای پلن‌های self-serve در Desktop و CLI تا ۸ دسامبر رایگان است — ⚠️ فقط تا ۸ دسامبر ۲۰۲۶ و فقط در Devin Desktop و CLI رایگان است، نه در سشن‌های ابری — منبع: https://docs.devin.ai/desktop/models — تایید: 2026-12-05
@@ -394,7 +393,6 @@
 - **Weir** — https://weir.ai — ۵۰۰۰ کردیت در ماه بدون کارت؛ X و Reddit برای ایجنت با MCP — منبع: https://weir.ai — تایید: 2026-12-05
 - **Wiro AI** — https://wiro.ai — تا ۲۰۰ دلار کردیت دانشجویی (ایمیل دانشگاهی، ۱۲ ماه)؛ یک API برای ۱٬۰۰۰+ مدل تصویر/ویدیو/صدا/زبان — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Wix Symphony** — https://www.wix.com — پلن رایگان دائمی با ۵۰۰ کردیت AI در ماه و سقف ۱۰۰ در روز، بدون کارت و بدون نیاز به وب‌سایت — منبع: https://x.com/404latitude/status/2129114104438915185 — تایید: 2026-12-05
-- **WorkBuddy** — https://workbuddy.ai — DeepSeek V4.1 Flash رایگان؛ مدل DeepSeek V4.1 Flash رایگان برای دو هفته برای همه کاربران، بدون کسر کردیت — ⚠️ ۱ تا ۱۴ دسامبر؛ فقط ۱ تا ۱۴ دسامبر رایگان؛ فقط داخل اپ WorkBuddy و کلید API مستقل نمی‌دهد — منبع: https://workbuddy.ai — تایید: 2026-12-05
 - **Wuwen** — https://wuwen.ai — کد ماهانه WUWEN_DEC_TOKEN_TICKET برای ۴۵ میلیون توکن؛ فقط ایمیل، بدون احراز هویت واقعی — ⚠️ سایت wuwen.ai خودش در دسترس نبود؛ کد تا ۹ دسامبر ۱۱:۵۱ منقضی می‌شود — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **X API** — https://docs.x.com — API ایکس فقط pay-per-use با حداکثر ۷۰ دلار کردیت یک‌باره بعد از خرید با کارت — ⚠️ از فوریه ۲۰۲۶ هیچ تیر رایگانی برای توسعه‌دهنده تازه نیست؛ بدون کارت هیچ‌چیز رایگانی نیست — منبع: https://www.outstand.so/blog/x-api-pricing — تایید: 2026-12-05
 - **X6AI** — https://linux.do — خوشه دسامبر LINUX DO؛ ۱۰۰۰+۱۰۰۰ کردیت — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
@@ -485,6 +483,29 @@
 - **اپل شاید اپ‌استور ایجنت‌های AI بسازد** — https://aisecwatch.com/changes/2026-W49 — ‏بلومبرگ می‌گوید اپل دارد Siri را به چت‌بات ایجنت کامل تبدیل می‌کند و شاید فروشگاه اپ برای ایجنت‌ها بسازد — منبع: https://aisecwatch.com/changes/2026-W49 — تایید: 2026-12-08
 - **Transformers هگر فیس: بارگذاری مدل بدون احراز هویت** — https://aisecwatch.com/changes/2026-W49 — ‏نسخه‌های قبل از ۵٫۲۵٫۰ اجازه می‌دهند کلاینت بدون احراز هویت هر مدلی را لود کند و با trust_remote_code کد اجرا کند (CVE-2026-145808) — منبع: https://aisecwatch.com/changes/2026-W49 — تایید: 2026-12-08
 - **F5 زنایتی را ۷۰۰ میلیون دلار خرید** — https://dailyaibrief.com/newsletters/cybersecurity-ai-weekly/2026-12-07-anthropic-and-openai-find-weaknesses-in-internet-cryptography-f5-agrees-to-buy-zenity-and-more-cybersecurity-ai-weekly-83 — ‏F5 شرکت امنیت ایجنت Zenity را حدود ۷۰۰ میلیون دلار خرید؛ Aikido هم ۳۷۰ میلیون دلار با ارزش ۴ میلیارد جذب کرد — منبع: https://dailyaibrief.com/newsletters/cybersecurity-ai-weekly/2026-12-07-anthropic-and-openai-find-weaknesses-in-internet-cryptography-f5-agrees-to-buy-zenity-and-more-cybersecurity-ai-weekly-83 — تایید: 2026-12-08
+
+## هارنس‌های AI (20)
+
+- **DeepAI Code** — https://deepai.org — اپ رایگان با روزی ۶۵ واحد و ۱۱ مدل رایگان از جمله Claude Opus 5.5 و GPT-6.1 و Gemini 4 — منبع: https://t.me/alstack — تایید: 2026-12-05
+- **WorkBuddy** — https://workbuddy.ai — DeepSeek V4.1 Flash رایگان؛ مدل DeepSeek V4.1 Flash رایگان برای دو هفته برای همه کاربران، بدون کسر کردیت — ⚠️ ۱ تا ۱۴ دسامبر؛ فقط ۱ تا ۱۴ دسامبر رایگان؛ فقط داخل اپ WorkBuddy و کلید API مستقل نمی‌دهد — منبع: https://workbuddy.ai — تایید: 2026-12-05
+- **ChatAll** — https://chatall.io — رایگان و اوپن‌سورس؛ بدون لاگین یک پرامپت را هم‌زمان به ChatGPT و Claude و Gemini و DeepSeek و Llama می‌فرستد و جواب‌ها را کنار هم نشان می‌دهد — منبع: https://www.chatall.io/best-ai-aggregator/ — تایید: 2026-12-08
+- **Poe** — https://poe.com — پلتفرم Quora؛ همه مدل‌های بزرگ + میلیون‌ها بات ساخته کاربران در یک اپ؛ رایگان حدود ۳٬۰۰۰ پوینت در روز، بدون کارت — ⚠️ مدل‌های پرچمدار هر پیام ۲۵۰ تا ۳۵۰ پوینت می‌خورند و زود تمام می‌شود — منبع: https://testedintelligence.com/poe-review/ — تایید: 2026-12-08
+- **Merlin** — https://www.getmerlin.in — اکستنشن ۲۶کاره مرورگر؛ همه مدل‌های بزرگ (GPT و Claude و Gemini و Mistral و DeepSeek) را داخل هر تب صدا می‌زند؛ حساب رایگان دارد — منبع: https://chromewebstore.google.com/detail/merlin-ask-ai-to-research/camppjleccjaphfdbohjdohecfnoikec — تایید: 2026-12-08
+- **Monica** — https://monica.im — دستیار چندمدلی در مرورگر و دسکتاپ و موبایل؛ رایگان ۴۰ پرسش پایه در روز، بدون کارت — ⚠️ فقط مدل‌های پایه؛ مدل‌های پیشرفته فقط در پلن پولی — منبع: https://www.revoyant.com/product/monica — تایید: 2026-12-08
+- **HuggingChat** — https://huggingface.co/chat — چت رایگان Hugging Face با بیش از ۱۲۰ مدل وزن‌باز (Llama و Mistral و Qwen و DeepSeek)؛ بدون سقف پیام روزانه و بدون کلید API — منبع: https://www.techradar.com/pro/huggingchat-review — تایید: 2026-12-08
+- **FreeLLMAPI** — https://github.com/tashfeenahmed/freellmapi — یک اندپوینت OpenAI-compatible که تیرهای رایگان ۱۶ پرووایدر (Google و Groq و Cerebras و Mistral و NVIDIA و...) را جمع می‌کند؛ حدود ۱٫۷ میلیارد توکن در ماه؛ فیل‌اور خودکار — منبع: https://bittide.aicompass.dev/article/4edf5fb2-fafc-40b0-9aa7-9a89908734ba — تایید: 2026-12-08
+- **freelm** — https://pypi.org/project/freelm/ — کتابخانه پایتون و نود (نسخه ۰٫۵٫۳، دسامبر ۲۰۲۶)؛ تیرهای رایگان Gemini و Groq و OpenRouter و Cloudflare را پشت یک کلاینت OpenAI-compatible می‌گذارد با فیل‌اور خودکار؛ CLI حتی بدون کلید هم کار می‌کند — منبع: https://pypi.org/project/freelm/0.5.3/ — تایید: 2026-12-08
+- **Open WebUI** — https://github.com/open-webui/open-webui — محبوب‌ترین رابط چت سلف‌هاست (۱۲۴ هزار+ ستاره)؛ شبیه ChatGPT برای Ollama و هر API سازگار با OpenAI؛ RAG و آپلود سند و جستجوی وب دارد — ⚠️ از نسخه ۰٫۶٫۶ لایسنسش source-available است و برندش را نمی‌شود حذف کرد — منبع: https://toolhalla.ai/blog/open-webui-vs-anythingllm-vs-librechat-2026 — تایید: 2026-12-08
+- **LibreChat** — https://github.com/danny-avila/LibreChat — رابط چت اوپن‌سورس (۲۲ هزار+ ستاره، MIT)؛ چند پرووایدر هم‌زمان، احراز هویت و SSO، چت چندمدلی کنار هم — منبع: https://toolhalla.ai/blog/open-webui-vs-anythingllm-vs-librechat-2026 — تایید: 2026-12-08
+- **AnythingLLM** — https://github.com/Mintplex-Labs/anything-llm — اپ همه‌کاره اوپن‌سورس (۶۷ هزار+ ستاره، MIT)؛ چت با سندها، ایجنت و فضای کاری چندکاربره؛ دسکتاپ و داکر رایگان است — ⚠️ پلن Cloud میزبانی‌شده پولی است (از ۵۰ دلار در ماه) — منبع: https://toolhalla.ai/blog/open-webui-vs-anythingllm-vs-librechat-2026 — تایید: 2026-12-08
+- **LobeHub** — https://github.com/lobehub/lobehub — فضای کاری ایجنت اوپن‌سورس (۸۷ هزار+ ستاره؛ قبلاً LobeChat)؛ چت چندمدلی، ساخت ایجنت و تیم ایجنت؛ نسخه Cloud رایگان ۵۰۰ هزار کردیت در ماه، سلف‌هاست رایگان — ⚠️ لایسنسش Community License است، نه Apache ساده — منبع: https://www.stork.ai/en/lobehub — تایید: 2026-12-08
+- **Jan** — https://github.com/janhq/jan — اپ دسکتاپ برای مدل‌های محلی؛ بدون سرور و بدون تنظیمات، مدل را دانلود می‌کنی و چت می‌کنی — منبع: https://notes.ma7.dev/oss-local-model-project-landscape/ — تایید: 2026-12-08
+- **GPT4All** — https://github.com/nomic-ai/gpt4all — اپ دسکتاپ رایگان Nomic AI (۷۷ هزار ستاره، MIT)؛ مدل‌های محلی را حتی بدون GPU و آفلاین اجرا می‌کند؛ چت با سندهای خودت (LocalDocs) — ⚠️ ریپو از مه ۲۰۲۵ آپدیت نشده — منبع: https://infrabase.ai/frameworks-stacks/gpt4all — تایید: 2026-12-08
+- **Dify** — https://github.com/langgenius/dify — پلتفرم اوپن‌سورس ساخت اپ LLM (۱۱۹ هزار+ ستاره)؛ ورک‌فلو تصویری، RAG، ایجنت و مانیتورینگ؛ Cloud از ۰ دلار در ماه، سلف‌هاست رایگان — منبع: https://www.exploreai.directory/tags/rag — تایید: 2026-12-08
+- **Onyx** — https://github.com/onyx-dot-app/onyx — پلتفرم جستجو و چت سازمانی اوپن‌سورس (۳۴ هزار ستاره، MIT)؛ RAG ایجنت‌محور با بیش از ۵۰ کانکتور (Slack و Google Drive و...)؛ هسته رایگان — منبع: https://opentools.live/category/ai-apps — تایید: 2026-12-08
+- **text-generation-webui** — https://github.com/oobabooga/text-generation-webui — رابط قدرتمند اوپن‌سورس (AGPL) برای مدل‌های محلی؛ مخصوص کاربر حرفه‌ای با تنظیمات زیاد — منبع: https://www.zareef.com/open-source-ai/toolbox — تایید: 2026-12-08
+- **Cline** — https://github.com/cline/cline — ایجنت کدنویسی اوپن‌سورس (۷۲ هزار ستاره، Apache-2.0) در VS Code و ترمینال؛ کد را می‌خواند و ویرایش می‌کند، دستور اجرا می‌کند و وب می‌گردد؛ هر عمل با تایید تو — منبع: https://opentools.live/category/ai-apps — تایید: 2026-12-08
+- **opencode** — https://github.com/sst/opencode — ایجنت کدنویسی ترمینالی اوپن‌سورس (۲۲۹ هزار+ ستاره، MIT)؛ با خیلی از پرووایدرها کار می‌کند، کد را ویرایش و تست می‌کند — منبع: https://opentools.live/category/ai-apps — تایید: 2026-12-08
 
 ## VPS و هاستینگ (196)
 
