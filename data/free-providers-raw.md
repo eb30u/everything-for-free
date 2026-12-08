@@ -1,16 +1,20 @@
 # رایگان‌ها — اطلاعات خام (بدون تکرار)
 
-گردآوری ۴ تا ۷ دسامبر ۲۰۲۶؛ بیشتر موارد در ۴ و ۵ دسامبر بررسی شده‌اند و ۸۸ مورد تازه در موج ۱۶ (۶ و ۷ دسامبر) اضافه شد؛ ۳۰ مورد تاریخ بررسی قدیمی‌تری دارند (تاریخ هر مورد کنار خودش آمده). تیرهای رایگان هفتگی عوض می‌شوند؛ قبل از ساختن چیزی روی سایت خودش دوباره چک کن. رله‌های چینی ترافیک را می‌بینند — داده حساس نفرست. کد ورود تلگرام را به هیچ ربات نده.
+گردآوری ۴ تا ۸ دسامبر ۲۰۲۶؛ بیشتر موارد در ۴ و ۵ دسامبر بررسی شده‌اند؛ ۸۸ مورد تازه در موج ۱۶ (۶ و ۷ دسامبر) و ۱۰۴ مورد تازه در موج ۱۷ (۸ دسامبر) اضافه شد؛ دسته «موزیک و عکس و ویدیو» به موزیک، عکس، ویدیو و «سه‌بعدی و طراحی» جدا شد؛ ۳۰ مورد تاریخ بررسی قدیمی‌تری دارند (تاریخ هر مورد کنار خودش آمده). تیرهای رایگان هفتگی عوض می‌شوند؛ قبل از ساختن چیزی روی سایت خودش دوباره چک کن. رله‌های چینی ترافیک را می‌بینند — داده حساس نفرست. کد ورود تلگرام را به هیچ ربات نده.
 
-تعداد: **1337 مورد** در 11 دسته.
+تعداد: **1441 مورد** در 14 دسته.
 
 
-## API و مدل AI (422)
+
+## API و مدل AI (458)
 
 - **100milionseek** — https://100milionseek.top — ۱۰۰ میلیون توکن در روز فقط برای DeepSeek V4.1 Flash با کانتکست ۱۹۸ هزار و ۵ درخواست در دقیقه؛ فقط ایمیل + چک انسانی بدون کارت؛ شروع ۱۲ نوامبر ۲۰۲۶ — ⚠️ رله است؛ داده حساس نفرست؛ وضعیت degraded با تاخیر زیاد — منبع: https://linux.do — تایید: 2026-12-05
 - **66API** — https://66api.ai — ادعای ۱۰ یوان کردیت آزمایشی API — ⚠️ سایت جدید تاییدنشده — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **91Token** — https://linux.do — ثبت‌نام + کامنت + گروه برابر ۱۰ دلار؛ مدل Claude Fable 5.2؛ از ۱۰ نوامبر هنوز فعال — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
+- **AI Hay** — https://ai-hay.vn — دستیار AI ویتنامی (چت، حل تمرین، نوشتن، ترجمه، ساخت عکس و PPT)؛ پلن رایگان ۳۰۰ ستاره در روز — منبع: https://aniday.com/vi/app-store/ai-hay-la-gi-tro-ly-ai-made-in-vietnam-152 — تایید: 2026-12-08
+- **AI HomeTutor** — https://siriusrevenue.com — معلم خصوصی AI برای تکالیف (وب + اکستنشن کروم)؛ ۲۰ توضیح تکلیف رایگان در ماه با مدل Tutor Vision 4 (با QuickSnap و OCR از روی صفحه یا PDF)، بدون کارت و بدون API key — ⚠️ aifree.dev می‌گوید دریافت آن نیازمند تایید وضعیت دانشجویی است، ولی صفحه ارائه‌دهنده این شرط را نشان نمی‌دهد — منبع: https://aifree.dev/offer/ai-hometutor-free-plan — تایید: 2026-12-08
 - **AI Horde** — https://aihorde.net — API رایگان عکس و متن، بدون ثبت‌نام و بدون کارت؛ کلید ناشناس 0000000000؛ کامپیوترهای داوطلب‌ها می‌سازند — منبع: https://aihorde.net — تایید: 2026-12-05
+- **AI-Family** — https://api.aifamily.vip — ⚠️ رله چینی: ۵۰ دلار در روز سهمیه پایه + ۵۰ دلار در روز پاداش چک‌این + ۵۰ دلار دعوت؛ ۲۵۰+ مدل؛ پشتیبانی فقط گروه QQ — منبع: https://bansos.dev/providers/ai-family/ — تایید: 2026-12-08
 - **AI21** — https://www.ai21.com — ۱۰ دلار اعتبار — منبع: https://www.ai21.com — تایید: 2026-12-04
 - **AI2JSON** — https://ai2json.com — سندباکس رایگان بدون API key — منبع: https://ai2json.com — تایید: 2026-12-05
 - **AIHubMix** — https://aihubmix.com — API رایگان GLM-5.3 Flash و ده‌ها مدل دیگر؛ ۷۷ مدل رایگان با پسوند -free — ⚠️ قبل از هر شارژ فقط ۱۰ تماس آزمایشی مشترک؛ بعد از یک بار شارژ ۱ دلاری ۱۰۰ درخواست در روز — منبع: https://aihubmix.com/v1 — تایید: 2026-12-05
@@ -24,10 +28,12 @@
 - **AgentRun Cloud** — https://agentrun.cloud — ۱۰۰۰ ثبت‌نام اول هر کدام تا ۱۰۰۰ دلار اعتبار شریک (۵۰۰ دلار OpenAI و ۱۰۰ دلار Particle و ۱۰۰ دلار Groundbox و ۱۰ دلار نقد و Firecrawl)؛ چک ۳ دسامبر: ۷۱۰ دلار هنوز قابل گرفتن بود — ⚠️ لانچ X در ۲ دسامبر با ۱ میلیون بازدید؛ تایید تلفن یک‌بار لازم است؛ اعتبارها ۹۰ روز اعتبار دارند — منبع: https://agentrun.cloud — تایید: 2026-12-05
 - **Agnes AI (سنگاپور)** — https://agnes-ai.com — متن Agnes-3.0-Flash + عکس Agnes-Image-2.5 + ویدیو Agnes-Video-2.5-Flash همه با قیمت صفر دلار و یک کلید؛ بدون کارت — ⚠️ قیمت دوره آزمایشی است و بدون خبر تمام می‌شود — منبع: https://agnes-ai.com — تایید: 2026-12-05
 - **Alibaba Cloud Model Studio** — https://www.alibabacloud.com — پلتفرم مدل علی‌بابا؛ حدود ۷۰ میلیون توکن برای کاربر تازه — منبع: https://www.alibabacloud.com — تایید: 2026-12-05
+- **AllRouter** — https://allrouter.cc — ثبت‌نام + UID در پست ۵ دلار + ورود به گروه ۳ دلار = ۸ دلار؛ GPT از Azure، Claude از AWS، Gemini از Vertex — ⚠️ رله چینی است، شرکت اصلی نیست؛ ترافیک و پرامپت را می‌بینند، داده حساس نفرست، ایمیل/رمز یک‌بارمصرف، کردیت را اول خرج کن — منبع: https://linux.do/t/topic/3281126 — تایید: 2026-12-08
 - **AndiSearch** — https://andisearch.com — جستجوی رایگان با جواب AI — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **AnswerThis** — https://answerthis.io — سرور MCP برای جستجوی مقالات علمی — منبع: https://answerthis.io — تایید: 2026-12-05
 - **Any Router** — https://anyrouter.top — ثبت‌نام ۱۰۰ دلار + چک‌این روزانه ۲۵ دلار — ⚠️ شرط سطح اعتماد LINUX DO دو به بالا — منبع: https://linux.do — تایید: 2026-12-05
 - **AnyAPI** — https://anyapi.com — ۱۰۰ هزار توکن در روز — منبع: https://aifree.dev — تایید: 2026-12-05
+- **Apart Research × Adaption — Agent Attribution Sprint** — https://apartresearch.com — ۵۰۰ دلار کردیت Adaption برای هر شرکت‌کننده اسپرینت ۱۱–۱۳ دسامبر؛ ۱٬۰۰۰ دلار برای هر عضو تیم برنده؛ به‌علاوه ۸٬۰۰۰ دلار جایزه نقدی — ⚠️ مشروط: کردیت رایگان دائمی نیست؛ فقط با ثبت‌نام و شرکت در هکاتون (ارسال پروژه تا ۱۳ دسامبر) (همچنین: https://apartresearch.com/sprints/agent-attribution-2026) — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **ApiMoor** — https://www.apimoor.com/ — رله API چندمدله؛ با ثبت‌نام و گذاشتن آیدی در تاپیک LINUX DO، ۱۵ دلار اعتبار هدیه — ⚠️ رله است؛ داده حساس نفرست، ایمیل یک‌بارمصرف، اعتبار را زود خرج کن — منبع: https://linux.do/t/topic/3317332 — تایید: 2026-12-07
 - **Archil** — https://archil.com — ۱۰۰ دلار کردیت برای شرکت‌کننده‌های هکاتون تعطیلات ساخت ایجنت — ⚠️ فقط یک ماه اعتبار دارد و فقط برای رویداد هکاتون است، نه پلن رایگان دائمی — منبع: https://archil.com/holiday-hackathon — تایید: 2026-12-07
 - **Arena.ai** — https://arena.ai — مدل‌های frontier (GPT و Claude و Gemini و DeepSeek و Grok) کاملاً رایگان، بدون کارت؛ به‌جای پول رأی می‌دهی — منبع: https://www.facebook.com/reel/1172053778703884/ — تایید: 2026-12-03
@@ -35,7 +41,7 @@
 - **Articul8.ai** — https://articul8.ai — ۱ میلیارد توکن رایگان برای ۱۰ هزار نفر اول — ⚠️ فقط ۱۰ هزار نفر اول — منبع: https://perq.sh — تایید: 2026-12-05
 - **AssemblyAI** — https://assemblyai.com — API تبدیل گفتار به متن با ۵۰ دلار کردیت رایگان و بدون کارت و بدون انقضا — ⚠️ رقم ۱۰۰ دلار با ریفرال تایید نشد — منبع: https://assemblyai.com — تایید: 2026-12-05
 - **Atria Dawn (شانگهای)** — https://discovery-api.intern-ai.org.cn/v1 — ۷۴۴ میلیارد پارامتر؛ وزن‌ها رایگان با لایسنس MIT در Hugging Face و API در دسترس — منبع: https://discovery-api.intern-ai.org.cn/v1 — تایید: 2026-12-05
-- **AxForge** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **AxForge** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new؛ مدل رایگان Mark-1x در ۷ دسامبر حذف شد — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **BALLDONTLIE** — https://www.balldontlie.io — API بسکتبال و ورزش آمریکا — منبع: https://www.balldontlie.io — تایید: 2026-12-05
 - **Baichuan AI** — https://platform.baichuan-ai.com — ۸۰ یوان معادل حدود ۱۰ میلیون توکن؛ ۸۰ یوان کردیت ثبت‌نام، حدود ۱۰ میلیون توکن، ۳ ماه اعتبار، بدون کارت — ⚠️ ۳ ماه اعتبار — منبع: https://platform.baichuan-ai.com — تایید: 2026-12-05
 - **Baidu ERNIE-Speed / Lite** — https://qianfan.baidubce.com — دائمی و نامحدود رایگان + ۱ میلیون توکن برای هر مدل — ⚠️ احراز هویت چینی می‌خواهد — منبع: https://qianfan.baidubce.com — تایید: 2026-12-04
@@ -44,8 +50,9 @@
 - **Baidu Unlimited-SVG** — https://huggingface.co/models?search=Unlimited-SVG — مدل SVG بایدو؛ اوپن‌سورس و رایگان؛ دمو روی ZeroGPU — منبع: https://huggingface.co/models?search=Unlimited-SVG — تایید: 2026-12-05
 - **Baseten** — https://www.baseten.co — ۳۰ دلار اعتبار شروع بدون کارت — منبع: https://www.baseten.co — تایید: 2026-12-04
 - **BazaarLink** — https://bazaarlink.ai/free — ۶ مدل رایگان از جمله DeepSeek V4 Flash؛ بدون کارت ۱۰ درخواست در دقیقه و ۶۰ واحد در روز، با کلید API رایگان — منبع: https://token-fbi.com/en/ — تایید: 2026-12-07
-- **BeatAPI** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **BeatAPI** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new؛ مدل رایگان Mark-1x در ۷ دسامبر حذف شد — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **Beeceptor** — https://beeceptor.com — وب‌هوک و API موک؛ برای همیشه رایگان، بدون ثبت‌نام — منبع: https://beeceptor.com — تایید: 2026-12-05
+- **Berget AI** — https://berget.ai — پلن Trial با ۵ یورو کردیت شروع؛ اینفرنس مدل‌های باز در سوئد با صفر نگهداری داده — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Bhashini** — https://bhashini.gov.in — ترجمه و ASR و TTS دولتی هند برای بیش از ۲۲ زبان هندی — منبع: https://bhashini.gov.in — تایید: 2026-12-04
 - **Bilibili ترجمه** — https://index-translate.bilibili.com/v1 — API ترجمه بدون ثبت‌نام واقعی — ⚠️ فقط ترجمه — منبع: https://index-translate.bilibili.com/v1 — تایید: 2026-12-05
 - **Bitcoin.com Explorer MCP** — https://www.bitcoin.com — داده بلاکچین با MCP؛ بدون کلید، ۶۰ درخواست در دقیقه برای هر IP — منبع: https://www.bitcoin.com — تایید: 2026-12-05
@@ -59,25 +66,30 @@
 - **BytePlus ModelArk** — https://www.byteplus.com — ۲۰۰ عکس رایگان Seedream + توکن ویدیوی Seedance؛ پلتفرم مدل بایت‌دنس؛ ۵۰۰٬۰۰۰ توکن برای هر مدل — ⚠️ تازه ۱ دسامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **CCODE** — https://ccode.si — ۱۰ دلار کردیت در ماه رایگان با لاگین گیت‌هاب و بدون کارت و ۷ مدل باز — ⚠️ سقف ۲ دلار در ۵ ساعت و ۵ دلار در هفته و ۱۰ دلار در ماه؛ یک منبع می‌گوید Qwen 4 Max موقتاً در دسترس نبود — منبع: https://ccode.si — تایید: 2026-12-05
 - **CSDN** — https://www.csdn.net — ۵۰٬۰۰۰ توکن تست رایگان — منبع: https://www.csdn.net — تایید: 2026-12-05
+- **Capriole.ai** — https://www.capriole.ai/ — چت وب با GPT/Claude/Gemini با ورود گوگل؛ نسخه رایگان سهمیه کم دارد؛ ساخت عکس نامحدود با GPT Image 2.6 و Nano Banana 2.1 و Seedream 5.5 — ⚠️ تجمیع‌کننده/واسطه است — داده حساس نفرستید — منبع: https://t.me/aiclub_id/432 — تایید: 2026-12-08
 - **Capy** — https://capy.ai — DeepSeek V4.1 Flash و GLM-5.3-Flash و Particle-1 رایگان و نامحدود — منبع: https://aipromonow.com — تایید: 2026-12-05
 - **Cerebras** — https://cerebras.ai — تریال ۵ دلاری ۳۰ روزه، فری‌تیر دائمی ندارد — ⚠️ فری‌تیر دائمی ندارد؛ فقط ۵ دلار تریال ۳۰ روزه با کارت — منبع: https://cerebras.ai — تایید: 2026-12-04
 - **ChartControl AI** — https://chartcontrol.cloud/ — ترمینال ترید کریپتو با تحلیل AI چارت؛ پلن رایگان ۱٬۰۰۰ کردیت در ماه + بک‌تست — ⚠️ برای ترید باید کلید API صرافی بدهی (فقط خواندن+ترید، بدون برداشت) — منبع: https://x.com/ChartControl_AI/status/2129017925936038261 — تایید: 2026-12-05
 - **ChatBox** — https://chatboxai.app — اپ با پلن رایگان و ۱۰ هزار پوینت محاسباتی در روز و ۵ عکس — ⚠️ مدل‌های پیشرفته فقط در پلن Pro هستند؛ ۱۳ مدل در پلن رایگان درست نیست — منبع: https://chatboxai.app — تایید: 2026-12-05
-- **ChatGPT Business** — https://openai.com — ماه اول رایگان — ⚠️ مهلت ثبت‌نام ۷ دسامبر؛ فقط workspaceهای تازه؛ ۲ برابر استفاده تا ۳۱ دسامبر — منبع: https://openai.com — تایید: 2026-12-05
 - **ChatGPT Free (Codex)** — https://chatgpt.com — کدنویسی با Codex داخل پلن رایگان ChatGPT — منبع: https://chatgpt.com — تایید: 2026-12-05
 - **China Telecom (TeleAI)** — https://www.ctyun.cn — ۱ میلیارد توکن Xing4.1-Preview؛ قیمت روی صفحه ۹۹۹ یوان ولی پرداخت واقعی صفر یوان؛ استخر مشترک ۱ تریلیون توکن هم تا ۳۱ دسامبر اول بیاید اول ببرد — ⚠️ تا ۱۵ دسامبر؛ سوییچ «开通后付费» پیش‌فرض روشن است، همان اول خاموشش کن؛ بعد از گرفتن ۱۰ روز وقت داری فعالش کنی و بسته ۳۰ روز اعتبار دارد — منبع: https://h89.cn/archives/762.html — تایید: 2026-12-05
+- **Chunkify** — https://chunkify.dev — ۱۰ دلار کردیت خوش‌آمد، بدون کارت؛ API استریم ویدیو روی استوریج/CDN خودت — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Clarifai** — https://www.clarifai.com — وضعیت نامشخص؛ احتمال تعطیلی — ⚠️ احتمال تعطیلی بعد از پیوستن تیمش به Nebius؛ صفحه قیمت ۴۰۴ می‌دهد؛ اول چک کن — منبع: https://www.clarifai.com — تایید: 2026-12-04
 - **Claude for Open Source** — https://claude.com/open-source-max — ۶ ماه اشتراک Claude Ultra رایگان برای مشارکت‌کنندگان اوپن‌سورس — ⚠️ فقط برای نگه‌دارنده و مشارکت‌کننده اوپن‌سورس واجد شرایط؛ سقف ۱۰ هزار نفر — منبع: https://claude.com/open-source-max — تایید: 2026-12-05
 - **Clean APIs** — https://cleanapis.com — ۵۰۰ هزار توکن در ماه بدون کارت — منبع: https://tokenmost.com/en.html — تایید: 2026-12-05
+- **Cleanesia** — https://www.deflated.xyz — API رایگان کورپوس متن اندونزیایی (۷۰٬۵۸۷+ سند) بدون کلید و بدون ثبت‌نام؛ اندپوینت نمونه امروز JSON واقعی برگرداند — منبع: https://bansos.dev/list/cleanesia-api-gratis/ — تایید: 2026-12-08
+- **CloudFerro** — https://www.cloudferro.com — ۲۵۰ یورو تریال؛ برنامه ارزیابی استارتاپی تا ۱۰٬۰۰۰ یورو؛ ابر اروپایی — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Cloudflare Vectorize** — https://developers.cloudflare.com/vectorize/ — در پلن رایگان Workers: ماهی ۳۰ میلیون بعد برداری کوئری، ۱۰۰ ایندکس، بدون کارت — ⚠️ نیاز به اکانت Cloudflare — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **Cloudflare Workers AI** — https://developers.cloudflare.com/workers-ai — ۱۰ هزار Neuron در روز رایگان — منبع: https://developers.cloudflare.com/workers-ai — تایید: 2026-12-04
 - **Coarena** — https://coarena.ai — مدل Ergo 1.0 آمازون رایگان بدون کارت تا ۱ دلار در روز؛ ۳۳ مدل رایگان امروز — منبع: https://coarena.ai/docs — تایید: 2026-12-05
 - **CodeRelay** — https://linux.do — خوشه دسامبر LINUX DO؛ ۶ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **Cohere** — https://cohere.com — کلید Trial با ۱۰۰۰ تماس API در ماه به‌صورت دائمی بدون کارت — ⚠️ فقط تست، نه تجاری — منبع: https://cohere.com — تایید: 2026-12-04
 - **CoinMarketCap** — https://coinmarketcap.com/api — API کریپتو؛ مسیر بدون کلید و پلن Basic با ۱۵٬۰۰۰ تماس در ماه — منبع: https://coinmarketcap.com/api — تایید: 2026-12-05
+- **Composio** — https://composio.dev/pricing — پلن رایگان: ۱۰٬۰۰۰ فراخوانی ابزار/ماه + ۲ دلار کردیت یک‌باره، بدون کارت — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Crab-ai** — https://linux.do — خوشه دسامبر LINUX DO؛ ۵ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **CrowLLM** — https://crowllm.com — ۵۰ میلیون توکن رایگان روی کاتالوگ free با ۷۶ مدل از جمله Gemini 3 Pro و Qwen 3.8 Max — ⚠️ چند مدلش بدون سانسور است — منبع: https://t.me/alstack — تایید: 2026-12-05
 - **Currents** — https://currentsapi.services — API خبر؛ ۲۵۰ تماس در روز — منبع: https://currentsapi.services — تایید: 2026-12-05
+- **Dahono Router — Bansos Desember** — https://router.dahono.com/bansos — استخر ۱ میلیارد توکنی دسامبر ۲۰۲۶؛ هر اکانت تأییدشده یک بار قرعه با تا ۴ ری‌رول، جایزه ۳۰۰ هزار تا ۵۰ میلیون توکن برای مدل‌های پولی (Claude Opus 5.5، GPT-6 Luna و…) بدون مصرف موجودی؛ تا ۳۱ دسامبر ۲۰۲۶ ۲۳:۵۹ WIB — منبع: https://router.dahono.com/bansos — تایید: 2026-12-08
 - **DataFluxor** — https://datafluxor.com — ۲۵۰ کردیت در ماه بدون کارت — منبع: https://datafluxor.com — تایید: 2026-12-05
 - **Decodo** — https://decodo.com — ۱۰ هزار کردیت در ماه — منبع: https://decodo.com — تایید: 2026-12-04
 - **DeepAI Code** — https://deepai.org — اپ رایگان با روزی ۶۵ واحد و ۱۱ مدل رایگان از جمله Claude Opus 5.5 و GPT-6.1 و Gemini 4 — منبع: https://t.me/alstack — تایید: 2026-12-05
@@ -88,6 +100,7 @@
 - **Duck AI** — https://duck.ai — چت بدون حساب؛ چت رایگان با GPT-6 Luna و Claude Haiku 5.5 و Mistral Small 4؛ پرامپت‌ها برای ترین استفاده نمی‌شوند — ⚠️ API رسمی ندارد؛ — — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **DuckDuckGo** — https://duckduckgo.com — کاملاً رایگان بدون کلید و بدون سقف رسمی — ⚠️ API رسمی فقط Instant Answer است؛ برای SERP کامل روش غیررسمی HTML است که ممکن است بشکند — منبع: https://duckduckgo.com — تایید: 2026-12-04
 - **EmberCloud for Startups** — https://embercloud.ai — ۱۰۰ دلار کردیت API رایگان برای استارتاپ‌ها (GLM-5 و GLM-4.7)، سازگار با OpenAI — ⚠️ برای فعال‌سازی ۵ دلار پرداخت تایید شرکت لازم است؛ درخواست بررسی می‌شود — منبع: https://aifree.dev — تایید: 2026-11-30
+- **Enhanced Radar** — https://enhancedradar.com — ۱٬۰۰۰ دلار کردیت برای اکانت تازه؛ API داده زنده هوانوردی + سرور MCP — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **EnsembleData** — https://ensembledata.com — API داده اجتماعی؛ ۵۰ واحد در روز رایگان — منبع: https://ensembledata.com — تایید: 2026-12-05
 - **Entrim** — https://entrim.ai — ۱۰ دلار کردیت API با GPUهای B200 و H200 و H100 در دیتاسنتر اسلوونی — ⚠️ ۱ دلار هولد موقت کارت لازم است؛ کردیت ۱۴ روز بعد منقضی می‌شود و باید تا ۷ روز بعد از تایید ایمیل مطالبه شود — منبع: https://api.entrim.ai/v1 — تایید: 2026-12-05
 - **Exa** — https://exa.ai — ۱۰ دلار کردیت در ماه (حدود ۲۵۰۰ سرچ) بدون کارت؛ سرچ معنایی + حالت Research — منبع: https://exa.ai — تایید: 2026-12-04
@@ -101,7 +114,6 @@
 - **Felo API** — https://felo.ai — API تازه در changelog سی نوامبر — ⚠️ تازه ۳۰ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **FinetuneDB** — https://finetunedb.com — تا ۱۰۰ یورو کردیت — ⚠️ Show HN — منبع: https://finetunedb.com — تایید: 2026-12-05
 - **Firecrawl** — https://firecrawl.dev — ۱۰۰۰ کردیت در ماه بدون کارت؛ اسکرپ + کراول + سرچ با خروجی Markdown — منبع: https://firecrawl.dev — تایید: 2026-12-04
-- **Fireworks** — https://fireworks.ai — ترین رایگان مدل Glimmer 30B تا ۷ دسامبر — ⚠️ ترین رایگان مدل Glimmer 30B تا ۷ دسامبر بدون کارت — منبع: https://fireworks.ai — تایید: 2026-12-05
 - **Fireworks Buildathon** — https://fireworks.ai — سازندگان تاییدشده ۷ روز Nexus رایگان می‌گیرند؛ جایزه ۱۰۰ هزار دلاری — ⚠️ فقط سازندگان تاییدشده؛ شروع ۱۴ دسامبر، دمو تا ۲۰ دسامبر؛ کردیت ۱ دلاری اکانت جدید تا ۷ دسامبر منقضی می‌شود — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **Fireworks Nexus** — https://nexus.fireworks.ai — برنامه Nexus Pass با ۷ روز Nexus Pro رایگان و بعد ۸ دلار در ماه — ⚠️ خود کد NEXUSPASS-DP8ELI6KZXQZ تایید نشد؛ ۱ دلار هولد کارت موقع تسویه — منبع: https://docs.fireworks.ai/nexus/plans — تایید: 2026-12-05
 - **Firmable** — https://firmable.com — API داده شرکت/افراد: ۱٬۰۰۰ کردیت (~۲۵۰ دلار) در هفته لانچ، بعد ۱۰۰ دلار؛ ماهی ۴۰ کردیت رایگان دوباره — ⚠️ پایان هفته لانچ اعلام نشده — زود ثبت‌نام کن — منبع: https://taofai.com — تایید: 2026-12-03
@@ -123,6 +135,7 @@
 - **Freepi** — https://freepi.ai — مدل‌های رایگان و اعتبار رایگان؛ ۳ مدل Free Unlimited شامل GLM-5.3 Flash و DeepSeek V4.1 Flash — ⚠️ مدل‌های Free Unlimited موقتی‌اند؛ پروموی Qwen4 تایید نشد — منبع: https://freepi.ai — تایید: 2026-12-05
 - **GAZAI** — https://gazai.ai — حدود ۳ تا ۵ ساخت عکس رایگان در روز با ۱۰۰ کردیت ثبت‌نام و ۳۰ کردیت در روز — منبع: https://gazai.ai/en-US/pricing — تایید: 2026-12-05
 - **GLM-OCR** — https://huggingface.co/zai-org/GLM-OCR — مدل OCR باز؛ ۰٫۹ میلیارد پارامتر، MIT، امتیاز ۹۴٫۶۲ در OmniDocBench — منبع: https://huggingface.co/zai-org/GLM-OCR — تایید: 2026-12-05
+- **GPT生图 free — gpt4c** — https://gpt4c.552500.xyz — یک کلید اشتراکی: ۵۰ گفت‌وگو + ۵۰ ساخت تصویر با API، مدل‌های سری ۲٫۵/۲٫۶، سقف هم‌زمانی ۴، بدون ثبت‌نام — ⚠️ سایت اشتراکی چینی است، شرکت اصلی نیست؛ کلید عمومی است و همه آن را دارند، داده حساس نفرست — منبع: https://linux.do/t/topic/3314441 — تایید: 2026-12-08
 - **Gamma** — https://gamma.app — ۴۰۰ کردیت رایگان — منبع: https://gamma.app — تایید: 2026-12-05
 - **Genspark** — https://genspark.ai — اکانت جدید: ۱۰۰ کردیت در روز؛ یادداشت جلسه AI ۶۰ دقیقه رایگان یک‌بار؛ Speakly ۴٬۰۰۰ کلمه در هفته — ⚠️ سایت با curl بلاک شد، با مرورگر تایید نشده؛ سقف عمر نامشخص؛ دانلود/اکسپورت ندارد، عکس‌ها واترمارک دارند — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **GetXAPI** — https://getxapi.com — ۰٫۱۰ دلار اعتبار رایگان — منبع: https://getxapi.com — تایید: 2026-12-05
@@ -136,9 +149,10 @@
 - **Groq** — https://console.groq.com — سریع‌ترین API رایگان بدون کارت؛ ۱۰۰۰ درخواست و ۲۰۰ هزار توکن در روز — منبع: https://console.groq.com — تایید: 2026-12-04
 - **GuRouter** — https://gurouter.com — گیت‌وی ویتنامی با ۴۰+ مدل؛ ۰٫۲ دلار کردیت ثبت‌نام + مدل‌های ۰ دلاری (Kimi K3، GLM-5.2، LongCat-2.0) — ⚠️ کاربران می‌گویند مدل‌های رایگان اغلب سهمیه صفر نشان می‌دهند و وصل نمی‌شوند؛ صفحه اصلی JSمحور خوانده نشد — منبع: https://bansos.dev — تایید: 2026-12-05
 - **Hanzo AI** — https://hanzo.ai — ۵ دلار تریال بدون کارت؛ نسخه استارتاپی تا ۱۵۰ هزار دلار — ⚠️ تا ۱۵۰ هزار دلار فقط برای استارتاپ؛ تریال ۵ دلار بدون کارت در changelog سی نوامبر — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **Hark (Hark Pro)** — https://hark.com — دستیار شخصی تازه (لانچ ۶ اکتبر ۲۰۲۶) با کامپیوتر ابری «Handoff» که به‌جای شما در مرورگر کار می‌کند؛ تیر رایگان با همهٔ قابلیت‌ها و بدون تبلیغ، با سقف مصرف — ⚠️ سقف تیر رایگان منتشر نشده؛ چون با رمز و کارت ذخیره‌شده وارد حساب‌ها می‌شود، فقط حساب‌های غیرحساس را وصل کنید — منبع: https://nitter.gq/wflbb9myy — تایید: 2026-12-08
 - **Hazex API** — https://api.hazex.sbs — APIهای رایگان بدون کلید در آدرس‌های api.hazex.sbs و api2.hazex.sbs — منبع: https://t.me/HazexAPI — تایید: 2026-12-05
 - **Helix API** — https://www.helix-api.com — ۲۰ API واقعی زیر یک کلید با پلن Basic رایگان و ۱۰۰ درخواست در ماه برای هر API، بدون کارت — منبع: https://x.com/Helix_API/status/2128768886531100942 — تایید: 2026-12-05
-- **Hetzner Inference API** — https://inference.hetzner.com/v1 — Qwen3.6-35B و Qwen3.8-27B رایگان با کانتکست ۲۶۲ هزار — ⚠️ انقضا ۸ دسامبر ۲۰۲۶؛ بعدش پولی می‌شود؛ کلید آزمایش جدید دیگر صادر نمی‌شود، فقط اگر از قبل توکن داری — منبع: https://inference.hetzner.com/v1 — تایید: 2026-12-05
+- **Helpnest** — https://www.helpnest.app — پلن پولی رایگان ۳ ماه، تا ۱۶٬۰۰۰ کردیت AI/ماه؛ پایلوت محدود به ۵۰ استارتاپ — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **HeyOpen** — https://heyopen.ai — اپ چندمدلی خصوصی با ۲۰۰+ مدل؛ دسترسی رایگان فعلاً فقط در صف انتظار بتا با ماموریت و امتیاز — ⚠️ تیر رایگان تاییدنشده — فقط waitlist بتای خصوصی؛ پروژه کریپتویی (بلاکچین OpenLedger) — منبع: https://x.com/jonnabutija/status/2128748212240695300 — تایید: 2026-12-04
 - **HiLinkup** — https://hilinkup.com — سرویس تازه در changelog سی نوامبر — ⚠️ تازه ۳۰ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **Hindsight Models** — https://hindsight.ai — ۵ دلار کردیت رایگان برای مدل‌های rerank و embedding — ⚠️ Product Hunt چهار نوامبر — منبع: https://hindsight.ai — تایید: 2026-12-05
@@ -148,6 +162,7 @@
 - **IBM watsonx.ai** — https://www.ibm.com/products/watsonx-ai — تا ۳۰۰ هزار توکن در ماه رایگان — منبع: https://www.ibm.com/products/watsonx-ai — تایید: 2026-12-05
 - **InferX** — https://inferx.ai — DeepSeek V4.1 Flash 1017 Basic رایگان — منبع: https://aipromonow.com — تایید: 2026-12-05
 - **Inferbase** — https://inferbase.ai — ۵۰۰۰ درخواست در ماه؛ مدل DeepSeek V4 هم در FreeLLMAPI آمده است — منبع: https://aifree.dev — تایید: 2026-12-05
+- **Infercom (SambaNova Cloud)** — https://cloud.infercom.ai/plans — ۵ یورو کردیت رایگان API، بدون کارت، انقضا ۹۰ روز — منبع: https://perq.sh/offers/infercom-free-credit — تایید: 2026-12-08
 - **Infomaniak AI** — https://www.infomaniak.com — سرویس تازه در changelog بیست‌وپنج نوامبر — ⚠️ تازه ۲۵ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **Inkling 2 Mini (Thinking Machines Lab)** — https://huggingface.co — وزن باز مدل ۲۶ میلیاردی با لایسنس Apache-2.0 از ۲۰ نوامبر؛ روی لپ‌تاپ هم اجرا می‌شود — ⚠️ وزن باز است؛ نسخه API آن در Openference تا ۳۱ دسامبر رایگان است — منبع: https://huggingface.co — تایید: 2026-12-05
 - **Inngest** — https://www.inngest.com — زمان‌بندی و ورک‌فلو؛ ۵۰ هزار اجرا در ماه رایگان — منبع: https://www.inngest.com — تایید: 2026-12-05
@@ -158,7 +173,9 @@
 - **Jina Reader** — https://jina.ai — بدون کلید ۲۰ درخواست در دقیقه؛ با کلید رایگان ۱۰ میلیون توکن؛ فقط r.jina.ai/URL را جلو لینک بگذار — منبع: https://jina.ai — تایید: 2026-12-05
 - **JoinGonka** — https://gate.joingonka.ai/v1 — ۳ میلیون توکن یک‌بارمصرف بعد از تایید ایمیل — منبع: https://gate.joingonka.ai/v1 — تایید: 2026-12-05
 - **Jolpica F1** — https://jolpi.ca — API فرمول یک (جایگزین Ergast)؛ رایگان — منبع: https://jolpi.ca — تایید: 2026-12-05
+- **JustDoWork** — https://api.justwoker.icu — ۵۰ دلار کردیت API برای ثبت‌نام با GitHub + پاداش چک‌این روزانه (نمونه چک‌این اول ۲۳٫۶۶ دلار) — منبع: https://bansos.dev/providers/justdowork/ — تایید: 2026-12-08
 - **KAKAIT** — https://9.wadam.id/v1 — روتر AI رایگان اندونزی: ۵۱ مدل از یک آدرس، بدون کارت؛ دو نود موازی بدون صف — ⚠️ سرویس در «دوره تست» رایگان است — ممکن است تمام شود؛ کلید API لازم است — منبع: https://www.threads.com/@kakait.id/post/DgZ7_p-DuLv — تایید: 2026-12-01
+- **KKtoken AI** — https://kktoken.cc — ۷۵ دلار کردیت اکانت جدید + ۲۵ دلار با کد دعوت؛ ثبت‌نام فقط با GitHub — ⚠️ صفحه عمومی فقط ورود نشان می‌دهد؛ بدون شرایط استفاده؛ دامین ثبت ۲۳ اوت ۲۰۲۶ — منبع: https://bansos.dev/providers/kktoken-ai/ — تایید: 2026-12-08
 - **Kado** — https://kado.so — API سازگار با OpenAI همیشه صفر دلار؛ DeepSeek V4.1 Flash + جستجوی وب داخلی؛ سقف حدود ۱۰۰۰ درخواست و ۲ میلیون توکن در روز؛ لانچ ۱ تا ۳ دسامبر ۲۰۲۶ — ⚠️ مدل درآمدی‌اش تبلیغات داخل جواب‌هاست — منبع: https://kado.so — تایید: 2026-12-05
 - **Kayts AI** — https://kayts.ai — پلتفرم تحقیق با AI؛ پلن رایگان ۰ دلاری برای همیشه — ⚠️ پلن Plus و Pro فقط تا ۳۱ دسامبر ۲۰۲۶ رایگان است و کارت می‌خواهد؛ پلن رایگان ۰ دلاری برای همیشه هست — منبع: https://kayts.ai — تایید: 2026-12-05
 - **Keenable** — https://keenable.com — ۱۰۰ هزار جستجو در ماه بدون کارت — ⚠️ دام: با ایمیل یک‌بارمصرف فقط ۱۰۰۰ در ماه؛ برای ۱۰۰ هزار کامل باید کارت ذخیره کنی — منبع: https://keenable.com — تایید: 2026-12-05
@@ -167,6 +184,7 @@
 - **Kilo Gateway** — https://api.kilo.ai — مدل‌های :free بدون حساب و بدون کلید؛ ۲۰۰ درخواست در ساعت برای هر IP — ⚠️ لیست مدل‌ها هر چند هفته عوض می‌شود — منبع: https://api.kilo.ai — تایید: 2026-12-05
 - **Kimi for Science** — https://platform.moonshot.ai — تا ۲۰ هزار دلار اعتبار Kimi برای پروژه علمی — ⚠️ مهلت درخواست ۸ دسامبر؛ فقط پژوهشگر — منبع: https://platform.moonshot.ai — تایید: 2026-12-05
 - **Kiosapi.id** — https://api.kiosapi.id/v1 — گیت‌وی اندونزیایی؛ مدل‌های رایگان ۵۰ درخواست در روز، ۵ RPM، ریست ۰۷:۰۰ WIB — ⚠️ ایمیل تاییدشده لازم است — منبع: https://api.kiosapi.id/v1 — تایید: 2026-12-04
+- **Kira AI** — https://kiraai.vn — ۵۰٬۰۰۰ توکن رایگان برای عضو جدید؛ چت + ساخت عکس + ساخت ویدیو + صدا، API سازگار با OpenAI — ⚠️ رقم ۵۰ هزار توکن از bansos.dev است و روی صفحه اصلی سایت دیده نمی‌شود؛ سرویس ویتنامی است — منبع: https://bansos.dev/list/kira-ai-free-50000-tokens-referral/ — تایید: 2026-12-08
 - **Kiro Free** — https://kiro.dev — تیر رایگان دائمی: ۵۰ کردیت در ماه، بدون کارت؛ کاربر تازه ۵۰۰ کردیت بونوس (۱۴ روز اعتبار)؛ بونوس ۱۰ هزار کردیت برای همه مشترک‌های پولی انفرادی؛ رایگان نیست — ⚠️ فقط برای مشترک‌های پولی قبل از ۱ دسامبر؛ بونوس ۱۰ هزار کردیت تا ۳۱ ژانویه ۲۰۲۷ معتبر است — منبع: https://kiro.dev/faq/ — تایید: 2026-12-05
 - **Kokoro-82M** — https://huggingface.co/hexgrad/Kokoro-82M — مدل TTS باز؛ فقط ۸۲ میلیون پارامتر، روی CPU اجرا می‌شود، نامحدود، تجاری آزاد — منبع: https://huggingface.co/hexgrad/Kokoro-82M — تایید: 2026-12-05
 - **Krutrim Cloud (Ola)** — https://cloud.olakrutrim.com — اعتبار ثبت‌نام رسماً اعلام نشده است — ⚠️ مبلغ ثبت‌نام اعلام نشده و حداقل شارژ ۱۵۰۰ روپیه است؛ توصیه نمی‌شود — منبع: https://cloud.olakrutrim.com — تایید: 2026-12-04
@@ -174,7 +192,7 @@
 - **LG K-EXAONE 2.5 (کره)** — https://www.lgresearch.ai — مدل ۷۵۰ میلیارد پارامتری با کانتکست ۵۱۲ هزار توکن؛ فقط کره‌ای و انگلیسی؛ از ۹ نوامبر ۲۰۲۶ رایگان شد — ⚠️ فقط کره، آمریکا، اروپا و بریتانیا می‌توانند ثبت‌نام کنند — منبع: https://www.lgresearch.ai — تایید: 2026-12-05
 - **LLM.kiwi** — https://llm.kiwi — سرویس تازه در changelog بیست‌وپنج نوامبر — ⚠️ تازه ۲۵ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **LLM7.io** — https://llm7.io — در فهرست مرده‌ها آمده است؛ API بدون ثبت‌نام؛ تا ۵۰۰٬۰۰۰ توکن در روز — منبع: https://llm7.io — تایید: 2026-12-05
-- **LLMTR** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **LLMTR** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new؛ مدل رایگان Mark-1x در ۷ دسامبر حذف شد — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **LLMsRelay** — https://llmsrelay.com — رله تازه در changelog اول دسامبر؛ ۶ دلار اعتبار رایگان API کلود؛ ۱ دلار با تایید ایمیل و ۲٫۵ دلار با وصل تلگرام و ۲٫۵ دلار با عضویت در کانال — ⚠️ تازه ۱ دسامبر از freellmapi.link/new؛ اعتبار تبلیغاتی است و قابل برداشت نیست؛ اکانت تکراری برای جمع کردن جایزه مسدود می‌شود — منبع: https://llmsrelay.com — تایید: 2026-12-05
 - **LLmHub** — https://llmhub.ai — اول ۱۰۰ کاربر رایگان؛ ۱۰ دلار + ۲۵ دلار با اشتراک‌گذاری — ⚠️ Show HN — منبع: https://llmhub.ai — تایید: 2026-12-05
 - **LORDEVO-POOL** — https://shop.lordevo.com — API بدون کلید با ۵۸ ابزار کوچک روی HTTP و MCP؛ ۳ تماس رایگان در روز برای هر IP — منبع: https://shop.lordevo.com — تایید: 2026-12-05
@@ -196,7 +214,8 @@
 - **Maritaca Sabiá (برزیل)** — https://www.maritaca.ai — مدل S5-free بدون هزینه توکن با کانتکست ۱ میلیون و ۶۰ درخواست در دقیقه — ⚠️ پیشنهاد موقت لانچ؛ هر وقت ممکن است تمام شود — منبع: https://www.maritaca.ai — تایید: 2026-12-04
 - **MarketNewsAPI** — https://marketnewsapi.com — API خبر بازار؛ ۵۰ تماس در روز — منبع: https://marketnewsapi.com — تایید: 2026-12-05
 - **MegaLLM** — https://megallm.com — API برای بیش از ۷۰ مدل با credit drop و کوپن در Discord — ⚠️ مشکوک: ادعای ریفرال ۷۵+۲۰۰ دلار ولی سایت رسمی می‌گوید ریفرال فعلاً غیرفعال است؛ Discord با ۲۱٬۸۰۵ عضو — منبع: https://megallm.com — تایید: 2026-12-05
-- **Merkium** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **Mem0** — https://mem0.ai — پلن رایگان: ۳۰ روز اول ۱۰٬۰۰۰ add و ۱٬۰۰۰ retrieval در ماه؛ لایه حافظه ایجنت — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
+- **Merkium** — https://freellmapi.link/new — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new؛ مدل رایگان Mark-1x در ۷ دسامبر حذف شد — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **MiaRouter** — https://miarouter.online — ۱۵ تا ۲۰ دلار کردیت ثبت‌نام؛ مدل‌ها Claude Opus 5.5 و Sonnet 5.5 و Fable 5 — ⚠️ تایید تلگرام + عضویت در کانال رسمی اجباری است — منبع: https://bansos.dev — تایید: 2026-12-05
 - **MiniMax** — https://platform.minimax.io — ۱۵ میلیون توکن یا ۱۵ یوان ثبت‌نام — ⚠️ اطلاعات متناقض است؛ در کنسول چک کن — منبع: https://platform.minimax.io — تایید: 2026-12-04
 - **Mio** — https://mio.xyz — کارمند AI داخل اسلک؛ ۵۰ دلار اول رایگان، بدون کارت — ⚠️ دسترسی زودهنگام: روزی یک تیم پذیرفته می‌شود، باید منتظر ایمیل ماند — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
@@ -204,6 +223,7 @@
 - **MixRoute.ai** — https://mixroute.ai — ۵ دلار اعتبار بدون کارت — منبع: https://perq.sh — تایید: 2026-12-05
 - **Mixedbread** — https://mixedbread.com — ۵ دلار کردیت یک‌باره در پلن Starter، بدون کارت — ⚠️ API جستجو و امبدینگ چندوجهی است، نه چت عمومی — منبع: https://mixedbread.com — تایید: 2026-12-05
 - **ModelScope** — https://modelscope.cn — ۲۰۰۰ درخواست در روز (۵۰۰ برای هر مدل)؛ GPU رایگان A10 یک‌بار ۳۶ ساعت؛ CPU رایگان بلندمدت؛ API روزانه ۲۵۰ ذره رایگان؛ تا ۱۰۰ ساعت GPU رایگان MI300 با ۱۹۲ گیگ VRAM تا ۳۱ دسامبر ۲۰۲۶ — ⚠️ سند رسمی می‌گوید برای کاربر جدید فقط ۳۶ ساعت یک‌بارمصرف است؛ عدد ۱۰۰ ساعت ممکن است قدیمی شده باشد — منبع: https://taofai.com — تایید: 2026-12-05
+- **Monid — Free Social API** — https://monid.ai/lp/free-social-api — API رایگان برای ایجنت‌ها: خواندن Reddit و TikTok و YouTube با یک کلید، بدون کارت؛ ۵۰ تماس در ساعت، ۲۰۰ در روز — منبع: https://x.com/shengkunye/status/2130008191815864408 — تایید: 2026-12-08
 - **Moonshot Kimi** — https://platform.moonshot.ai — ۱۵ یوان ووچر ثبت‌نام با ۳ ماه اعتبار — ⚠️ سطح رایگان واقعی ندارد، فقط کوپن — منبع: https://platform.moonshot.ai — تایید: 2026-12-04
 - **MyMemory** — https://mymemory.translated.net — ترجمه بدون ثبت‌نام و کلید؛ ناشناس ۵٬۰۰۰ کاراکتر در روز، با ایمیل ۵۰٬۰۰۰ — منبع: https://mymemory.translated.net — تایید: 2026-12-05
 - **NBGATE** — https://nbgate.com — گیت‌وی رایگان DeepSeek بدون سانسور با ۲۰ درخواست در دقیقه — ⚠️ بدون سانسور است؛ جزئیات جدا تایید نشد — منبع: https://nbgate.com — تایید: 2026-12-05
@@ -214,14 +234,17 @@
 - **NewCodex / NodeCodex** — https://linux.do — خوشه دسامبر LINUX DO؛ ۶ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **NewsData.io** — https://newsdata.io — API خبر؛ ۲۰۰ کردیت در روز — منبع: https://newsdata.io — تایید: 2026-12-05
 - **NexGate** — https://docs.nexgate.app/docs/api-reference — ۵ دلار کردیت رایگان موقع ثبت‌نام، بدون کارت؛ گیت‌وی OpenAI-compatible؛ کردیت خریداری‌شده هرگز منقضی نمی‌شود — منبع: https://docs.nexgate.app/docs/api-reference — تایید: 2026-12-05
+- **NgeBug.id** — https://ngebug.id — گیت‌وی LLM اندونزیایی؛ مدل‌های Free بدون نیاز به موجودی با سهمیه روزانه، سازگار OpenAI و Anthropic — ⚠️ عدد سهمیه در bansos.dev متناقض است (تیتر ۵۰ میلیون، متن ۵۰۰ میلیون توکن در روز)؛ صفحه قیمت سایت مرجع است؛ رله است؛ داده حساس نفرستید — منبع: https://bansos.dev/list/ — تایید: 2026-12-08
 - **Nimble** — https://nimbleway.com — ۵۰۰۰ درخواست در ماه — منبع: https://nimbleway.com — تایید: 2026-12-04
 - **Niutrans** — https://www.niutrans.com — ترجمه؛ ۱۰۰٬۰۰۰ کاراکتر در روز رایگان، ۲۰۰+ زبان — منبع: https://www.niutrans.com — تایید: 2026-12-05
 - **Notte.cc** — https://notte.cc — ۱۰ دلار اعتبار بدون انقضا — منبع: https://perq.sh — تایید: 2026-12-05
+- **Nous Portal** — https://portal.nousresearch.com/models — API رایگان بدون کارت (با محدودیت نرخ) برای Tinsel Alpha و Upstage Solar Mini 4.5، اندپوینت OpenAI-compatible — منبع: https://ai.jishu5.com/p/9425 — تایید: 2026-12-08
 - **NovAI (aiapi-pro.com)** — https://aiapi-pro.com — ثبت‌نام ۲ دلار؛ ۵ مدل همیشه رایگان از جمله GLM-4.7-Flash — منبع: https://linux.do — تایید: 2026-12-05
 - **Novyx** — https://novyx.ai — ۵ هزار مموری و ۵ هزار تماس در ماه رایگان — منبع: https://novyx.ai — تایید: 2026-12-05
 - **Nscale** — https://nscale.com — ۵ دلار اعتبار — منبع: https://perq.sh — تایید: 2026-12-05
 - **OCR.space** — https://ocr.space — API OCR هاست‌شده؛ ۲۵٬۰۰۰ درخواست در ماه رایگان، بدون کارت — منبع: https://ocr.space — تایید: 2026-12-05
 - **OVHcloud AI Endpoints ناشناس** — https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 — تست ناشناس بدون حساب و کلید و کارت؛ ۲ درخواست در دقیقه برای هر IP و هر مدل؛ هاست در اروپا و روی پرامپت ترین نمی‌کند؛ بدون ثبت‌نام و بدون کلید؛ ۲ درخواست در دقیقه برای هر IP و هر مدل؛ مدل‌های باز مثل Mistral و Llama و Qwen — منبع: https://oai.endpoints.kepler.ai.cloud.ovh.net/v1 — تایید: 2026-12-05
+- **Ona** — https://ona.com — تا ۲۰۰ دلار کردیت ماهانه برای نگهدارنده‌ها/مشارکت‌کننده‌های اصلی اوپن‌سورس؛ ایجنت‌های پس‌زمینه ابری — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **OpenAI API credits (Pro/Business)** — https://platform.openai.com — اعتبار API رایگان برای مشترک‌های Pro و Business تا ۵۰۰ دلار در ماه؛ Pro بین ۱۰۰ تا ۵۰۰ دلار بسته به سطح — ⚠️ شرط: اشتراک حداقل ۷ روز قدمت و ایمیل ChatGPT و API یکی باشد — منبع: https://platform.openai.com — تایید: 2026-12-05
 - **OpenAI Codex Students** — https://chatgpt.com/codex/students — ۲۵۰۰ کردیت Codex برابر ۱۰۰ دلار با ۱۲ ماه اعتبار و ایمیل دانشگاهی و SheerID — ⚠️ فقط دانشجویان آمریکا و کانادا؛ کردیت API نیست — منبع: https://x.com/k2sbhai/status/2129107598188204085 — تایید: 2026-12-05
 - **OpenAI × AWS Daybreak** — https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai — ۵۰ هزار دلار کردیت AWS برای هر مشتری واجد شرایط برای مدل‌های Daybreak روی Bedrock — ⚠️ فقط شرکت‌ها، نه افراد؛ مهلت تا ۳۱ مارس ۲۰۲۷ — منبع: https://taofai.com — تایید: 2026-12-01
@@ -231,7 +254,7 @@
 - **OpenRouter Flint** — https://openrouter.ai — مدل کدنویسی Recursive Flint 1.1 رایگان با ورودی و خروجی ۰ دلار و کانتکست ۲۶۲ هزار — ⚠️ محدودیت رایگان: ۲۰ درخواست در دقیقه و ۵۰ در روز اگر کمتر از ۱۰ کردیت خریده باشی — منبع: https://x.com/SilasThorne25/status/2129062763150573968 — تایید: 2026-12-05
 - **OpenTyphoon (تایلند)** — https://opentyphoon.ai — مدل Typhoon 2.5 سی میلیاردی با ۵ درخواست در ثانیه و ۲۰۰ در دقیقه و کانتکست ۱۲۸ هزار — منبع: https://opentyphoon.ai — تایید: 2026-12-05
 - **Openference** — https://openference.ai — DeepSeek-V4.1-Flash-Free تا ۳۱ ژانویه ۲۰۲۷؛ Inkling-2-Mini تا ۳۱ دسامبر؛ Qwen4-35B تا ۱۱ دسامبر — ⚠️ دام: برای مدل رایگان باید حداقل ۱ دلار اعتبار در حساب باشد که با حداقل واریز حدود ۱۰٫۵ دلار باز می‌شود — منبع: https://openference.ai — تایید: 2026-12-05
-- **Opper — Bienenelfe 1.1 (Aleph Alpha)** — https://opper.ai — مدل آلمانی Aleph Alpha با ۷۵ میلیارد پارامتر و کانتکست ۲۶۲ هزار؛ هاست در اروپا بدون کارت؛ منتشر ۲۳ نوامبر — ⚠️ رایگان برای یک هفته تا ۱۴ دسامبر؛ مدل Kolibri 1.1 هم تا ۷ دسامبر ۰۰:۰۰ UTC رایگان است — منبع: https://opper.ai — تایید: 2026-12-05
+- **Opper — Bienenelfe 1.1 (Aleph Alpha)** — https://opper.ai — مدل آلمانی Aleph Alpha با ۷۵ میلیارد پارامتر و کانتکست ۲۶۲ هزار؛ هاست در اروپا بدون کارت؛ منتشر ۲۳ نوامبر — ⚠️ رایگان برای یک هفته تا ۱۵ دسامبر؛ مدل Kolibri 1.1 تا ۷ دسامبر ۰۰:۰۰ UTC رایگان بود و تمام شد — منبع: https://opper.ai — تایید: 2026-12-05
 - **OrcaRouter** — https://orcarouter.ai — ۵ مدل -free؛ در aifree.dev هم ۵۰ درخواست در روز آمده است؛ پلن رایگان Hacker با مدل‌های چرخشی ۰ دلاری و ۵۰ درخواست در روز؛ کاتالوگ ۲۳۱ مدل — ⚠️ کوپن ۱۰ دلاری تایید نشد؛ پیشنهاد واقعی پلن رایگان Hacker است — منبع: https://orcarouter.ai — تایید: 2026-12-05
 - **Oumi** — https://oumi.ai — تا ۵۰ دلار اعتبار — ⚠️ تا ۵۰ دلار برای ۳ ماه — منبع: https://oumi.ai — تایید: 2026-12-05
 - **PM-API** — https://pmcat.top — کاملاً رایگان بدون چک‌این با ۷۵ مدل — ⚠️ شرط سطح اعتماد ۱ به بالا — منبع: https://linux.do — تایید: 2026-12-05
@@ -251,13 +274,14 @@
 - **QianJu AI** — https://docs.qianjuai.com/en/tutorials/relay-intro-5459030 — کاربر جدید فقط ۰٫۲ دلار کردیت آزمایشی می‌گیرد؛ حداقل شارژ ۱ دلار — ⚠️ اسم و مقدار با ادعای bansos فرق می‌کند (QianJu نه QianXing؛ ۰٫۲ نه ۲ دلار)؛ چک‌این ندارد — منبع: https://bansos.dev — تایید: 2026-12-05
 - **Qiniu** — https://www.qiniu.com — ۱۰ میلیون توکن ثبت‌نام — منبع: https://www.qiniu.com — تایید: 2026-12-05
 - **Qiniu Conatus Free** — https://aifree.dev/tools/free-tier-index — روزانه ۱۰۰ میلیون توکن رایگان؛ ۱۰۰ میلیون توکن API در روز با مدل qiniu/conatus-free — ⚠️ تا ۳۱ دسامبر ۲۰۲۶؛ تا ۳۱ دسامبر ۲۰۲۶؛ احراز هویت واقعی لازم است — منبع: https://mvalentsev.github.io/awesome-free-ai-coding/providers/qiniu-conatus/ — تایید: 2026-12-05
-- **Qoder** — https://qoder.com/open-source-activity — Developer Pass Ultra برای مشارکت‌کنندگان متن‌باز با ۱ ماه Ultra و ۲۰ هزار کردیت؛ هر QBot یک کامپیوتر ابری ۴ هسته و ۸ گیگ رم می‌گیرد — ⚠️ درخواست بررسی ۵ تا ۷ روز کاری طول می‌کشد و فقط تاییدشده‌ها ایمیل می‌گیرند — منبع: https://qoder.com — تایید: 2026-12-05
+- **Qoder** — https://qoder.com/open-source-activity — Developer Pass Ultra برای مشارکت‌کنندگان متن‌باز با ۱ ماه Ultra و ۲۰ هزار کردیت؛ هر QBot یک کامپیوتر ابری ۴ هسته و ۸ گیگ رم می‌گیرد — ⚠️ درخواست بررسی ۵ تا ۷ روز کاری طول می‌کشد و فقط تاییدشده‌ها ایمیل می‌گیرند — MiniMax M4 رایگان ۸ تا ۱۲ دسامبر (پروموی محدود، تایید 2026-12-08) — منبع: https://qoder.com — تایید: 2026-12-05
 - **Quercle** — https://quercle.com — API سرچ وب با ۵۰ کردیت رایگان — ⚠️ Show HN — منبع: https://quercle.com — تایید: 2026-12-05
 - **Qwen / DashScope (Alibaba)** — https://bailian.console.aliyun.com — ۱ میلیون توکن برای هر مدل با ۹۰ روز اعتبار (نسخه بین‌المللی سنگاپور) — ⚠️ فقط ۹۰ روز اعتبار؛ بعد از تمام شدن خودکار پولی می‌شود، گزینه توقف را روشن کن — منبع: https://bailian.console.aliyun.com — تایید: 2026-12-04
 - **Qwen3-Coder API** — https://news.ycombinator.com — Qwen3-Coder-480B با ۱۰۰ هزار توکن در ماه رایگان و کانتکست تا ۱ میلیون — ⚠️ Show HN — منبع: https://news.ycombinator.com — تایید: 2026-12-05
 - **Qwen4-35B-A3B** — https://huggingface.co/models?search=Qwen4-35B-A3B — وزن باز تازه؛ لایسنس تایید نشده — منبع: https://huggingface.co/models?search=Qwen4-35B-A3B — تایید: 2026-12-05
 - **RawChat Codex** — https://new.sharedchat.cc — هر روز ۱۰۰ دلار برای هر نفر برای Codex — ⚠️ فقط ۱ نفر و ۱ حساب و ۱ آی‌پی و ۱ دستگاه؛ ثبت‌نام دوباره یعنی بن شدن همه حساب‌ها — منبع: https://new.sharedchat.cc — تایید: 2026-12-05
 - **Reducto** — https://reducto.ai — ۱۵۰ دلار مصرف رایگان؛ API پارس سند برای RAG معادل حدود ۵۰۰۰ صفحه — منبع: https://reducto.ai — تایید: 2026-12-05
+- **Reflection Beam 1.0 Contributor** — https://vercel.com/ai-gateway/models/reflection/beam-contributor — مدل استدلال/کدنویسی ۵۰۱ میلیارد پارامتری Reflection با ورودی و خروجی ۰ دلار در Vercel AI Gateway، کانتکست ۱ میلیون توکن، شناسهٔ reflection/beam-contributor — ⚠️ شرط Contributor: پرامپت و خروجی ممکن است برای آموزش استفاده شود و Zero Data Retention ندارد؛ کد خصوصی نفرستید — منبع: https://nitter.gq/calbuldelis69 — تایید: 2026-12-08
 - **Regolo.ai** — https://regolo.ai — ۳۰ روز تریال با روزی ۱ میلیون توکن بدون کارت — منبع: https://perq.sh — تایید: 2026-12-05
 - **Reka** — https://www.reka.ai — ۱۰ دلار در ماه که هر ماه تمدید می‌شود؛ ۱۰ دلار در ماه، تمدیدشونده — منبع: https://reka.ai — تایید: 2026-12-05
 - **Relay / Codex Relay** — https://codex-relay.codes — ۵ دلار بونوس تایید تلگرام؛ کدهای redeem تا ۱۰ دلار؛ یک کلید برای GPT/Claude/Gemini — ⚠️ بونوس ۵ دلاری فقط مدل‌های GPT؛ «۱۰ میلیون توکن» برنامه بونوس با عضویت در کانال تلگرام است و لینک پروموی آن در FunPay فروخته می‌شود — منبع: https://bansos.dev — تایید: 2026-12-05
@@ -286,16 +310,21 @@
 - **ScrapingBee** — https://www.scrapingbee.com — ۱۰۰۰ کردیت یک‌باره — منبع: https://www.scrapingbee.com — تایید: 2026-12-04
 - **Scribase Mail** — https://scribase.com — ۳۰۰۰ ایمیل در ماه رایگان؛ ۲۰ نوامبر — منبع: https://scribase.com — تایید: 2026-12-05
 - **SeaText** — https://seatext.com — یک ماه تست رایگان کامل پلتفرم ایجنت‌های مارکتینگ AI، بدون کارت — ⚠️ منبع تبلیغ خودشان است، مستقل تایید نشده — منبع: https://seatext.com — تایید: 2026-12-05
+- **Searlo (SERP API)** — https://searlo.tech — ۳٬۰۰۰ کردیت رایگان ثبت‌نام، بدون کارت؛ نتایج زنده جستجو به‌صورت JSON + ۱۷ ابزار MCP — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
+- **SeekAi** — https://seekai.cc — ۲۰۰ دلار کردیت با کد دعوت، رایگان در دوره بتا، برای مدل‌هایی مثل Claude Opus 5 و GPT-5.6 و Gemini 3 Pro — ⚠️ شرایط کردیت از bansos.dev است — منبع: https://bansos.dev/providers/seekai/ — تایید: 2026-12-08
 - **Selora** — https://selora.lol — گیت‌وی AI با همه مدل‌ها و یک API؛ تریال رایگان بدون کارت و Daily Pass با توکن نامحدود ۲۴ ساعته — ⚠️ تریال چند بار قطع و وصل شده؛ کلیدهای رایگان فقط ۲۴ ساعت اعتبار دارند — منبع: https://t.me/selora3 — تایید: 2026-12-05
 - **SenseNova** — https://www.sensecore.cn — بتای رایگان با ۶۰ هزار کردیت در ۵ ساعت؛ Token Plan هر ۵ ساعت ۱۵۰۰ درخواست؛ مدل U1.6 Lite برای ساخت و ادیت عکس هفته‌ای ۱٬۲۰۰٬۰۰۰ امتیاز در بتا می‌دهد؛ توکن پلن سنس‌تایم؛ بتای عمومی رایگان، ۰ یوان در ماه، تا ۲۰ کلید — ⚠️ بتای عمومی؛ پست ۴ دسامبر می‌گوید ثبت‌نام تازه کد دعوت می‌خواهد — منبع: https://www.sensecore.cn — تایید: 2026-12-05
 - **SentioGate** — https://sentiogate.com — Community Pool با ۶۰۰ درخواست در هر ۵ ساعت؛ فقط ایمیل + OTP بدون کارت — ⚠️ استخر مشترک است؛ وقتی شلوغ است خطای 429 می‌دهد — منبع: https://sentiogate.com — تایید: 2026-12-04
 - **SerpApi** — https://serpapi.com — ۲۵۰ سرچ در ماه؛ API جستجو؛ ۲۵۰ جستجو در ماه رایگان — منبع: https://serpapi.com — تایید: 2026-12-05
 - **Serpent API** — https://github.com/search?q=Serpent+API&amp;type=repositories — API داده؛ ۱۰ تماس رایگان و ۱ اجرای آزمایشی رایگان در روز — ⚠️ لینک مستقیم در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Serpent+API&amp;type=repositories — تایید: 2026-12-05
 - **Serper** — https://serper.dev — ۲۵۰۰ کوئری یک‌باره بدون کارت — منبع: https://serper.dev — تایید: 2026-12-04
+- **SevenAI** — https://sevenai.moe — کامنت با ایمیل/نام‌کاربری ۴ دلار + ورود به گروه ۳ دلار = ۷ دلار اعتبار؛ GPT از ۰٫۰۷۵×، DeepSeek از ۰٫۱×، Gemini از ۰٫۵×، Claude Code تا ۱٫۶× — ⚠️ رله چینی است، شرکت اصلی نیست؛ ترافیک و پرامپت را می‌بینند، داده حساس نفرست، ایمیل/رمز یک‌بارمصرف، کردیت را اول خرج کن — منبع: https://linux.do/t/topic/3320966 — تایید: 2026-12-08
 - **Sidrune AI** — https://linux.do — خوشه دسامبر LINUX DO؛ ۳ تا ۵ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **SiliconFlow** — https://siliconflow.cn — ۱۴ یوان کردیت ثبت‌نام + مدل‌های کوچک دائمی رایگان با ۱۰۰۰ درخواست در دقیقه — ⚠️ سخت‌گیرانه‌ترین احراز هویت؛ مدارک چین/هنگ‌کنگ/تایوان + تشخیص چهره Alipay — منبع: https://siliconflow.cn — تایید: 2026-12-04
 - **SilvR AI** — https://freellmapi.link/new — رله تازه در changelog اول دسامبر — ⚠️ تازه ۱ دسامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
-- **SimpleLLM** — https://simplellm.ai — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **SimpleLLM** — https://simplellm.ai — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new؛ مدل رایگان Mark-1x در ۷ دسامبر حذف شد — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **SingleStore Helios** — https://www.singlestore.com/ — کاربر تازه ۵۰۰ دلار اعتبار، بدون کارت؛ کلاستر Shared رایگان فقط برای توسعه/تست، با تمام‌شدن اعتبار متوقف می‌شود — منبع: https://x.com/xxbwxx888/status/2129841858184618081 — تایید: 2026-12-08
+- **SiteBrain** — https://sitebrain.io.vn — چت‌بات AI برای وب‌سایت که از محتوای خود سایت یاد می‌گیرد و به ویتنامی جواب می‌دهد؛ پلن رایگان ۱۰۰ سؤال در ماه، ۱ چت‌بات، تا ۳۰ صفحه، بدون کارت — منبع: https://wordpress.com/plugins/sitebrain-ai-chatbot — تایید: 2026-12-08
 - **Skyapi** — https://skyxy.ink — از ۳ دسامبر؛ ثبت‌نام ۵۰ دلار + روزانه ۱۰ دلار؛ اشتراک GPT-Plus — ⚠️ فقط ۲۰ نفر؛ باید با ایمیل skyxy.ink ثبت‌نام کنی — منبع: https://linux.do — تایید: 2026-12-05
 - **SmarToken** — https://freellmapi.link/new — رله تازه در changelog سی نوامبر — ⚠️ تازه ۳۰ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **Smarty Pants** — https://smartypants.network — ۱۰ دلار کردیت رایگان با ۹۰ روز اعتبار و فقط با ایمیل، بدون کارت؛ API سازگار با OpenAI — منبع: https://smartypants.network — تایید: 2026-12-05
@@ -307,28 +336,31 @@
 - **SoleAPI** — https://linux.do — خوشه دسامبر LINUX DO؛ ۵+۵ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **Space Bunny** — https://openrouter.ai — مدل رایگان با ۱ میلیون کانتکست؛ رایگان از OpenRouter و OpenCode Zen و BeatAPI — منبع: https://openrouter.ai — تایید: 2026-12-05
 - **Spider** — https://spider.cloud — قیمت صفر دلار برای اسکرپ و کراول و سرچ؛ ۱۹ نوامبر — منبع: https://spider.cloud — تایید: 2026-12-05
+- **StarBridge** — https://api.careke.cn — ⚠️ رله چینی: ۲۴ یوان کردیت اکانت جدید + افزایش سهمیه با چک‌این روزانه؛ گیت‌وی یکپارچه ۱۰۰+ مدل — ⚠️ رقم ۲۴ یوان از bansos.dev است، روی صفحه اصلی نیست — منبع: https://bansos.dev/list/zyloo-free-200-credit-post/ — تایید: 2026-12-08
 - **Steel** — https://steel.dev — پلن Launch رایگان + ۳۰ دلار کردیت یک‌باره (۹۰ روز اعتبار)؛ API اتوماسیون مرورگر برای ایجنت‌ها — ⚠️ پروکسی و حل کپچا فقط بعد از واریز ۱۰ دلار باز می‌شود — منبع: https://steel.dev/docs/platform/pricing — تایید: 2026-12-05
 - **Strelka.AI** — https://strelka.ai — لانچ ۲۲ نوامبر روسیه؛ پلن رایگان Intern با سقف روزانه؛ بیش از ۸۰ مدل در یک تب مرورگر؛ در روسیه بدون VPN کار می‌کند — منبع: https://strelka.ai — تایید: 2026-12-05
 - **SubQ Savant** — https://subq.ai — ۱۵ دلار اعتبار؛ مدل با کانتکست ۴ میلیون توکن — ⚠️ فقط ۱۰ هزار نفر اول؛ اعلام ۲ دسامبر در X — منبع: https://subq.ai — تایید: 2026-12-05
 - **Supadata** — https://supadata.ai — API زیرنویس و داده؛ ۱۰۰ کردیت در ماه رایگان، مخصوص زیرنویس — منبع: https://supadata.ai — تایید: 2026-12-05
 - **Svix** — https://www.svix.com — وب‌هوک؛ ۵۰٬۰۰۰ پیام در ماه، بدون کارت — منبع: https://www.svix.com — تایید: 2026-12-05
 - **TRAE Kuka-T** — https://trae.cn — مدل کد جدید ByteDance رایگان برای همه کاربران نسخه چینی؛ سقف روزانه ۵۰ بار، بدون مصرف پوینت — ⚠️ فقط نسخه چینی TRAE؛ تا ۱۷ دسامبر ۱۲:۰۰ پکن — منبع: https://x.com/PapaHyungYT/status/2128649053995163941 — تایید: 2026-12-04
-- **TRAE MiniMax M4** — https://code.minimax.io/docs/changelog — MiniMax-M4 در TRAE سه روز رایگان؛ کاربران تازه TRAE چین می‌توانند MiniMax M4 را بدون کردیت تا اواخر ۶ دسامبر استفاده کنند — ⚠️ تا ۶ دسامبر؛ بعد از ۶ دسامبر منقضی می‌شود، نه رایگان دائمی — منبع: https://www.facebook.com/promptsforai/posts/pfbid02gr7SsfC9TzV3r6r6BmBBt1rMgGqHfjoBHS2RLhXPKJ6RFotDmq6QUqKgfDXxos57l — تایید: 2026-12-05
-- **TRAE چین** — https://trae.ai — هر کد دعوت ۵۰۰ کردیت می‌دهد — ⚠️ دعوت؛ هر کد تا ۷ دسامبر — منبع: https://trae.ai — تایید: 2026-12-05
 - **Tabstack AI** — https://tabstack.ai — ۱۰ هزار اعتبار؛ از موزیلا؛ لانچ ۱۹ نوامبر؛ ۱۰٬۰۰۰ کردیت رایگان موقع شروع، بدون کارت — منبع: https://tabstack.ai — تایید: 2026-12-05
+- **Talking Avatar** — https://talking-avatar.dev — ۱ دلار کردیت رایگان (۵۰ دقیقه) بدون اشتراک؛ برنامه استارتاپی جدا: ۶۰٬۰۰۰ دقیقه رایگان آواتار — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Tavily** — https://tavily.com — ۱۰۰۰ کردیت در ماه بدون کارت؛ بهترین سرچ برای ایجنت — منبع: https://tavily.com — تایید: 2026-12-04
 - **Telnyx** — https://telnyx.com — ۲۵ دلار اعتبار — ⚠️ فقط ایمیل لازم است — منبع: https://telnyx.com — تایید: 2026-12-05
 - **Tencent EdgeOne** — https://edgeone.ai — ۵۰۰ هزار توکن در ماه — منبع: https://tokenmost.com/en.html — تایید: 2026-12-05
 - **Tencent Hunyuan-Lite / TokenHub** — https://cloud.tencent.com — Hunyuan-Lite ظاهراً دائمی رایگان؛ TokenHub یک میلیون توکن برای هر مدل با ۱ سال اعتبار — ⚠️ احراز هویت چینی می‌خواهد؛ TokenHub تا ۳۱ دسامبر ۲۰۲۶ — منبع: https://cloud.tencent.com — تایید: 2026-12-05
 - **TheSportsDB** — https://www.thesportsdb.com — API داده ورزشی؛ تیر رایگان — منبع: https://www.thesportsdb.com — تایید: 2026-12-05
 - **Tinker** — https://tinker.ai — سرویس تازه در changelog بیست‌وپنج نوامبر — ⚠️ تازه ۲۵ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **Tinsel Alpha** — https://openrouter.ai/stealth/tinsel-alpha — مدل استتار رایگان با ورودی و خروجی ۰ دلار و کانتکست ۱ میلیون توکن، برای ویرایش کد و تول‌کالینگ؛ سازنده اعلام نشده — ⚠️ خیلی فوری: OpenRouter می‌گوید «Going away December 8, 2026» — امروز ۸ دسامبر آخرین روز است — منبع: https://nitter.gq/calbuldelis69 — تایید: 2026-12-08
 - **TinyFn** — https://tinyfn.com — ۱۰۰ درخواست در ماه رایگان — منبع: https://tinyfn.com — تایید: 2026-12-05
 - **Today AI** — https://tokenmost.com/en.html — ۳۰۰ میلیون توکن یک‌باره — منبع: https://tokenmost.com/en.html — تایید: 2026-12-05
 - **Today AI (today.ai)** — https://today.ai — ایجنت شخصی AI با «حافظه زنده»؛ رایگان در Mac و iOS و Android، فعلاً بتای عمومی رایگان — ⚠️ با Today AI دیگری که در فایل هست (۳۰۰ میلیون توکن TokenMost) فرق می‌کند؛ این سرویس today.ai است — منبع: https://www.doken-ai.com/freebies.html — تایید: 2026-12-06
 - **Token Harbor** — https://tokenharbor.ai — ۲ مدل :free با سهمیه هفتگی رایگان و ۶۰ درخواست در دقیقه — منبع: https://aifree.dev — تایید: 2026-12-05
 - **TokenFlow365** — https://linux.do — خوشه دسامبر LINUX DO؛ ۳+۳ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **TokenFuture** — https://tokenfuture.si — تازه ۱۹ نوامبر ۲۰۲۶؛ اصلاً دکمه پرداخت ندارد؛ فقط چک‌این روزانه با میانگین حدود ۳٫۳ دلار در روز و یک ماه حدود ۱۰۰ دلار — ⚠️ پسورد را فراموش کنی راه برگشت ندارد — منبع: https://tokenfuture.si — تایید: 2026-12-05
+- **TokenGO** — https://dashboard.tokengo.com — ۵ دلار کردیت تست بدون کارت؛ ۱۰+ مدل (DeepSeek، GLM، Qwen، Kimi، MiniMax)، سازگار OpenAI — منبع: https://bansos.dev/providers/tokengo/ — تایید: 2026-12-08
 - **TokenLayer** — https://tokenlayer.net — ادعای ۵ دلار کردیت رایگان ثبت‌نام، بدون کارت، یک کلید برای ۵۰+ مدل — ⚠️ فقط ادعای یک پست Threads، مستقل تایید نشده — منبع: https://tokenlayer.net — تایید: 2026-11-21
+- **Tokenator** — https://tokenator.top — مدل رایگان MiniMax M4 با API سازگار با OpenAI: روزی ۴ میلیون توکن + ۴۰ درخواست، کانتکست ۱ میلیون توکن، بدون کارت — ⚠️ رله/ری‌سلر شخص ثالث است؛ دادهٔ حساس نفرستید — منبع: https://nitter.gq/calbuldelis69 — تایید: 2026-12-08
 - **Toncenter API** — https://toncenter.com — API رسمی بلاکچین TON با پلن رایگان ۱ کلید و ۱۰ درخواست در ثانیه — ⚠️ ربات رسمی @toncenter است؛ @tonapibot هم در پست کانال دیده شده — منبع: https://t.me/toncenter_news — تایید: 2026-12-05
 - **Tradytics** — https://tradytics.com — API مالی و داده بازار — منبع: https://tradytics.com — تایید: 2026-12-05
 - **TrendTok API** — https://github.com/search?q=TrendTok+API&amp;type=repositories — API ترند تیک‌تاک؛ ۱۰۰ تماس رایگان در ماه، برای همیشه، بدون کارت — ⚠️ لینک مستقیم در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=TrendTok+API&amp;type=repositories — تایید: 2026-12-05
@@ -339,11 +371,13 @@
 - **TwitterAPI.io** — https://twitterapi.io — کردیت شروع رایگان بدون کارت تا ۱ دلار یا ۱۰۰ هزار کردیت — ⚠️ کردیت ۳۱ روزه — منبع: https://twitterapi.io — تایید: 2026-12-05
 - **TwitterAPIs** — https://twitterapis.com — API پولی X با ۰٫۵۰ دلار اعتبار رایگان بدون کارت — ⚠️ لانچ ۷ دسامبر — منبع: https://twitterapis.com — تایید: 2026-12-05
 - **USDD Public API** — https://openapi.usdd.io — ۱۴ اندپوینت عمومی رایگان فقط‌خواندنی برای استیبل‌کوین USDD، بدون کلید و بدون ثبت‌نام — ⚠️ فقط برای کار کریپتو/داشبورد — منبع: https://x.com/EdrinValecrest/status/2129110420736581879 — تایید: 2026-12-05
+- **Ultralytics Platform** — https://platform.ultralytics.com — ۲۵ دلار کردیت GPU با ایمیل کاری (۵ دلار شخصی)؛ مدل VLM1 خودش هم «برای مدت محدود رایگان» — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Unity Spark** — https://unity.com/spark — ساخت بازی با AI در مرورگر؛ بتای بسته با کردیت رایگان روزانه + پرومو — ⚠️ فقط ۱۸+ و در بعضی کشورها؛ ایران در لیست عدم دسترسی است (با VPN قابل استفاده) — منبع: https://x.com/Kim_Scor/status/2128639995384840699 — تایید: 2026-12-03
 - **UnleashedAPI** — https://unleashedapi.com — ۳ مدل رایگان ادعایی از جمله DeepSeek V4.1 Flash بدون سانسور با حدود ۷۵۰۰ درخواست در ماه — ⚠️ بدون سانسور است؛ تایید نشد و فقط یک اشاره به وجود دامین پیدا شد — منبع: https://unleashedapi.com — تایید: 2026-12-05
 - **UnoRouter** — https://unorouter.ai — بیش از ۵۰۰ مدل و بیش از ۱۰۰ مسیر :free بدون کارت از جمله GLM 5.3 و DeepSeek V4.1 Flash و Qwen؛ سقف حدود ۱ درخواست در دقیقه برای هر مدل رایگان؛ لانچ ۹ نوامبر ۲۰۲۶ آلمان — منبع: https://unorouter.ai — تایید: 2026-12-05
 - **Upstash QStash** — https://upstash.com — زمان‌بندی و صف پیام؛ تیر رایگان — منبع: https://upstash.com — تایید: 2026-12-05
 - **VLM Run Gateway** — https://vlm.run — گیت‌وی بدون کلید؛ ۱۰ درخواست در دقیقه — منبع: https://vlm.run — تایید: 2026-12-05
+- **VSLLM** — https://vsllm.com — چک‌این روزانه برای ریوارد + ۱۰٬۰۰۰ ایمیل رایگان در ماه (Emit Email، سازگار با Resend) + جیمیل موقت — ⚠️ مبالغ چک‌این فقط در داشبورد است؛ نشانه‌های چینی (لیست BaiPiao با نام 维云) — منبع: https://bansos.dev/list/vsllm-daily-checkin-rewards/ — تایید: 2026-12-08
 - **VelaMost** — https://linux.do — خوشه دسامبر LINUX DO؛ ۲+۵+۲ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **Venice AI** — https://venice.ai — چت با ۱۰ پرامپت متن + ۱۵ عکس در روز بدون کارت — منبع: https://venice.ai — تایید: 2026-12-04
 - **VeriApi.Pro** — https://veriapi.pro — پلن رایگان ۵۰۰ واحد در روز؛ ۴۰ ابزار و سرچ؛ نرخ ارز بانک مرکزی و طلا و کریپتو و آب‌وهوا و زلزله و داروخانه و قیمت سوخت و شارژ EV و نماز و تعطیلات — منبع: https://veriapi.pro — تایید: 2026-12-05
@@ -358,6 +392,7 @@
 - **WebScraping.AI** — https://webscraping.ai — اسکرپر وب؛ ۲٬۰۰۰ کردیت رایگان در هر ماه، بدون کارت — منبع: https://webscraping.ai — تایید: 2026-12-05
 - **Webhook Relay** — https://webhookrelay.com — وب‌هوک؛ ۱۵۰ وب‌هوک در ماه — منبع: https://webhookrelay.com — تایید: 2026-12-05
 - **Weir** — https://weir.ai — ۵۰۰۰ کردیت در ماه بدون کارت؛ X و Reddit برای ایجنت با MCP — منبع: https://weir.ai — تایید: 2026-12-05
+- **Wiro AI** — https://wiro.ai — تا ۲۰۰ دلار کردیت دانشجویی (ایمیل دانشگاهی، ۱۲ ماه)؛ یک API برای ۱٬۰۰۰+ مدل تصویر/ویدیو/صدا/زبان — منبع: https://perq.sh/blog/this-week-in-ai-credits-dec-04-2026 — تایید: 2026-12-08
 - **Wix Symphony** — https://www.wix.com — پلن رایگان دائمی با ۵۰۰ کردیت AI در ماه و سقف ۱۰۰ در روز، بدون کارت و بدون نیاز به وب‌سایت — منبع: https://x.com/404latitude/status/2129114104438915185 — تایید: 2026-12-05
 - **WorkBuddy** — https://workbuddy.ai — DeepSeek V4.1 Flash رایگان؛ مدل DeepSeek V4.1 Flash رایگان برای دو هفته برای همه کاربران، بدون کسر کردیت — ⚠️ ۱ تا ۱۴ دسامبر؛ فقط ۱ تا ۱۴ دسامبر رایگان؛ فقط داخل اپ WorkBuddy و کلید API مستقل نمی‌دهد — منبع: https://workbuddy.ai — تایید: 2026-12-05
 - **Wuwen** — https://wuwen.ai — کد ماهانه WUWEN_DEC_TOKEN_TICKET برای ۴۵ میلیون توکن؛ فقط ایمیل، بدون احراز هویت واقعی — ⚠️ سایت wuwen.ai خودش در دسترس نبود؛ کد تا ۹ دسامبر ۱۱:۵۱ منقضی می‌شود — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
@@ -380,6 +415,7 @@
 - **ZeroCat** — https://linux.do — خوشه دسامبر LINUX DO؛ کامنت ۵ دلار از ۱ دسامبر — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
 - **Zhihu Search API** — https://www.zhihu.com — API رسمی جستجوی ژیهو؛ روزانه ۱۰٬۰۰۰ بار رایگان؛ جستجوی وب ۵٬۰۰۰ و جستجوی ژیهو ۵٬۰۰۰ در روز — ⚠️ احراز هویت واقعی می‌خواهد — منبع: https://www.zhihu.com — تایید: 2026-12-05
 - **Zhipu GLM-Flash** — https://open.bigmodel.cn — مدل‌های GLM-4.7-Flash و 4.5-Flash دائمی رایگان + حدود ۲۰ میلیون توکن ثبت‌نام — ⚠️ بیشتر پلتفرم‌های چینی شماره موبایل چین و احراز هویت واقعی می‌خواهند — منبع: https://open.bigmodel.cn — تایید: 2026-12-04
+- **Zyloo** — https://zyloo.io — ۲۰۰ دلار کردیت API در برابر پست/ویدیو/مقاله عمومی درباره Zyloo + تأیید ۱–۲ روز کاری — ⚠️ مشروط است، کردیت خودکار ثبت‌نام نیست — منبع: https://bansos.dev/list/zyloo-free-200-credit-post/ — تایید: 2026-12-08
 - **agent.tinyfish.ai** — https://agent.tinyfish.ai — ۳۰ بار در دقیقه و ۵۰۰ بار در ساعت بدون سقف ماهانه — منبع: https://agent.tinyfish.ai — تایید: 2026-12-05
 - **aifree.dev** — https://aifree.dev — ردیاب با وضعیت تاییدشده یا مشکوک؛ تست زنده ۳ تا ۵ دسامبر؛ جمع‌کننده ۴۰۲ پیشنهاد AI رایگان که ۳۵۶ تای آن بدون کارت است — منبع: https://aifree.dev — تایید: 2026-12-05
 - **andrew-babo/muse4ai** — https://github.com/andrew-babo/muse4ai — مشکوک به فارم ستاره؛ اعتماد نکن — ⚠️ ۹۰۰ ستاره در ۳ روز از اکانت‌های تازه‌ساخته‌شده؛ شکل فارم ستاره است — منبع: https://github.com/andrew-babo/muse4ai — تایید: 2026-12-05
@@ -390,7 +426,7 @@
 - **b.ai** — https://b.ai — مدل‌های رایگان Qwen و GLM و DeepSeek با ۰ دلار ورودی و خروجی — ⚠️ تایید جزئی؛ خود سایت مستقیم باز و چک نشد — منبع: https://b.ai — تایید: 2026-12-05
 - **chainreactors guardian** — https://chainreactors.ai/guardian/ — برای پروژه اوپن‌سورس: ماهی ۳۰ هزار یوان سهمیه توکن + اسکن امنیتی رایگان — ⚠️ فقط برای پروژه‌های اوپن‌سورس؛ بدون مهلت — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **chat.z.ai** — https://chat.z.ai — چت رایگان GLM-5.3-Flash در حالت مهمان، بدون اکانت — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
-- **cheapllm.shop** — https://cheapllm.shop — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new — منبع: https://freellmapi.link/new — تایید: 2026-12-05
+- **cheapllm.shop** — https://cheapllm.shop — سرویس تازه در changelog بیست‌وسوم نوامبر — ⚠️ تازه ۲۳ نوامبر از freellmapi.link/new؛ مدل رایگان Mark-1x در ۷ دسامبر حذف شد — منبع: https://freellmapi.link/new — تایید: 2026-12-05
 - **cors.dev** — https://cors.dev — پروکسی CORS رایگان برای توسعه‌دهنده — منبع: https://cors.dev — تایید: 2026-12-05
 - **crypto-ai.dev** — https://crypto-ai.dev — API داده کریپتو — منبع: https://crypto-ai.dev — تایید: 2026-12-05
 - **daNew ai** — https://linux.do — خوشه دسامبر LINUX DO؛ ۵ دلار اعتبار — ⚠️ رله است؛ داده حساس نفرست — منبع: https://linux.do — تایید: 2026-12-05
@@ -428,9 +464,10 @@
 - **vmodel.ai** — https://vmodel.ai — ۱۰ دلار اعتبار بدون کارت — منبع: https://perq.sh — تایید: 2026-12-05
 - **wraith.sh** — https://wraith.sh — چت LLM بدون حساب و بدون نگهداری تاریخچه — ⚠️ Show HN — منبع: https://wraith.sh — تایید: 2026-12-05
 - **yolo-auto.com** — https://yolo-auto.com — تیر رایگان ۵۰۰ درخواست در روز — ⚠️ Show HN؛ سرویس خیلی کوچک با حدود ۱۰۰ کاربر — منبع: https://yolo-auto.com — تایید: 2026-12-05
+- **哔哩公益站 (biliee)** — https://hb.lafi.sh/ — ورود با LINUX DO = پاکت قرمز ۱۰۰ اعتبار برای تازه‌کارها؛ مدل‌های DeepSeek رسمی؛ تبدیل LDC ۱:۱؛ قطعی ۷–۸ دسامبر رفع شد — ⚠️ رله چینی است، شرکت اصلی نیست؛ ترافیک و پرامپت را می‌بینند، داده حساس نفرست، ایمیل/رمز یک‌بارمصرف، کردیت را اول خرج کن؛ لینک سایت غیرمعمول (ایموجی) است — فقط از لینک پست LINUX DO باز شود — منبع: https://linux.do/t/topic/3320778 — تایید: 2026-12-08
 - **快跑 AI** — https://kuaipao.pro — ادعای ۱۰ دلار ثبت‌نام برای ساخت ویدیو با Seedance 2.0 (هر بار ۲٫۲۳ یوان) — ⚠️ سایت کوچک تاییدنشده — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 
-## VPS و هاستینگ (187)
+## VPS و هاستینگ (196)
 
 - **AWS** — https://aws.amazon.com/free — تا ۲۰۰ دلار اعتبار ۶ ماهه + ۱۲ ماه t2/t3.micro با ۷۵۰ ساعت در ماه؛ تا ۳۱ دسامبر ۲۰۲۶ t4g.small هم رایگان است — منبع: https://aws.amazon.com/free — تایید: 2026-12-04
 - **AWS Amplify** — https://aws.amazon.com/amplify — هاست فرانت‌اند AWS؛ پلن Basic رایگان — منبع: https://aws.amazon.com/amplify — تایید: 2026-12-05
@@ -439,8 +476,8 @@
 - **AdKyNet** — https://adkynet.com — هاست وب رایگان با ۱ گیگ دیسک و ۱ سایت و ۱ دیتابیس و SSL رایگان در فرانسه — ⚠️ پلن رایگان فعلاً Out of stock است و قابل ثبت‌نام نیست، ولی پرووایدر زنده است — منبع: https://adkynet.com — تایید: 2026-12-05
 - **Alibaba Cloud** — https://www.alibabacloud.com — ۹۰ دلار اعتبار ECS برای ۳ ماه — ⚠️ کارت Visa/Mastercard لازم است — منبع: https://www.alibabacloud.com — تایید: 2026-12-04
 - **Altare Always Free** — https://altare.gg — کانتینر بدون کارت: مجموع تیم ۶ گیگ رم و ۱٫۵ هسته و ۱۰ گیگ دیسک تا ۴ سرور بدون خوابیدن؛ لانچ حدود ۲۰ تا ۲۱ نوامبر ۲۰۲۶ — ⚠️ ظرفیت محدود؛ ۲۱ نوامبر فقط ۳۰ جای early-bird مانده بود؛ برای شروع سرور باید Discord وصل کنی — منبع: https://altare.gg — تایید: 2026-12-05
-- **Antihost** — https://antihost.com — قرعه‌کشی LowEndTalk؛ شانس یک سال VPS رایگان + گیفت‌کارت ۲۰ دلاری روزانه؛ قرعه‌کشی ۳ VPS رایگان برای یک سال با Ryzen و تا ۱۶ گیگ رم؛ شرکت فقط با کامنت — ⚠️ قرعه‌کشی ۷ دسامبر؛ گیفت‌کارت ۲۰ دلاری روزانه تا ۶ دسامبر؛ قرعه‌کشی ۷ دسامبر و گیفت‌کارت روزانه تا ۶ دسامبر؛ همین روزها تمام می‌شود — منبع: https://t.me/lowendtalk_new — تایید: 2026-12-05
 - **Anyscale** — https://www.anyscale.com — ۱۰۰ دلار اعتبار شروع — منبع: https://www.anyscale.com — تایید: 2026-12-05
+- **Ava.hosting** — https://ava.hosting/ — قرعه‌کشی کریسمس؛ ۴ دور قرعه‌کشی؛ جایزه دور اول ۵× Cloud Apps Core (۲ هسته، ۴ گیگ رم، ۵۰ گیگ دیسک) رایگان ۱ ماه؛ دورهای بعد ۷، ۱۴ و ۲۱ دسامبر، برندگان نهایی ۲۸ دسامبر — ⚠️ دور اول قرار بود ۷ دسامبر اعلام شود (احتمالاً بسته شده)؛ دورهای ۲ تا ۴ هنوز باز هستند (همچنین: https://t.me/ava_hosting/147) — منبع: https://www.nodeseek.com/post-1106583-1 — تایید: 2026-12-08
 - **Azure** — https://azure.microsoft.com/en-us/free — ۲۰۰ دلار برای ۳۰ روز + ۱۲ ماه سرویس رایگان — منبع: https://azure.microsoft.com/en-us/free — تایید: 2026-12-04
 - **Azure Quantum** — https://azure.microsoft.com — کوانتوم آزور؛ ۵۰۰ دلار اعتبار به‌ازای هر ارائه‌دهنده سخت‌افزار برای کاربر اول‌بار — منبع: https://azure.microsoft.com — تایید: 2026-12-05
 - **Azure for Students** — https://azure.microsoft.com/en-us/free/students — ۱۰۰ دلار برای ۱۲ ماه بدون کارت — منبع: https://azure.microsoft.com/en-us/free/students — تایید: 2026-12-04
@@ -485,6 +522,7 @@
 - **Fly.io** — https://fly.io — دیگر Free دائمی ندارد — ⚠️ از ۲۳ نوامبر ۲۰۲۶ پلن رایگان برگشت ولی فقط ۱ دلار برای ۷ روز؛ بعد ۵ دلار در ماه با کارت — منبع: https://fly.io — تایید: 2026-12-04
 - **FreeGameHost** — https://freegamehost.xyz — ماینکرفت جاوا و بدراک رایگان با ۴ گیگ رم و ۲۰۰٪ CPU و ۶ گیگ NVMe — ⚠️ سیستم تمدید دارد؛ بعضی کشورها مسدودند — منبع: https://freegamehost.xyz — تایید: 2026-12-05
 - **FreeMCHost** — https://freemchost.com — هاست رایگان سرور ماینکرفت با رم اشتراکی تا ۲۴ گیگ، بدون کارت و بدون خواب — ⚠️ تمدید با کلیک هر ۴۸ ساعت یا ۷ روز یا ۱۴ روز؛ شرایط اجازه حذف سرور رایگان در هر لحظه را می‌دهد — منبع: https://freemchost.com — تایید: 2026-12-05
+- **FreeVPSHostings (پلن Learner)** — https://freevpshostings.com/free-vps-trial/ — تریال ۷ روزه وردپرس مدیریت‌شده: ۱ هسته، ۱ گیگ رم اشتراکی، ۵۰۰ مگ SSD، ۱۰ گیگ ترافیک، ساب‌دامین رایگان yourname.freevps.xyz؛ بدون کارت و تلفن؛ روت/SSH ندارد — منبع: https://freevpshostings.com/free-vps-trial/ — تایید: 2026-12-08
 - **Freestyle** — https://freestyle.sh — پلن Free: ماهی ۲۰۰ vCPU-hours + ۴۰۰ GiB-hours رم + ۶۰ هزار GiB-hours دیسک؛ تا ۱۰ VM هم‌زمان — ⚠️ راهنما می‌گوید تایید کارت ۱ دلاری (برگردانده می‌شود) لازم است؛ VMهای Free ثابت نیستند — منبع: https://freestyle.sh/pricing — تایید: 2026-12-05
 - **GAP Cloud** — https://gap.geta.team/free-vm — MicroVM رایگان با ۱ vCPU و ۱ گیگ رم و ۸ گیگ دیسک و Docker، بدون اکانت و بدون کارت — ⚠️ پنجره ساخت ۶۰ دقیقه است — منبع: https://x.com/4444_isbat/status/2127829649816424814 — تایید: 2026-12-05
 - **Gaming4Free** — https://gaming4free.net/free-hytale-hosting — سرور رایگان Hytale با ۳ گیگ رم، ۲۰ بازیکن و ۵ گیگ SSD، بدون کارت — ⚠️ اول ۱۲ ساعت رایگان و با تبلیغ تا ۴۸ ساعت — منبع: https://gaming4free.net/free-hytale-hosting — تایید: 2026-12-05
@@ -492,6 +530,7 @@
 - **GenixNode** — https://genixnode.com — یک هفته اضافه رایگان روی سفارش پولی؛ پلن‌ها از ۲٫۹۹ دلار در ماه — ⚠️ یک هفته رایگان هاست رایگان نیست، بلکه یک هفته اضافه روی سفارش پولی است — منبع: https://t.me/lowendtalk_new — تایید: 2026-12-05
 - **GitHub Pages** — https://pages.github.com — ۱ گیگ هاست استاتیک رایگان — ⚠️ فقط ریپوی عمومی — منبع: https://pages.github.com — تایید: 2026-12-04
 - **GitHub Student Pack** — https://education.github.com/pack — پک دانشجویی با اعتبار و سرویس‌های رایگان — منبع: https://education.github.com/pack — تایید: 2026-12-04
+- **GoogieHost** — https://googiehost.com/freehosting — هاست رایگان برای همیشه: ۱ سایت، ۱۰۰۰ مگ NVMe، ترافیک نامحدود، SSL رایگان، DirectAdmin، وردپرس یک‌کلیکی، ساب‌دامین yourname.whf.bz یا .cu.ma؛ بدون کارت و بدون تبلیغات اجباری — منبع: https://googiehost.com/freehosting — تایید: 2026-12-08
 - **Google Cloud e2-micro** — https://cloud.google.com/free — همیشه‌رایگان و کوچک (۱ vCPU و ۱ گیگ) فقط در ۳ ریجن آمریکا + ۳۰۰ دلار تریال ۹۰ روزه — ⚠️ کارت می‌خواهد — منبع: https://cloud.google.com/free — تایید: 2026-12-04
 - **Google Colab** — https://colab.research.google.com — GPU رایگان T4 با جلسات ۱۲ ساعته — منبع: https://colab.research.google.com — تایید: 2026-12-04
 - **Gpu.st** — https://gpu.st — ساخت فوری نمونه GPU با SSH؛ کاربران رایگان به 3090 و 4090 دسترسی دارند — ⚠️ Show HN — منبع: https://gpu.st — تایید: 2026-12-05
@@ -502,9 +541,11 @@
 - **HidenCloud Free** — https://hidencloud.com — کانتینر بدون کارت: ۲ هسته و ۳ گیگ رم و ۱۵ گیگ SSD با تمدید دستی هر ۵ روز — ⚠️ در زمان بررسی ثبت‌نام متوقف بود — منبع: https://hidencloud.com — تایید: 2026-12-04
 - **Hosting bot (findmini.app)** — https://findmini.app — هاست رایگان وب با PHP و MySQL و SSL داخل تلگرام — ⚠️ نیمه‌تاییدشده؛ یوزرنیم ربات در صفحه نبود — منبع: https://findmini.app — تایید: 2026-12-05
 - **Hostless Cloud** — https://hostless.cloud — اپ + دیتابیس رایگان همیشه روشن بدون cold start؛ Product Hunt چهار نوامبر — ⚠️ فقط ۳ رأی در Product Hunt گرفت؛ تقریباً هیچ‌کس ندیده‌اش — منبع: https://hostless.cloud — تایید: 2026-12-05
+- **Howdy.id** — https://howdy.id — RDP رایگان ویندوز ۲۴ ساعته با ادمین کامل (۱ گیگ رم، ۲۵ گیگ SSD NVMe، ۲۰۰ مگابیت، IPv4 اختصاصی، پهنای باند نامحدود) + RDP اشتراکی ۶ ساعته + پروکسی Squid رایگان + Trojan VPN و Howdy VPN و ابزار Find SNI؛ ساخت VPS رایگان به hax.co.id منتقل شده — ⚠️ تازه‌ترین پست کانال FASTSSH می‌گوید سرورهای Trojan تعمیر شدند ولی «این آخرین مشارکت ماست و دیگر فعالانه در این حوزه نیستیم»؛ آینده سرویس نامطمئن است (همچنین: https://www.howdy.id/create-rdp/) — منبع: https://howdy.id/create-vps/ — تایید: 2026-12-08
 - **Huawei Cloud Intl** — https://www.huaweicloud.com/intl/en-us — ۱۲ ماه: ۸۷۶۰ ساعت ECS یک هسته‌ای + ۱۵۰۰ ساعت RDS + ۱۰۰ گیگ OBS — ⚠️ وضعیت متناقض: یک منبع می‌گوید صفحه Trial برداشته شده؛ اول چک کن؛ کارت اجباری — منبع: https://www.huaweicloud.com/intl/en-us — تایید: 2026-12-04
 - **Hugging Face ZeroGPU** — https://huggingface.co — GPU رایگان برای دمو — منبع: https://huggingface.co — تایید: 2026-12-04
 - **IndiaAI Notebook (دولت هند)** — https://indiaai.gov.in — CPU رایگان + GPU پایه با ۴ ساعت A100 رایگان — منبع: https://indiaai.gov.in — تایید: 2026-12-05
+- **InfinityFree** — https://www.infinityfree.com/ — هاست PHP/MySQL رایگان برای همیشه: ۵ گیگ دیسک، ترافیک نامحدود، PHP 8.4، MySQL 8.0، تا ۴۰۰ دیتابیس، SSL رایگان، ساب‌دامین رایگان از ۲۵+ پسوند (مثل rf.gd)؛ بدون کارت و بدون تبلیغات — منبع: https://www.infinityfree.com/ — تایید: 2026-12-08
 - **InstaBox** — https://instabox.sh — ۴ هسته و ۸ گیگ رم؛ ماشین ابری رایگان با ۴ هسته و ۸ گیگ رم و ۲۰ گیگ SSD و Claude Code از پیش نصب‌شده — ⚠️ هر ۸ ساعت خاموش اجباری دارد؛ سهمیه اولیه ۵ ماشین تمام شد؛ حالا پلن رایگان ۱ ماشین و حداکثر ۴۸۰ دقیقه اجرا پشت سر هم است — منبع: https://instabox.sh — تایید: 2026-12-05
 - **JK UNION** — https://jkunion.co.kr/ — هاست رایگان ۱۵ تا ۳۰ روزه برای استریمرها (سرور ماینکرفت، وب‌سایت، بات دیسکورد) با ۴ هسته/۱۶ گیگ رم — ⚠️ فقط برای استریمرها، نه پلن رایگان عمومی؛ درخواست با DM — منبع: https://x.com/JKUNION_KR/status/2128800117130248489 — تایید: 2026-12-04
 - **Kaggle** — https://www.kaggle.com — ۳۰ ساعت GPU در هفته؛ قابل‌اعتمادترین GPU رایگان — منبع: https://www.kaggle.com — تایید: 2026-12-04
@@ -515,6 +556,7 @@
 - **Linode (Akamai)** — https://www.linode.com — ۱۰۰ دلار اعتبار ۶۰ روزه — منبع: https://www.linode.com — تایید: 2026-12-04
 - **MCServerHost** — https://mcserverhost.com — پلن رایگان ماینکرفت برای همیشه با ۴ گیگ رم DDR5 و ۱۰ گیگ NVMe، بدون کارت — ⚠️ وقتی بی‌کار است می‌خوابد و با ورود بازیکن بیدار می‌شود؛ هر ۱۵ دقیقه پیام تبلیغاتی داخل بازی — منبع: https://mcserverhost.com — تایید: 2026-12-05
 - **MONA Cloud** — https://mona.media — حساب جدید ۲۰ هزار دونگ (~۰٫۷۶ دلار) کردیت تست می‌گیرد؛ کوچک‌ترین VPS ساعتی ۵۵۰ دونگ — ⚠️ رایگان دائمی نیست — فقط کردیت تست — منبع: https://mona.media — تایید: 2026-09-01
+- **Maxlayer Cloud** — https://maxlayer.cloud/campaign/try-max — ۱۰۰ دلار اعتبار رایگان، بدون کارت؛ ۳۰ روز مهلت مصرف، فقط تایید ایمیل؛ اپ از ۲ دلار/ماه، دیتابیس از ۱۰ دلار/ماه، ترافیک نامحدود — منبع: https://bricksub.com/en/ — تایید: 2026-12-08
 - **MilesWeb (هند)** — https://www.milesweb.com — بهترین تست بدون کارت هند: Cloud VPS کامل ۳۰ روزه با ثبت‌نام زیر ۲ دقیقه — منبع: https://www.milesweb.com — تایید: 2026-12-04
 - **MineRENT** — https://minerent.net — هاست رایگان سرور ماینکرفت ۲۴/۷ با ۰ روبل در ماه — ⚠️ پلن رایگان ۰٫۳ هسته و ۱٫۵ گیگ رم و ۵ گیگ دیسک است؛ ارتقا با ویدیو یا بوست دیسکورد یا دعوت دوست — منبع: https://minerent.net — تایید: 2026-12-05
 - **MineStrator** — https://minestrator.com/free/minecraft/server — سرور رایگان ماینکرفت/Hytale مادام‌العمر با ۴ گیگ رم و ۸ گیگ NVMe، بدون کارت — ⚠️ سشن ۴ ساعته با ری‌استارت نامحدود و تمدید ماهانه لازم است — منبع: https://minestrator.com/blog/post/free-hytale-server-hosting-2026-no-credit-card — تایید: 2026-12-05
@@ -545,6 +587,7 @@
 - **Paperspace** — https://www.paperspace.com — نوت‌بوک GPU رایگان Gradient: Quadro M4000 با ۸ گیگ VRAM؛ سشن حداکثر ۶ ساعت — منبع: https://www.paperspace.com — تایید: 2026-12-05
 - **PawnHoster** — https://pawnhoster.com — ۳۰ روز هاست رایگان با ۱ سایت، ۱۰ گیگ NVMe، cPanel و SSL رایگان — ⚠️ فقط در کل دسامبر ۲۰۲۶ با کوپن 30 DAYS FREE؛ فعال‌سازی دستی با شماره فاکتور در کامنت — منبع: https://t.me/lowendtalk_new — تایید: 2026-12-05
 - **Prized** — https://prized.dev — ۳۰ دلار اعتبار بدون کارت؛ سندباکس ابری و لینوکس اختصاصی برای ایجنت‌های AI با ۳۰ دلار کردیت برای حساب تازه، بدون کارت — منبع: https://t.me/alstack — تایید: 2026-12-05
+- **PythonAnywhere** — https://www.pythonanywhere.com/pricing/ — پلن رایگان Beginner با ۱ وب‌اپ، ۲ کنسول، ۵۱۲ مگابایت فضا و ۱۰۰ ثانیه CPU در روز، با MySQL و SSL رایگان، بدون کارت؛ وب‌اپ‌ها CPU ثانیه مصرف نمی‌کنند — ⚠️ خروجی شبکه رایگان فقط به سایت‌های وایت‌لیست رسمی محدود است — منبع: https://taofai.com/articles/pythonanywhere-100-cpu-seconds.html — تایید: 2026-12-08
 - **QUIC.cloud Free** — https://www.quic.cloud — CDN و کش رایگان با ترافیک نامحدود؛ فقط وردپرس — منبع: https://www.quic.cloud — تایید: 2026-12-05
 - **Quantum Rings** — https://quantumrings.com — کوانتوم ابری؛ ۵۰ دلار اعتبار برای سخت‌افزار واقعی IonQ و AQT و Rigetti و IQM؛ هر ۹۰ روز تمدید می‌شود — منبع: https://quantumrings.com — تایید: 2026-12-05
 - **RIDE HOST** — https://ridehost.ru — هاست کاملاً رایگان SAMP و CRMP و MTA و MINECRAFT و CS برای همیشه، بدون محدودیت اسلات — ⚠️ کوچک است؛ با احتیاط؛ ۷۹۹ عضو — منبع: https://ridehost.ru — تایید: 2026-12-05
@@ -564,6 +607,7 @@
 - **Serv00** — https://serv00.com — هاست اشتراکی رایگان با SSH، ۳ گیگ SSD، ۵۱۲ مگ رم، ۱۰ دیتابیس و ترافیک نامحدود — ⚠️ FreeBSD است نه لینوکس؛ داکر ندارد؛ هر ۹۰ روز باید وارد شوی وگرنه حسابت پاک می‌شود؛ VPN و پروکسی ممنوع است — منبع: https://serv00.com — تایید: 2026-12-05
 - **ServerOS × Synteq** — https://serveros.com/synteq — ماه اول VPS با دسترسی روت کامل برای مشتری تازه کاملاً رایگان — ⚠️ فقط ماه اول رایگان است، بعد پولی می‌شود — منبع: https://serveros.com/synteq — تایید: 2026-12-05
 - **Serverix Cloud** — https://serverix.cloud — هاست رایگان ربات تلگرام و دیسکورد با پنل Pterodactyl، ۲۵۶ مگ رم و ۵۰۰ مگ SSD، بدون کارت — منبع: https://t.me/serverixcloud — تایید: 2026-12-05
+- **Servury** — https://servury.com/ — قرعه‌کشی ۱۰ سرور BlackBox Nano رایگان برای ۱ ماه: ۱ هسته AMD EPYC 7B13، ۲ گیگ رم، ۲۵ گیگ NVMe، ۲ ترابایت ترافیک در ۳۱ روز، پورت ۱۰ گیگابیت، حافظه و دیسک رمزنگاری‌شده، بدون KYC و بدون ایمیل؛ مهلت شرکت تا ۳۰ دسامبر ۲۰۲۶، قرعه‌کشی ۳۱ دسامبر؛ شرکت فقط با کامنت «Thank you Servury!» — منبع: https://lowendtalk.com/discussion/223696/black-friday-specials-servury-no-kyc-encrypted-vps-from-4-99-mo-30-off-10x-giveaway/p14 — تایید: 2026-12-08
 - **Simafri** — https://simafri.com — VPS مدیریت‌شده رایگان برای پروژه‌های متن‌باز با ۲ vCPU و ۴ گیگ رم و ۵۰ گیگ NVMe تا وقتی پروژه زنده است — ⚠️ فقط برای پروژه‌های متن‌باز — منبع: https://simafri.com — تایید: 2026-12-05
 - **Simular Box** — https://box.simular.ai — کامپیوتر ابری رایگان برای ایجنت AI با ۴ vCPU و ۸ گیگ رم و ۵۰۰۰ کردیت یک‌باره، حدود ۲۵ ساعت رایگان — ⚠️ باکسی که ۱۴ روز پشت سر هم خواب باشد پاک می‌شود — منبع: https://box.simular.ai — تایید: 2026-12-05
 - **SmartHost** — https://lowendtalk.com — قرعه‌کشی LowEndTalk؛ ۱۰ برنده یک سال VPS با Ryzen 9900X — ⚠️ قرعه‌کشی ۱۶ دسامبر؛ کامنت #SmartHostCyberWeekDeals! تا ۱۵ دسامبر — منبع: https://lowendtalk.com — تایید: 2026-12-05
@@ -603,6 +647,7 @@
 - **WebDeck** — https://webdeckpanel.co.uk — کنترل پنل هاست برای سرور خودت؛ بتای عمومی رایگان با همه قابلیت‌های Pro — ⚠️ بتای عمومی رایگان تا ۱ مه ۲۰۲۷؛ بعد از بتا ۶۰ روز Pro و بعد پولی یا پلن رایگان محدود — منبع: https://t.me/lowendtalk_new — تایید: 2026-12-05
 - **Weeny** — https://weeny.cloud — VPS رایگان با ۱ هسته و ۱ گیگ رم و ۱۰ گیگ دیسک و ۵۰ گیگ ترافیک در ماه، بدون کارت — ⚠️ جای رایگان پر شده؛ ۲۰۴۷ نفر در صف‌اند و تاریخ باز شدن معلوم نیست — منبع: https://weeny.cloud — تایید: 2026-12-05
 - **Witchly.host** — https://witchly.host — سرور رایگان گیم/اپ با ۲ گیگ رم، ۱۰۰٪ CPU و ۴ گیگ دیسک، بدون کارت — ⚠️ تمدید هر ۷ روز با ۵۰۰ سکه لازم است — منبع: https://witchly.host — تایید: 2026-12-05
+- **Woiden.id** — https://www.woiden.id/ — VPS رایگان NAT با IPv4 اشتراکی + IPv6 اختصاصی، SSH کامل، پهنای باند نامحدود (طبق سایت)، پنل وب، قابل تمدید؛ ثبت‌نام فقط با Telegram ID از ربات @HaxTG_bot با دستور /getid، بدون کارت — ⚠️ مشخصات رم/دیسک در سایت اعلام نشده؛ سرور دوره‌ای منقضی می‌شود و باید مرتب تمدید شود — منبع: https://www.woiden.id/ — تایید: 2026-12-08
 - **Yandex Cloud Startup Credits** — https://yandex.cloud — ۵٬۰۰۰ تا ۲۰٬۰۰۰ دلار کردیت، بدون کارت؛ تایید ۲۸ نوامبر — ⚠️ فقط استارتاپ؛ تریال و گرنت اولیه برای مشتری تازه فعلاً در دسترس نیست — منبع: https://yandex.cloud — تایید: 2026-12-05
 - **YoHost Campus Hero** — https://yohost.net/campus-hero — یک ماه هاست cPanel رایگان (۱ گیگ NVMe، ۱۰ دیتابیس، ساب‌دامین رایگان) — ⚠️ فقط دانشجوی فعال اندونزی با ایمیل .ac.id؛ برای کاربر ما عملاً قابل استفاده نیست — منبع: https://yohost.net/campus-hero — تایید: 2026-12-06
 - **Yotta Shakti Studio** — https://yotta.com — ۱۰ هزار روپیه اعتبار GPU با H100 و L40S بدون کارت — ⚠️ فقط ۳۰ روز؛ ایمیل کاری + KYC می‌خواهد — منبع: https://yotta.com — تایید: 2026-12-04
@@ -617,10 +662,11 @@
 - **natbox.io** — https://natbox.io — کانتینر LXC آلمان: ۲۵۶ مگ رم و ۰٫۵ هسته و ۳ گیگ دیسک؛ ۱ ماه رایگان فقط با ایمیل؛ تریال ۱ ماهه VPS واقعی با ۲۵۶ مگ رم و ۳ گیگ SSD، بدون کارت؛ ۲۷ دراپ و ۶۵ سرور رایگان تا حالا — ⚠️ بچ‌ها در تلگرام اعلام می‌شوند و در حدود ۱ دقیقه تمام می‌شوند؛ اسلات‌ها کم‌اند و دراپ‌ها در ۱ تا ۳ دقیقه پر می‌شوند؛ مسابقه نویسندگی تا ۱۵ دسامبر با جایزه سرور ۱۲ ماهه — منبع: https://t.me/natboxio — تایید: 2026-12-05
 - **netcupfree/netcup.free** — https://github.com/netcupfree/netcup.free — کدهای تخفیف Netcup از ۱۱ سپتامبر: ۵ یورو تخفیف و Root Server رایگان ۱ تا ۲ ماه و VPS رایگان ۱ ماه — ⚠️ فقط کوپن موقتی — منبع: https://github.com/netcupfree/netcup.free — تایید: 2026-12-05
 - **redu.cloud** — https://redu.cloud — ۱ سرور همیشه‌روشن (۱ vCPU و ۲ گیگ و ۱۰ گیگ) + ۱ دیتابیس PostgreSQL + ۵ گیگ ترافیک؛ لانچ ۲ نوامبر ۲۰۲۶ — ⚠️ فقط با MCP کار می‌کند؛ تا ۷ روز باید کارت اضافه کنی وگرنه سرور رایگان را پاک می‌کند — منبع: https://redu.cloud — تایید: 2026-12-05
+- **ship.page** — https://ship.page/free-hosting-without-a-domain — هاست استاتیک رایگان برای همیشه، بدون ثبت‌نام: HTML تا ۱۰ مگ / ZIP تا ۲۵ مگ، آپلود و ترافیک نامحدود، ساب‌دامین تصادفی HTTPS در چند ثانیه؛ بدون حساب، بدون کارت؛ فقط استاتیک، بدون PHP/دیتابیس — منبع: https://ship.page/free-hosting-without-a-domain — تایید: 2026-12-08
 - **vyce.cloud** — https://vyce.cloud — بدون کارت: ۱ هسته و ۲ گیگ رم و ۶ گیگ دیسک فقط IPv6؛ فقط اکانت گیت‌هاب حداقل ۳۰ روزه؛ هر ۳۰ روز تمدید دستی — ⚠️ ۲۱ نوامبر اروپا و آسیا هر دو پر بودند — منبع: https://vyce.cloud — تایید: 2026-12-05
 - **هاست رایگان ربات (SillyDev و دیگران)** — https://fadehost.com — هاست رایگان ربات تلگرام و دیسکورد بدون کارت: SillyDev و Wispbyte و Kerit Cloud و Raven Host و Daki و Katabump و Pella؛ Antideploy هم هست: ۱ هسته و ۱ گیگ رم و ۳ کرون، ۱۰۰ ساعت در ماه — ⚠️ لینک مستقیم هر هاست در فایل نبود؛ جدول مقایسه FadeHost این‌ها را لیست می‌کند — منبع: https://fadehost.com — تایید: 2026-12-05
 
-## دامین (28)
+## دامین (29)
 
 - **DNSHE** — https://dnshe.com — پلتفرم غیرانتفاعی ثبت دامین رایگان با ۵ ساب‌دامین برای هر حساب و DNS با Anycast و API — ⚠️ مدت ۱ سال با تمدید رایگان؛ دائمی‌شدن با کمک دوست — منبع: https://github.com/dnshe/DNSHE-FreeDomains — تایید: 2026-12-05
 - **DigitalPlat FreeDomain** — https://domain.digitalplat.org — ساب‌دامین رایگان زیر .dpdns.org و .us.kg و .qzz.io و .xx.kg و .qd.je با ۵۰۰ هزار دامین ثبت‌شده — ⚠️ کانال/گروه قدیمی تلگرامش هک شده؛ فقط به گیت‌هاب و داشبورد اعتماد کن — منبع: https://github.com/DigitalPlatDev/FreeDomain — تایید: 2026-12-05
@@ -640,6 +686,7 @@
 - **MailMoose** — https://mailmoose.com — ایمیل رایگان روی دامین خودت — منبع: https://mailmoose.com — تایید: 2026-12-05
 - **NicNames** — https://nicnames.com — دامین .bond رایگان با کد تخفیف از دیسکورد Doma؛ در تسویه‌حساب قیمت صفر می‌شود — ⚠️ برای گرفتن کد باید human-check دیسکورد Doma را بگذرانی — منبع: https://t.me/alstack — تایید: 2026-12-05
 - **Northwest** — https://www.northwestregisteredagent.com/free-identity-services — حساب تازه یک دامین رایگان تا سقف ۲۵ دلار (اغلب .com) می‌گیرد؛ سایت و ایمیل و خط تلفن رایگان هم جزو همان بسته است — ⚠️ شرایط نگه‌داشتن دامین مشخص نیست؛ هنگام ثبت‌نام چک کن که به سرویس پولی وابسته نباشد — منبع: https://www.doken-ai.com/freebies.html — تایید: 2026-12-07
+- **PublicFreeSuffix** — https://publicfreesuffix.org/ — ساب‌دامین رایگان برای همیشه زیر ۶ پسوند (.bg5.net، .is-a.si، .nastu.net، .us.mw، .fs.kg، .pfsdns.org) با DNS کامل و گواهی خودکار؛ به‌علاوه Light Server رایگان برای اعضای فعال: ۱ هسته اشتراکی، ۵۱۲ مگ رم، ۵ گیگ دیسک، ۱ IPv6 عمومی — منبع: https://dev.to/bajieliu/freenom-is-gone-what-are-the-best-free-domain-alternatives-in-2027-422l — تایید: 2026-12-08
 - **RR.KG (DigitalGleam)** — https://domain.digitalgleam.net — ساب‌دامین رایگان .rr.kg؛ هر نفر ۳ تا، هر کدام ۱ سال — ⚠️ رکوردهای DNS هنوز همه‌جا فعال نشده‌اند؛ ایمیل Outlook برای ثبت‌نام تازه مسدود است — منبع: https://www.nodeloc.com/en/t/121064 — تایید: 2026-12-07
 - **THEOCME / CubiCube** — https://cubicube.com — عضویت رایگان برای همیشه برای سازنده‌های ویدیو با ثبت محتوا با DID و دامین رایگان ادعایی — ⚠️ نیمه‌تایید؛ دامین رایگان و ۶ ماه تیر Creator روی صفحه رسمی تایید نشد — منبع: https://x.com/tonyrose023/status/2129047129675173941 — تایید: 2026-12-05
 - **Yunamo (VC.CI)** — https://yunamo.com — ساب‌دامین رایگان VC.CI بدون کارت؛ با کد KEVIN387 فقط یک روز (تا حدود عصر ۸ دسامبر) ثبت باز است — ⚠️ خیلی فوری است؛ بعضی دامین‌های .ci از طرف رجیستری hold شده‌اند؛ قبل از ثبت فعال‌بودن کد را چک کن — منبع: https://www.nodeloc.com/t/121184 — تایید: 2026-12-07
@@ -651,13 +698,14 @@
 - **freedns.my** — https://freedns.my — رجیستری رایگان دامین با پسوندهای زیاد مثل kz.ci و pvf.cc و xyz.ci؛ ثبت و تمدید رایگان بدون تبلیغ — ⚠️ از ۷ دسامبر ۲۰۲۶ سه پسوند pvf.cc و kz.ci و xyz.ci وارد Public Suffix List شدند (هاست در Cloudflare ممکن شد)؛ حساب‌های تازه از ۷ دسامبر حداکثر ۳ دامین می‌گیرند و هر دامین هر ۱۸۰ روز باید رایگان تمدید شود (حساب‌های قدیمی نامحدود می‌مانند) — منبع: https://t.me/freednsmy — تایید: 2026-12-07
 - **is-a.dev** — https://www.is-a.dev — ساب‌دامین رایگان برای پروژه‌های اوپن‌سورس — منبع: https://www.is-a.dev — تایید: 2026-12-05
 
-## ابزار اوپن‌سورس (287)
+## ابزار اوپن‌سورس (301)
 
 - **2026 Year in Code** — https://git-wrapped.com/2026 — خلاصه سال برنامه‌نویسی از روی پروفایل عمومی گیت‌هاب؛ رایگان، بدون ورود و بدون دسترسی — منبع: https://www.producthunt.com/products/2026-year-in-code — تایید: 2026-12-06
 - **4Projects** — https://github.com/search?q=4Projects&amp;type=repositories — مدیریت پروژه رایگان و اوپن‌سورس؛ بدون ثبت‌نام، داخل مرورگر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=4Projects&amp;type=repositories — تایید: 2026-12-05
 - **9Router** — https://github.com/decolua/9router — ابزار رایگان که با وصل کردن اکانت‌های خودت API رایگان برای OpenClaw می‌سازد (نه کردیت مستقیم) — منبع: https://maivangia.com — تایید: 2026-12-05
 - **9RouterX** — https://github.com/search?q=9RouterX&amp;type=repositories — روتر LLM اوپن‌سورس — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=9RouterX&amp;type=repositories — تایید: 2026-12-05
 - **AI Hub** — https://www.androidpolice.com/ai-hub-foss-chatgpt-claude-gemini-android/ — اپ اندروید رایگان و اوپن‌سورس در F-Droid که ChatGPT و Claude و Gemini و Grok را در یک اپ جمع می‌کند — ⚠️ اکانت و سقف رایگان هر سرویس جداگانه سر جایش است — منبع: https://x.com/Android_966/status/2129109298034921891 — تایید: 2026-12-05
+- **AIVane** — https://aivane.net — اتوماسیون مرورگر و دسکتاپ با AI، بدون کدنویسی؛ پلن رایگان با ۳ اتوماسیون ذخیره‌شده، ۳۰۰ کردیت AI یک‌بار در ثبت‌نام (۱۲ ماه اعتبار) و یک تست ۱۰ دقیقه‌ای AIVane Cloud؛ اجرا روی کامپیوتر خودت تا ۱۵ دقیقه برای هر اجرا — منبع: https://aifree.dev/offer/aivane-free-plan — تایید: 2026-12-08
 - **AMVGateway** — https://github.com/search?q=AMVGateway&amp;type=repositories — گیت‌وی OpenAI-compatible با Rust؛ فیل‌اور خودکار؛ MIT؛ ساخته ۲ دسامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=AMVGateway&amp;type=repositories — تایید: 2026-12-05
 - **ARTEMIS** — https://github.com/google/artemis — ابزار MCP اوپن‌سورس گوگل — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **AgentDE** — https://github.com/search?q=AgentDE&amp;type=repositories — ابزار اوپن‌سورس (MIT) برای ایجنت‌های کدنویسی؛ لانچ ۵ دسامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=AgentDE&amp;type=repositories — تایید: 2026-12-05
@@ -707,6 +755,7 @@
 - **Dockify** — https://dockify.io — کنترل‌پنل رایگان سلف‌هاست؛ ۸ نوامبر — منبع: https://dockify.io — تایید: 2026-12-05
 - **Donut Browser** — https://donutbrowser.com — مرورگر ضداثرانگشت، رایگان برای همیشه، پروفایل محلی نامحدود، بدون حساب و کارت، اوپن‌سورس AGPL-3.0، بدون تله‌متری — منبع: http://axtrivc.com/2026/12/06/freebie-daily-2026-12-06/ — تایید: 2026-12-06
 - **Douyin_TikTok_Download_API** — https://github.com/search?q=Douyin_TikTok_Download_API&amp;type=repositories — دانلود ویدیو بدون واترمارک از تیک‌تاک و Douyin و Bilibili؛ اوپن‌سورس Apache-2.0؛ حدود ۲۱٬۲۶۲ ستاره؛ با MCP — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Douyin_TikTok_Download_API&amp;type=repositories — تایید: 2026-12-05
+- **Droidspaces-OSS** — https://github.com/ravindu644/Droidspaces-OSS — ران‌تایم کانتینر شبیه LXC برای اندروید/لینوکس — منبع: https://github.com/ravindu644/Droidspaces-OSS — تایید: 2026-12-08
 - **DropExe** — https://hollowbit.dev/dropexe/ — اجرای اپ و بازی ویندوزی روی مک اپل سیلیکون با Wine؛ رایگان برای همیشه — منبع: https://x.com/HollowbitStudio/status/2129091426722185435 — تایید: 2026-12-05
 - **Dune** — https://github.com/search?q=Dune+IDE&amp;type=repositories — IDE اوپن‌سورس (MIT) برای ایجنت‌ها؛ لانچ ۵ دسامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Dune+IDE&amp;type=repositories — تایید: 2026-12-05
 - **Easy Voice Clone** — https://github.com/search?q=Easy+Voice+Clone&amp;type=repositories — کلون صدا ۱۰۰٪ رایگان برای همیشه، بدون واترمارک؛ مدل روی دستگاه خودت اجرا می‌شود — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Easy+Voice+Clone&amp;type=repositories — تایید: 2026-12-05
@@ -723,6 +772,7 @@
 - **FREELLM_INSTALL** — https://github.com/search?q=FREELLM_INSTALL&amp;type=repositories — یک اندپوینت OpenAI-compatible برای تیرهای رایگان پرووایدرها؛ MIT؛ ۲۵۳ ستاره — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=FREELLM_INSTALL&amp;type=repositories — تایید: 2026-12-05
 - **FastCron** — https://www.fastcron.com — کرون‌جاب رایگان — منبع: https://www.fastcron.com — تایید: 2026-12-05
 - **FastSaver** — https://github.com/search?q=FastSaver&amp;type=repositories — دانلود اینستاگرام و تیک‌تاک بدون واترمارک و یوتیوب تا 4K؛ ۱٬۰۰۰ کردیت ثبت‌نام، بدون کارت — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=FastSaver&amp;type=repositories — تایید: 2026-12-05
+- **Ferrum** — https://github.com/ttulttul/Ferrum — بازنویسی رایگان سرور و رلهٔ T3 Code به Rust (هدلس) — ⚠️ آلفا؛ نویسنده می‌گوید برای کار مهم استفاده نکنید — منبع: https://nitter.gq/hAru_mAki_ch — تایید: 2026-12-08
 - **FirstRun** — https://firstrun.milaad.net/ — ممیزی رایگان آنبوردینگ با AI روی پلن Claude خودت؛ بدون حساب و بدون کلید API — منبع: https://www.producthunt.com/products/firstrun — تایید: 2026-12-07
 - **Font Awesome Free** — https://fontawesome.com — حدود ۱٬۹۹۲ آیکون متمایز رایگان — منبع: https://fontawesome.com — تایید: 2026-12-05
 - **Fontsource** — https://fontsource.org — ۲٬۱۰۳ خانواده فونت — منبع: https://fontsource.org — تایید: 2026-12-05
@@ -758,6 +808,7 @@
 - **Kilo Code** — https://kilocode.ai — ایجنت کدنویسی؛ حالت Auto Free بدون کلید؛ ۲۰۰ درخواست در ساعت برای هر IP — ⚠️ یک منبع می‌گوید در ایران و سوریه و کوبا و کره شمالی عرضه نمی‌شود؛ با VPN تست کن — منبع: https://kilocode.ai — تایید: 2026-12-05
 - **Kineticons** — https://github.com/search?q=Kineticons&amp;type=repositories — ۲٬۸۵۰ آیکون متحرک؛ MIT؛ لانچ ۲۴ نوامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Kineticons&amp;type=repositories — تایید: 2026-12-05
 - **Kit** — https://kit.com — ایمیل مارکتینگ؛ تا ۱۰٬۰۰۰ مشترک، ارسال نامحدود — منبع: https://kit.com — تایید: 2026-12-05
+- **Kit Việt (MochiStudio)** — https://kitviet.mochistudio.io.vn — ۳۸۸+ اسکیل و ۱۳۸+ ایجنت آماده به زبان ویتنامی برای ۲۰ شغل روی Claude و Codex و Cursor؛ نسخه رایگان با مجوز MIT — منبع: https://kitviet.mochistudio.io.vn — تایید: 2026-12-08
 - **Krita** — https://krita.org — نرم‌افزار نقاشی رایگان اوپن‌سورس، بدون تریال و واترمارک — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **Kurimo** — https://indietower.com/apps/ios/6835806065 — پاک‌کننده عکس آیفون با پیدا کردن عکس تکراری و ویدیوی بزرگ؛ حذف همیشه رایگان و نامحدود — منبع: https://x.com/SangHuynhXuan/status/2129100961020817757 — تایید: 2026-12-05
 - **Latenode** — https://latenode.com — اتوماسیون؛ ۱۰٬۰۰۰ ثانیه CPU در ماه رایگان — منبع: https://latenode.com — تایید: 2026-12-05
@@ -772,6 +823,7 @@
 - **Lovable** — https://lovable.dev — ساخت اپ با پرامپت؛ ۵ کردیت در روز رایگان — منبع: https://lovable.dev — تایید: 2026-12-05
 - **Lucide** — https://lucide.dev — بیش از ۲٬۰۰۰ آیکون کاملاً رایگان — منبع: https://lucide.dev — تایید: 2026-12-05
 - **Lyzem** — https://lyzem.com — سرچ کانال، گروه و ربات عمومی تلگرام با کلمه کلیدی، رایگان و بدون لاگین — منبع: https://lyzem.com — تایید: 2026-12-05
+- **M3 Code** — https://github.com/MiaAI-Lab/m3code — فورک رایگان و اوپن‌سورس (MIT) از T3 Code؛ همهٔ خطوط تله‌متری از کد حذف شده‌اند، نه فقط غیرفعال — منبع: https://nitter.gq/hAru_mAki_ch — تایید: 2026-12-08
 - **MACaQ** — https://github.com/search?q=MACaQ&amp;type=repositories — ابزار اوپن‌سورس — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=MACaQ&amp;type=repositories — تایید: 2026-12-05
 - **Magpie** — https://github.com/yetone/magpie — گیت‌وی محلی رایگان (MIT) که مدل پشت هر ایجنت کدنویسی را با یک کلیک عوض می‌کند؛ ~۴۲٬۸۰۰ استار — منبع: https://x.com/bodhieco/status/2129117320224153641 — تایید: 2026-12-05
 - **MapSieve** — https://mapsieve.ai2flows.com — اکستنشن کروم که گوگل‌مپ را اسکن می‌کند و به هر کسب‌وکار محلی امتیاز ۰ تا ۱۰۰ می‌دهد — ⚠️ در دوره بتا رایگان است — منبع: https://x.com/MohsinFBA/status/2128788498660626673 — تایید: 2026-12-05
@@ -816,6 +868,7 @@
 - **Quantum Guard for Mac** — https://gabeperez.github.io/quantum-guard/ — اپ رایگان و متن‌باز منوبار مک که شکاف‌های پست‌کوانتوم SSH و curl و git را پیدا و اصلاح می‌کند — منبع: https://www.producthunt.com/products/quantum-guard-for-mac — تایید: 2026-12-06
 - **Qube** — https://github.com/search?q=Qube+research+agent&amp;type=repositories — ایجنت تحقیق اوپن‌سورس — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Qube+research+agent&amp;type=repositories — تایید: 2026-12-05
 - **Qwen3-TTS** — https://huggingface.co/Qwen/Qwen3-TTS — کلون صدا فقط با ۳ ثانیه نمونه؛ Apache 2.0؛ ۱۰ زبان — منبع: https://huggingface.co/Qwen/Qwen3-TTS — تایید: 2026-12-05
+- **R3 Code** — https://jasonkneen.github.io/r3code/ — کلاینت بومی مک (Rust + GPUI) برای ایجنت‌های کدنویسی، بدون ثبت‌نام و بدون تله‌متری، بتای 0.1.11 — ⚠️ با فورک هم‌نام rohit3a اشتباه نشود؛ این مال jasonkneen است — منبع: https://nitter.gq/hAru_mAki_ch — تایید: 2026-12-08
 - **RapidOCR API** — https://github.com/RapidAI/RapidOCR — OCR اوپن‌سورس Apache-2.0؛ سلف‌هاست رایگان — منبع: https://github.com/RapidAI/RapidOCR — تایید: 2026-12-05
 - **Reame** — https://github.com/search?q=Reame&amp;type=repositories — ابزار اوپن‌سورس — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Reame&amp;type=repositories — تایید: 2026-12-05
 - **Registreasy** — https://github.com/search?q=Registreasy&amp;type=repositories — رجیستری داکر سلف‌هاست؛ لانچ ۴ دسامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Registreasy&amp;type=repositories — تایید: 2026-12-05
@@ -878,6 +931,7 @@
 - **claude-obsidian** — https://github.com/AgriciDaniel/claude-obsidian — مغز دوم AI برای Obsidian؛ هر منبعی را می‌اندازی و Claude آن را می‌خواند و لینک می‌دهد — اوپن‌سورس MIT، روی ماشین خودت — منبع: https://www.instagram.com/reel/DgpY2E3IuId/ — تایید: 2026-12-07
 - **continuity-craft** — https://github.com/WoYun520/continuity-craft — ۵۶ مطالعه زنده UI با ۶۰ فریم در ثانیه + اسکیل رایگان برای ایجنت‌های کدنویسی؛ ساخته ۳ دسامبر ۲۰۲۶ — منبع: https://github.com/WoYun520/continuity-craft — تایید: 2026-12-03
 - **cron-job.org** — https://cron-job.org — کرون‌جاب نامحدود رایگان؛ بدون کارت — منبع: https://cron-job.org — تایید: 2026-12-05
+- **crossdesk** — https://github.com/kunkundi/crossdesk — ریموت دسکتاپ سبک با وب‌کلاینت (C++)، ۱۲٬۳۸۴ ستاره — منبع: https://github.com/kunkundi/crossdesk — تایید: 2026-12-08
 - **cvENGINE** — https://github.com/hevnsnt/CVEngine — تحلیل رایگان اوپن‌سورس سطح حمله خارجی: ساب‌دامین، IP، پورت، تطبیق CVE، مانیتورینگ مداوم + هشدار تلگرام — ⚠️ فقط برای سیستم‌هایی که مال خودت است یا اجازه تست داری — ابزار امنیتی است — منبع: https://x.com/recura_tech/status/2127704984657518950 — تایید: 2026-12-01
 - **dPanel** — https://dnoocs.devetek.app — پنل رایگان مدیریت VPS خودت؛ نصب دیتابیس و HTTPS خودکار؛ جایگزین رایگان لایسنس cPanel — ⚠️ فقط از روی پست اینستاگرام؛ خود سایت باز نشد — نیمه‌تایید — منبع: https://www.instagram.com/reel/DgjerjsIuZB/ — تایید: 2026-12-05
 - **dragonked2/alphacode** — https://github.com/dragonked2/alphacode — ایجنت کدنویسی رایگان MIT با ۶۷۶ ستاره؛ بدون نیاز به API key — منبع: https://github.com/dragonked2/alphacode — تایید: 2026-12-05
@@ -906,13 +960,16 @@
 - **memory-curator** — https://github.com/Rick-newbit/memory-curator — اسکیل حافظه Claude Code، فقط داک، بدون تنظیم — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **misa77** — https://github.com/search?q=misa77&amp;type=repositories — کمپرسور اوپن‌سورس؛ Show HN در ۵ دسامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=misa77&amp;type=repositories — تایید: 2026-12-05
 - **new-api** — https://github.com/QuantumNous/new-api — فورک فعال One API با بیش از ۴۰ پرووایدر و پنل وب؛ گیت‌وی همه کلیدها پشت یک API — منبع: https://github.com/QuantumNous/new-api — تایید: 2026-12-04
+- **obsidian-skills** — https://github.com/obsidianmd/obsidian-skills — مهارت‌های ایجنت برای Obsidian (MIT)، ۵۷٬۱۸۶ ستاره — منبع: https://github.com/obsidianmd/obsidian-skills — تایید: 2026-12-08
 - **one-api** — https://github.com/songquanpeng/one-api — نسخه اصلی و سبک‌تر گیت‌وی تجمیع‌کننده — ⚠️ تقریباً متوقف؛ آخرین کامیت ۲۱ فوریه ۲۰۲۵؛ برای پروژه تازه new-api را بگیر — منبع: https://github.com/songquanpeng/one-api — تایید: 2026-12-04
 - **onetake** — https://github.com/feitangyuan/onetake — اسکیل ویدیو برای Meta Muse — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **openclaw-fb-messenger** — https://github.com/tuanminhhole/openclaw-fb-messenger — پلاگین رایگان کانال فیسبوک مسنجر برای OpenClaw؛ وب‌هوک + Graph API — منبع: https://github.com/tuanminhhole/openclaw-fb-messenger — تایید: 2026-11-05
 - **openclaw-setup** — https://github.com/tuanminhhole/openclaw-setup — رابط وب رایگان اوپن‌سورس ویتنامی برای ساخت و مدیریت بات‌های OpenClaw روی تلگرام و Zalo و مسنجر، بدون ترمینال — منبع: https://github.com/tuanminhhole/openclaw-setup — تایید: 2026-12-05
 - **openclaw-zalo-connect** — https://github.com/tuanminhhole/openclaw-zalo-connect — فورک zaloclaw؛ کانال Zalo شخصی چنداکانته برای OpenClaw — منبع: https://github.com/tuanminhhole/openclaw-zalo-connect — تایید: 2026-11-03
 - **openclaw-zalo-mod** — https://github.com/tuanminhhole/openclaw-zalo-mod — پلاگین رایگان اوپن‌سورس مودریشن گروه Zalo با OpenClaw؛ ضداسپم و سیستم اخطار و حافظه — منبع: https://github.com/tuanminhhole/openclaw-zalo-mod — تایید: 2026-11-03
+- **openui (Thesys)** — https://github.com/thesysdev/openui — استاندارد باز Generative UI (MIT)، ۲۰٬۷۶۰ ستاره — منبع: https://github.com/thesysdev/openui — تایید: 2026-12-08
 - **p32929/rotato** — https://github.com/p32929/rotato — پروکسی Node بدون وابستگی با ۶۰ ستاره؛ چرخش کلید روی 429 — منبع: https://github.com/p32929/rotato — تایید: 2026-12-05
+- **ponytail** — https://github.com/DietrichGebert/ponytail — مهارت بهینه‌سازی تولید کد ایجنت (MIT)، ۲۰۶٬۷۲۵ ستاره، ترند بزرگ هفته — منبع: https://github.com/DietrichGebert/ponytail — تایید: 2026-12-08
 - **reddit-rss** — https://github.com/search?q=reddit-rss&amp;type=repositories — سرور RSS ردیت اوپن‌سورس MIT؛ جایگزین فید RSS که ردیت قطع کرد — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=reddit-rss&amp;type=repositories — تایید: 2026-12-05
 - **rsrc** — https://github.com/search?q=rsrc&amp;type=repositories — ابزار خط فرمان رایگان و اوپن‌سورس (MIT) برای ایجنت‌ها؛ X و Reddit و YouTube و Hacker News و LinkedIn و App Store را می‌خواند؛ بدون حساب — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=rsrc&amp;type=repositories — تایید: 2026-12-05
 - **sculta** — https://github.com/wrong-nebula/sculta — موتور مدل‌سازی سه‌بعدی با Rust خالص، حدود ۲ مگابایت، جایگزین Blender هدلس برای ایجنت‌ها؛ خروجی GLB/STEP/STL — اوپن‌سورس GPL-3.0 — ⚠️ قبلاً با نام forma ترند بود؛ ۷ دسامبر به sculta تغییر نام داد — منبع: https://ghtrends.dev/daily/ — تایید: 2026-12-06
@@ -921,6 +978,7 @@
 - **skillopt-mini** — https://github.com/search?q=skillopt-mini&amp;type=repositories — دستور کوچک برای آموزش فایل اسکیل ایجنت؛ با کلید رایگان Groq کار می‌کند؛ ساخته ۱۷ نوامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=skillopt-mini&amp;type=repositories — تایید: 2026-12-05
 - **systeme.io** — https://systeme.io — ایمیل مارکتینگ و فروش؛ ۲٬۰۰۰ مخاطب، ایمیل نامحدود — منبع: https://systeme.io — تایید: 2026-12-05
 - **t3code** — https://github.com/pingdotgg/t3code — کنترل‌پنل رایگان اوپن‌سورس برای ایجنت‌های کدنویسی؛ اپ موبایل و دسکتاپ و وب، توکن نمی‌فروشد؛ ~۸۹٬۵۰۰ استار — منبع: https://x.com/bodhieco/status/2129117320224153641 — تایید: 2026-12-05
+- **t3term** — https://github.com/krishhgg/t3term — کلاینت ترمینالی رایگان برای T3 Code؛ باینری ۵٫۴ مگابایتی، ~۵۳ مگ رم — ⚠️ باینری آماده ندارد؛ فقط macOS تست شده؛ نیازمند T3 Code در حال اجراست — منبع: https://nitter.gq/hAru_mAki_ch — تایید: 2026-12-08
 - **telegram-scraper (sergejlembke)** — https://github.com/sergejlembke/telegram-scraper — اسکرپ پیام، مدیا و متادیتای تلگرام با ترجمه خودکار و خروجی CSV و JSON — منبع: https://github.com/sergejlembke/telegram-scraper — تایید: 2026-12-05
 - **telegram-search-bot (Taosky)** — https://github.com/Taosky/telegram-search-bot — ضبط پیام گروه‌های تلگرام و سرچ اینلاین — منبع: https://github.com/Taosky/telegram-search-bot — تایید: 2026-12-05
 - **teminali/unofficial-free-llm-api** — https://github.com/teminali/unofficial-free-llm-api — API محلی برای حساب چت DeepSeek خودت + Qoder؛ ۲۲ اکتبر — ⚠️ غیررسمی و ریسک دارد — منبع: https://github.com/teminali/unofficial-free-llm-api — تایید: 2026-12-05
@@ -932,21 +990,26 @@
 - **tgkit.io** — https://tgkit.io — سرچ کانال، گروه و ربات تلگرام با موضوع و تعداد اعضا — منبع: https://tgkit.io — تایید: 2026-12-05
 - **tgscan** — https://github.com/tgscan-dev/tgscan — موتور جستجوی کامل تلگرام با Elasticsearch — ⚠️ آخرین آپدیت اکتبر ۲۰۲۳ و قدیمی و سنگین است — منبع: https://github.com/tgscan-dev/tgscan — تایید: 2026-12-05
 - **ui-ux-pro-max** — https://github.com/nextlevelbuilder/ui-ux-pro-max-skill — اسکیل طراحی رایگان برای ایجنت‌های کدنویسی با ۸۰ استایل UI و ۱۹۴ پالت و ۷۴ جفت فونت — منبع: https://x.com/ReignSwords/status/2129088104472465459 — تایید: 2026-12-05
+- **unslop** — https://github.com/heydamir/unslop — اسکیل رایگان (CC BY 4.0) برای Claude Code/Codex/Antigravity که ظاهر «AI-made» رابط کاربری را در ۹ مرحله اصلاح می‌کند — منبع: https://nitter.gq/hAru_mAki_ch — تایید: 2026-12-08
 - **v0** — https://v0.app — ساخت رابط کاربری با پرامپت (ورسل)؛ تیر رایگان — منبع: https://v0.app — تایید: 2026-12-05
 - **viaSocket** — https://viasocket.com — اتوماسیون؛ ۱۰۰٬۰۰۰ تسک در ماه رایگان؛ بزرگ‌ترین سهم رایگان — منبع: https://viasocket.com — تایید: 2026-12-05
 - **vietbrain** — https://github.com/tuanminhhole/vietbrain — مغز مشترک رایگان برای ایجنت‌های کد؛ CONTEXT و AGENTS و TASKS مشترک برای Claude Code و Codex و Antigravity — منبع: https://github.com/tuanminhhole/vietbrain — تایید: 2026-12-03
+- **wacrm** — https://github.com/ArnasDon/wacrm — قالب CRM خودمیزبان واتس‌اپ (MIT)، ۳٬۷۷۴ ستاره — منبع: https://github.com/ArnasDon/wacrm — تایید: 2026-12-08
 - **with icons** — https://github.com/search?q=with+icons&amp;type=repositories — ۱٬۰۰۰ آیکون در ۳۴ استایل؛ MIT؛ لانچ ۱۳ نوامبر — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=with+icons&amp;type=repositories — تایید: 2026-12-05
 - **xAIcreator** — https://xaicreator.com/en — نوشتن و انتشار توییت با AI؛ ۱۵۰ کردیت یک‌باره رایگان که هرگز منقضی نمی‌شود، بدون کارت — منبع: https://xaicreator.com/en — تایید: 2026-12-05
+- **xerj** — https://github.com/xerj-org/xerj — موتور جستجوی AI + سرور MCP (Apache 2.0، Rust)، ۲۵٬۱۲۵ ستاره — منبع: https://github.com/xerj-org/xerj — تایید: 2026-12-08
 - **youtube-skillbox** — https://pypi.org/project/youtube-skillbox — ابزار یوتیوب رایگان MIT؛ بدون کلید API و بدون اعتبار؛ جستجو و کانال و ترند و زیرنویس با yt-dlp — منبع: https://pypi.org/project/youtube-skillbox — تایید: 2026-12-05
 - **zaloclaw** — https://github.com/monas-team/zaloclaw — پلاگین رایگان اوپن‌سورس Zalo برای OpenClaw با ۱۵۳ اکشن (پیام، گروه، فایل، نظرسنجی) — ⚠️ غیررسمی و خلاف ToS زالو است؛ ممکن است اکانت قفل شود — منبع: https://github.com/monas-team/zaloclaw — تایید: 2026-12-05
 - **شبیه‌سازهای کوانتوم اوپن‌سورس** — https://qiskit.org — شبیه‌سازهای کوانتوم کاملاً رایگان: Qiskit و Aer و PennyLane و Cirq و NVIDIA CUDA-Q — منبع: https://qiskit.org — تایید: 2026-12-05
 
-## دوره و گواهی (32)
+## دوره و گواهی (39)
 
 - **2 Week AI for Project Management (Udemy)** — https://www.udemy.com/course/2-week-ai-for-project-management-certification — دوره ۴٫۴ ساعته مدیریت پروژه با AI؛ کوپن ۱۰۰٪ تخفیف ۶ دسامبر اضافه شد و با آن رایگان می‌شود — ⚠️ فقط با کوپن رایگان است؛ کوپن بعد از ۱٬۰۰۰ ثبت‌نام یا ۵ روز (حدود ۱۱ دسامبر) تمام می‌شود — منبع: https://www.coursesoup.com/course/2-week-ai-for-project-management-certification — تایید: 2026-12-06
 - **AI and Career Empowerment — Maryland** — https://www.rhsmith.umd.edu/programs/executive-education/learning-opportunities-individuals/free-online-certificate-artificial-intelligence-and-career-empowerment — دوره آنلاین کاملاً رایگان ۱۰ ماژوله (حدود ۲۵ ساعت) درباره سواد AI در کسب‌وکار + گواهی رایگان دانشگاه مریلند — منبع: https://www.facebook.com/reel/1140109618640172/ — تایید: 2026-12-06
 - **AI for Business Professionals — HP LIFE** — https://www.life-global.org/course/423-ai-for-business-professionals — دوره کوتاه رایگان HP درباره استفاده از AI در کار و پرامپت‌نویسی؛ گواهی پایان دوره رایگان — منبع: https://www.facebook.com/reel/1140109618640172/ — تایید: 2026-12-06
+- **AI for Community / AI for All (NIC + Intel)** — https://ai-intel.nic.gov.vn — برنامه ملی رایگان سواد AI مرکز ملی نوآوری ویتنام با اینتل؛ دو بخش ~۴ ساعته با آزمون و نشان دیجیتال — منبع: https://www.reachviet.com/en/blog/openai-anthropic-and-google-teach-ai-for-free-stanford-charges-6488 — تایید: 2026-12-08
 - **AWS Student Rewards** — https://builder.aws.com/student-rewards — ۱۲ ماه Skill Builder Premium رایگان و ۳۰ دلار کردیت AWS با گرفتن بج و ووچر ۱۰۰ دلاری آزمون — ⚠️ تایید SheerID و ۱۸ سال به بالا لازم است — منبع: https://x.com/aqelabbas/status/2128851110194770327 — تایید: 2026-12-05
+- **Acadium** — https://www.acadium.com/courses/e-commerce-business-basics/ — دورهٔ رایگان E-Commerce Business Basics (۵ درس)؛ در صفحهٔ دوره گواهی ذکر نشده، اما کارآموزی ۳ماههٔ رایگان گواهی + توصیه‌نامه می‌دهد — منبع: https://zenoxmedia.com/blog/best-free-ecommerce-courses-2026 — تایید: 2026-12-08
 - **App Radar Academy** — https://appradar.com/app-store-optimization-academy — ۷ دوره رایگان بهینه‌سازی استور (ASO و تبلیغات گوگل و اپل)؛ با نمره ۸۰٪ به بالا گواهی می‌دهد — منبع: https://appinstitute.com/app-marketing-courses/ — تایید: 2026-12-06
 - **Apple Ads Certification** — https://ads.apple.com/app-store/certification — دوره آنلاین رایگان ۹ ماژوله + آزمون رایگان؛ فقط یک Apple Account لازم است — منبع: https://appinstitute.com/app-marketing-courses/ — تایید: 2026-12-06
 - **Appodeal Academy** — https://appodeal.com/academy/ — ۵ دوره کاملاً رایگان و خودگام (حدود ۱۳٫۵ ساعت) درباره جذب کاربر و ASO و مانیتایزیشن اپ و بازی موبایل — منبع: https://appinstitute.com/app-marketing-courses/ — تایید: 2026-12-06
@@ -955,6 +1018,8 @@
 - **Career Essentials in Generative AI** — https://www.linkedin.com/learning — دوره مایکروسافت و لینکدین؛ مدرک رایگان — ⚠️ فقط تا پایان ۲۰۲۷ رایگان است — منبع: https://www.linkedin.com/learning — تایید: 2026-12-05
 - **Claude Academy** — https://academy.claude.com — ۲۴ دوره رایگان + بج پایان دوره؛ فقط یک حساب رایگان Claude کافی است — ⚠️ برنامه Certificate پولی است؛ سایت قدیمی Skilljar اوایل دسامبر بسته می‌شود — منبع: https://x.com/kobaHUB/status/2128537372903997457 — تایید: 2026-12-03
 - **Elements of AI** — https://www.elementsofai.com — دوره Introduction to AI دانشگاه هلسینکی؛ کامل رایگان با مدرک رایگان — منبع: https://www.elementsofai.com — تایید: 2026-12-05
+- **FM Academy** — https://academy.financemagnates.com/courses/ai-in-your-organisation-opportunities-obligations-and-how-to-get-started/book?date=e9a65caa-58ce-4ff1-90af-d823ff0888f0 — جلسهٔ زندهٔ رایگان ۹ دسامبر، ۱۶–۱۷ به وقت قبرس، با گواهی حضور + ۱ واحد CPD — منبع: https://www.financemagnates.com/thought-leadership/fm-academy-offers-free-ai-training-on-business-adoption-and-eu-ai-act-compliance/ — تایید: 2026-12-08
+- **FreeAcademy.ai** — https://freeacademy.ai — ۲۴۱ دورهٔ رایگان؛ هر دوره، آزمون و گواهی رایگان؛ قبولی آزمون پایانی (۷۰٪+) = گواهی — منبع: https://www.saastrials.com/guides/free-ai-courses-with-certificate — تایید: 2026-12-08
 - **Google Play Store Listing Certificate** — https://playacademy.withgoogle.com/certificate/ — آزمون رایگان ۵ ساعته برای ساخت لیستینگ استور گوگل‌پلی؛ گواهی دیجیتال ۳۶ ماه اعتبار دارد — منبع: https://appinstitute.com/app-marketing-courses/ — تایید: 2026-12-06
 - **Google Skillshop** — https://skillshop.withgoogle.com — دوره Google Ads و Google Analytics؛ مدرک رایگان — ⚠️ مدرک ۱ سال اعتبار دارد — منبع: https://skillshop.withgoogle.com — تایید: 2026-12-05
 - **HubSpot Academy** — https://academy.hubspot.com — ۲۶ دوره با مدرک رایگان — منبع: https://academy.hubspot.com — تایید: 2026-12-05
@@ -967,16 +1032,19 @@
 - **OmicsLogic** — https://omicslogic.com — دوره رایگان مقدمه R برای بیوتکنولوژیست‌ها با ۸ درس و گواهی دیجیتال رایگان — ⚠️ فقط پنجره رایگان ۴ تا ۱۳ دسامبر ۲۰۲۶ — منبع: https://www.threads.com/@omics_logic/post/DgiI0ptmM_m — تایید: 2026-12-05
 - **One Million Prompters** — https://dub.ai/en/omp/ — دوره رایگان پرامپت و AI دولت دبی در ۴ ماژول با گواهی Prompt Literacy، بدون مهلت — منبع: https://x.com/ScholarshipsOp2/status/2128533837596742133 — تایید: 2026-12-05
 - **OpenAI Academy** — https://academy.openai.com — دوره AI Foundations؛ بج رایگان — منبع: https://academy.openai.com — تایید: 2026-12-05
+- **Phổ cập AI (phocap.ai)** — https://phocap.ai — برنامه رایگان «باسوادی AI برای جوانان ویتنام»: دوره‌های ChatGPT و GenAI با گواهی پایان‌دوره؛ ۱۴۲٬۰۵۴ زبان‌آموز فعال — منبع: https://www.reachviet.com/en/blog/openai-anthropic-and-google-teach-ai-for-free-stanford-charges-6488 — تایید: 2026-12-08
 - **Saylor Academy** — https://www.saylor.org — حدود ۱۰۰ دوره دانشگاهی کامل؛ مدرک رایگان — منبع: https://www.saylor.org — تایید: 2026-12-05
 - **SimpleFX Academy** — https://simplefx.com — دوره ویدیویی رایگان ترید مبتدی؛ با نمره ۸۰٪ به بالا در آزمون نهایی گواهی می‌دهد — منبع: https://x.com/SimpleFXcom/status/2128806540878524525 — تایید: 2026-12-05
+- **The Yong Foundation** — https://theyong.org — بنیاد غیرانتفاعی؛ ۹ دورهٔ رایگان خودگام (AI، امنیت، داده، بازاریابی…) با گواهی رایگان — منبع: https://theyong.com/blog/free-online-courses-with-certificate — تایید: 2026-12-08
 - **TryHackMe** — https://tryhackme.com — تیر رایگان با صدها اتاق رایگان و ۱ ساعت در روز AttackBox و محتوای مقدماتی مسیر SOC Level 1 — ⚠️ مسیر کامل SOC پولی است — منبع: https://x.com/CyberTaiwo/status/2129100326196154651 — تایید: 2026-12-05
 - **UNU-INWEH** — https://lc.unu.edu — ۳ دوره رایگان امنیت آب سازمان ملل به انگلیسی و فرانسوی و سواحیلی با گواهی UNU برای هر دوره — منبع: https://x.com/UNUINWEH/status/2128926546471620861 — تایید: 2026-12-05
 - **Universidade Livre** — https://github.com/Universidade-Livre/ciencia-da-computacao — برنامه خودآموز رایگان علوم کامپیوتر با ۲۱ هزار استار گیت‌هاب و ۳۵ درس — ⚠️ به پرتغالی برزیلی است و مدرک نمی‌دهد — منبع: https://x.com/Justshareit518/status/2128942425381175774 — تایید: 2026-12-05
+- **damn.academy** — https://damn.academy — مسیر رایگان مهندس DevOps (~۱۱۰ ساعت، بدون ثبت‌نام، متن‌باز)؛ تازه از ۶ دسامبر گواهی قابل راستی‌آزمایی با امضای Ed25519 می‌دهد (لینکدین + PNG/PDF) — منبع: https://dev.to/tym83/the-free-platform-damnacademy-now-issues-certificates-you-can-add-to-your-linkedin-profile-and-14fj — تایید: 2026-12-08
 - **freeCodeCamp** — https://www.freecodecamp.org — همه دوره‌ها و مدارک رایگان — منبع: https://www.freecodecamp.org — تایید: 2026-12-05
 - **iDICE Bootcamp (Nigeria)** — https://idice.ncegii.org — بوت‌کمپ مجازی کاملاً رایگان ۲ تا ۳ ماهه (توسعه نرم‌افزار، دیتا، امنیت سایبری، دیزاین و...) با گواهی پایان دوره — ⚠️ فقط ۱۸ تا ۳۵ ساله‌های ۱۱ ایالت نیجریه؛ مهلت ثبت‌نام ۱۰ ژانویه ۲۰۲۷ — منبع: https://theradar.ng/tech/idices-free-online-tech-and-creative-bootcamp-is-open-to-11-states-until-10-january — تایید: 2026-12-07
 - **imagiLabs** — https://imagilabs.com/hour-of-ai — ۲٬۵۰۰ کردیت رایگان برای هر معلم برای یک ساعت ساخت اولین پروژه AI — ⚠️ فقط برای معلم‌ها/کلاس‌ها؛ تا ۳۱ دسامبر ۲۰۲۶ — منبع: https://imagilabs.com/hour-of-ai — تایید: 2026-12-03
 
-## VPN و پروکسی (58)
+## VPN و پروکسی (61)
 
 - **1024Proxy** — https://1024proxy.com — تریال پروکسی تا ۱۰ گیگ برای کاربر جدید — ⚠️ کد CDK همان روز باید استفاده شود، مهلت‌دار — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **1333111** — https://1333111.com — پلن رایگان ۱۰ گیگ بلندمدت با ریست ماهانه و پروتکل‌های Shadowsocks و VMess و Trojan و VLESS و Hysteria2 — منبع: https://t.me/schpd — تایید: 2026-12-05
@@ -1006,12 +1074,15 @@
 - **Proxifly** — https://proxifly.dev — لیست پروکسی سالم؛ ۱۲٬۳۲۴ پروکسی — منبع: https://proxifly.dev — تایید: 2026-12-05
 - **ProxyScrape** — https://proxyscrape.com — لیست پروکسی رایگان نسخه ۴ — منبع: https://proxyscrape.com — تایید: 2026-12-05
 - **ROLA IP** — https://rola-ip.co — تریال رایگان ۷ روزه پروکسی residential بدون کارت با ۵ IP از نوع ISP و دسترسی به داشبورد — ⚠️ با برند مشابه Rolaproxy اشتباه نشود — منبع: https://rola-ip.co — تایید: 2026-12-05
+- **Raydikalx Free-v2ray-Configs + @ConfigExBot** — https://0xradikal.github.io/Free-v2ray-Configs/ — مجموعه اوپن‌سورس کانفیگ‌های رایگان VLESS/VMess/Trojan/Shadowsocks/Hysteria2 که هر ~۱۵ دقیقه بازسازی و با تست واقعی تایید می‌شوند؛ اشتراک آماده + ربات تلگرامی @ConfigExBot — ⚠️ کانفیگ‌ها عمومی و اشتراکی‌اند، شلوغ و ناپایدارند؛ داده حساس نفرست (همچنین: https://codeberg.org/telegavpn/free-vpn-keys) — منبع: https://0xradikal.github.io/Free-v2ray-Configs/ — تایید: 2026-12-08
 - **SMSGate** — https://github.com/search?q=SMSGate&amp;type=repositories — گیت‌وی SMS اوپن‌سورس با گوشی خودت — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=SMSGate&amp;type=repositories — تایید: 2026-12-05
 - **SSHKit** — https://sshkit.com — اکانت رایگان SSH و V2Ray و Vmess برای ۳۰ روز، بدون شرط؛ سایت از ۲۰۱۷ فعال است — منبع: https://t.me/s/joinfastssh — تایید: 2026-12-05
 - **SVPN** — https://cn.svpn.win — تریال رایگان ۱۰۰ گیگ/۷ روز، پروتکل VMess — ⚠️ فقط ۷ روز؛ پروکسی اشتراکی؛ داده حساس نفرست — منبع: https://t.me/schpd/1591 — تایید: 2026-12-07
 - **Sparetext** — https://sparetext.com — ارسال SMS با گوشی خودت؛ API رایگان — منبع: https://sparetext.com — تایید: 2026-12-05
 - **Textbelt** — https://textbelt.com — ارسال SMS رایگان؛ ۱ پیام در روز بدون کلید — منبع: https://textbelt.com — تایید: 2026-12-05
+- **URnetwork** — https://ur.io — روزی ۳۰ گیگابایت ترافیک رایگان، بدون کارت و بدون تبلیغ، با ۱ پروکسی HTTPS میزبانی‌شده؛ اپ اندروید، iOS، ویندوز، مک، لینوکس و افزونهٔ مرورگر — ⚠️ هشدار پراکسی: شبکهٔ P2P است و ترافیک از اتصال خانگی اعضا خارج می‌شود؛ گرهٔ خروجی می‌تواند ترافیک را ببیند — دادهٔ حساس نفرستید؛ اشتراک‌گذاری اتصال خودتان («Provide») را خاموش نگه دارید — منبع: https://nitter.gq/wflbb9myy — تایید: 2026-12-08
 - **V2CROSS** — https://v2cross.com — فهرست ساعتی نودهای رایگان VLESS و Hysteria2 و Shadowsocks — ⚠️ نودها عمومی و اشتراکی‌اند و ظرف چند ساعت می‌میرند؛ داده حساس نفرست — منبع: https://v2cross.com/5042.html — تایید: 2026-12-07
+- **VPN Lab** — https://vpnlab.info — ۵ روز رایگان VLESS + Reality بدون کارت، بدون ایمیل و بدون اکانت؛ کلید از ربات @vpnlabinfo_bot در حدود یک دقیقه می‌رسد، ۵ دستگاه هم‌زمان، ۶ لوکیشن (آمریکا، کانادا، مکزیک، بریتانیا، هلند، فرانسه) — ⚠️ فقط ۵ روز رایگان است و بعد کلید قطع می‌شود؛ ادعای «بدون لاگ» مستقل قابل راستی‌آزمایی نیست — منبع: https://vpnlab.info/ — تایید: 2026-12-08
 - **Vless VPN Free** — https://vlesskey.com — هر روز کلید VLESS رایگان برای V2rayNG و Hiddify — ⚠️ کلیدها عمومی‌اند و زود می‌میرند؛ ۱۳٫۶ هزار عضو — منبع: https://t.me/VlessVpnFree — تایید: 2026-12-05
 - **Windscribe Free** — https://windscribe.com — VPN رایگان با ۱۰ گیگ در ماه با ایمیل و دستگاه نامحدود — منبع: https://x.com/LeadHerLogic/status/2129101247076536475 — تایید: 2026-12-05
 - **XQC** — https://api.xqc.best — فرودگاه رایگان با ۱۰ ترابایت در ماه و ۳ نود — منبع: https://t.me/go4sharing — تایید: 2026-12-05
@@ -1037,99 +1108,135 @@
 - **遨游公益加速** — https://hk.aoyou.us — فرودگاه رایگان ۵۰ گیگ، ۵ نود — ⚠️ پروکسی اشتراکی؛ داده حساس نفرست — منبع: https://t.me/s/go4sharing — تایید: 2026-12-07
 - **魔法学院** — https://xn--48sp91b1l4avee.shop — پلن رایگان ۱۰۰ گیگ در ماه با کد free؛ پروتکل ss و hy2 — منبع: https://t.me/schpd — تایید: 2026-12-05
 
-## موزیک و عکس و ویدیو (91)
+## موزیک (39)
 
-- **Ad Films** — https://adfilms.site — هاست ویدیو بدون تبلیغ و سایت شخصی رایگان با ۵۰۰ مگ فضا و ساب‌دامین adfilms.site — منبع: https://adfilms.site — تایید: 2026-12-05
 - **AirMusic** — https://airmusic.ai — استودیو موزیک AI با پلن رایگان ۲۵ کردیت در ماه؛ هر آهنگ ۵ کردیت — ⚠️ در پلن رایگان فقط استفاده شخصی، نه تجاری — منبع: https://x.com/Startup_Anz/status/2129097870318215394 — تایید: 2026-12-05
-- **Arkivism** — https://arkivism.com — جستجوی معنایی رایگان روی بیش از ۴ میلیون عکس و ویدیوی پابلیک‌دامین از ۵۱ مجموعه — ⚠️ ثبت‌نام لازم است — منبع: https://x.com/ihteshamali/status/2128542855266471963 — تایید: 2026-12-05
 - **Audacity** — https://www.audacityteam.org — ادیت صدا اوپن‌سورس و رایگان — منبع: https://www.audacityteam.org — تایید: 2026-12-05
 - **Audo** — https://audo.ai/ai-music-generator — روزی ۱ آهنگ ۳۰ ثانیه‌ای رایگان بدون ثبت‌نام با Lyria 3.5 گوگل؛ رایگان برای استفاده تجاری — منبع: https://audo.ai/ai-music-generator — تایید: 2026-12-05
-- **Avatarity** — https://avatarity.dev — پلن Free با رندر نامحدود Veo 3.1 Lite و Nano Banana (۱ رندر هم‌زمان) در استودیو و REST API، بدون کارت — ⚠️ رایگان بودنش موقتی به نظر می‌رسد («برای چند هفته») — منبع: https://t.me/aiclub_id — تایید: 2026-12-05
 - **Azure AI Speech (F0)** — https://azure.microsoft.com — گفتاربه‌متن آزور؛ ۵ ساعت در ماه رایگان — منبع: https://azure.microsoft.com — تایید: 2026-12-05
 - **BandLab** — https://www.bandlab.com — استودیو موزیک رایگان؛ جداسازی صدا و مسترینگ — منبع: https://www.bandlab.com — تایید: 2026-12-05
 - **Bensound** — https://bensound.com — موزیک رایگان با ذکر منبع؛ سایت قدیمی و معروف — ⚠️ استفاده تجاری کامل نیاز به لایسنس پولی دارد — منبع: https://bensound.com — تایید: 2026-12-05
-- **Canva Pro** — https://www.canva.com/ — پروموی ۴۵ روز رایگان به‌جای ۳۰ روز با کد همکاری (affiliate) آشکار BUILTFIRST45؛ هدیه جداگانه ۳ ماه با خرید DxO تا ۱۱ مه ۲۰۲۷ قابل استفاده است — ⚠️ وضعیت نامشخص و احتمالاً تمام شده؛ یک منبع می‌گوید تریال ۴۵ روزه دیگر در دسترس نیست — منبع: https://www.canva.com/ — تایید: 2026-12-05
+- **Brev.ai** — https://brev.ai — روزی ۲۵ کردیت ≈ ۱۰ آهنگ؛ بدون ثبت‌نام ۵ کردیت آزمایشی؛ آهنگ‌ها عمومی و فقط ۷ روز نگه داشته می‌شوند، بدون دانلود — منبع: https://brev.ai/pricing — تایید: 2026-12-08
 - **Cartesia** — https://cartesia.ai — صدای AI؛ پلن رایگان با ۲۰٬۰۰۰ کردیت در ماه (حدود ۲۷ دقیقه)؛ گرنت ۱۲ ماهه با ۸ میلیون کردیت در ماه و ۲۹۹ دلار کردیت ایجنت — ⚠️ کلون در پلن رایگان نیست — منبع: https://cartesia.ai — تایید: 2026-12-05
-- **Cloudinary** — https://cloudinary.com — پلن Free دائمی با ۲۵ کردیت در ماه برای هاست و پردازش عکس و ویدیو و CDN، بدون کارت — منبع: https://x.com/xiaoguodunzhou/status/2128725398381117611 — تایید: 2026-12-05
-- **Coverr** — https://coverr.co — ویدیوی رایگان؛ API با ۱٬۰۰۰ تماس رایگان در ماه — منبع: https://coverr.co — تایید: 2026-12-05
-- **Dareful** — https://dareful.com — ویدیوی 4K و HD سینمایی؛ لایسنس CC BY 4.0 — منبع: https://dareful.com — تایید: 2026-12-05
-- **Descript** — https://www.descript.com — ادیت ویدیو و صدا با متن؛ تیر رایگان — منبع: https://www.descript.com — تایید: 2026-12-05
 - **Device** — http://openaltfinder.com/tools/device — استودیوی موسیقی (DAW) رایگان اوپن‌سورس شبیه Ableton Live؛ بدون اشتراک و بدون اکانت — ⚠️ هنوز pre-alpha (نسخه ۰٫۵) — منبع: https://x.com/bodhieco/status/2129117320224153641 — تایید: 2026-12-05
-- **Dreamina** — https://dreamina.capcut.com — ساخت ویدیو با AI؛ تیر رایگان روزانه — منبع: https://dreamina.capcut.com — تایید: 2026-12-05
-- **Dubtitle** — https://dubtitle.com/ — دوبله ویدیو به ۸۴ زبان با کلون صدا؛ تریال ۷ روزه رایگان با ۵ دقیقه دوبله — ⚠️ ویدیوها در تریال واترمارک دارند — منبع: https://www.betterlaunch.co/product/dubtitle — تایید: 2026-12-07
-- **EYROVE** — https://eyrove.com/en/free-ai-image-generator — ساخت عکس از متن بدون ثبت‌نام و بدون واترمارک؛ هر بار یک عکس با ۰ پوینت + کتابخانه ۱۰۰٬۰۰۰+ پرامپت — منبع: https://buildvoyage.com/products/eyrove — تایید: 2026-12-07
-- **FXI Studio** — https://fxi.studio — ۶۵ کردیت رایگان بدون کارت؛ ۳ ویدیوی رایگان 480p یا حدود ۱۶ عکس با استفاده تجاری آزاد — منبع: https://fxi.studio — تایید: 2026-12-05
-- **FastImg** — https://fastimg.ai — ساخت عکس AI رایگان در مرورگر، بدون ثبت‌نام و بدون واترمارک — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
 - **Fish Audio** — https://fish.audio — ۸٬۰۰۰ کردیت در ماه برای ساخت صوت؛ پلتفرم صدای AI با تیر رایگان ماهانه ۸٬۰۰۰ کردیت — ⚠️ تصحیح ۲۰۲۶-۱۲-۰۵: تیر رایگان ۸٬۰۰۰ کردیت در ماه است نه ۱۰٬۰۰۰؛ عدد ۱۰٬۰۰۰ از aicredits.tech در ۱۷ نوامبر منقضی شده و axtrivc در ۲ دسامبر با داشبورد تایید کرد ۸٬۰۰۰ است؛ تا ۳۱ دسامبر؛ تصحیح: تیر رایگان الان ۸٬۰۰۰ کردیت در ماه است، نه ۱۰٬۰۰۰ — منبع: https://taofai.com — تایید: 2026-12-05
-- **Flux Image AI** — https://www.fluximageai.com/ — پلن رایگان ۰ دلار: ۱۰ کردیت رایگان برای هفته اول، بدون واترمارک و با لایسنس تجاری — منبع: https://www.betterlaunch.co/product/flux-image-ai — تایید: 2026-12-07
 - **Free VST Plugins** — https://freevstplugins.net — لیست و دانلود پلاگین‌های VST رایگان تست‌شده برای ساخت موزیک — منبع: https://freevstplugins.net — تایید: 2026-12-05
-- **FreeAIGenerator** — https://freeaigenerator.ai — ساخت عکس و ویدیو با AI با ۳۰ کردیت آزمایشی یک‌باره بعد از تایید ایمیل، بدون کارت — ⚠️ ۷ روز اعتبار دارد — منبع: https://aifree.dev/offer/freeaigenerator-trial-credits — تایید: 2026-12-05
 - **FreeSongMaker** — https://freesongmaker.com — سایت ساخت آهنگ که هیچ کردیت رایگانی ندارد؛ ساخت آهنگ نیاز به حساب رایگان و پرداخت دارد — ⚠️ رایگان نیست؛ ۵ آهنگ ۰٫۹۹ دلار یک‌بارمصرف است و فقط گوش دادن رایگان است — منبع: https://freesongmaker.com — تایید: 2026-12-05
 - **FreeVoice** — https://github.com/ViraBuilds/freevoice — استودیوی ویس‌اور AI رایگان سلف‌هاست: ۵۴ صدا در ۸ زبان، بدون سقف و بدون اکانت — منبع: https://github.com/ViraBuilds/freevoice — تایید: 2026-12-05
-- **Freebeat AI** — https://freebeat.ai — ساخت موزیک و آهنگ با AI؛ چند آهنگ در روز رایگان و بدون کارت و خروجی بدون حق نشر — منبع: https://www.instagram.com/freebeat.ai — تایید: 2026-12-05
 - **Freesound** — https://freesound.org — بیش از ۷۳۷ هزار صدا؛ API با کلید رایگان؛ ۶۰ درخواست در دقیقه و ۲٬۰۰۰ در روز — منبع: https://freesound.org — تایید: 2026-12-05
+- **GenSong** — https://gensong.ai/ — ۱۰ کردیت ثبت‌نام (۲ آهنگ) + روزی ۲ کردیت؛ آهنگ‌های رایگان عمومی و بدون دانلود — منبع: https://gensong.ai/price — تایید: 2026-12-08
 - **Gladia** — https://www.gladia.io — رونویسی صدا؛ ۵۰ یورو کردیت یک‌باره، ۱ سال اعتبار، حدود ۳۱۲ ساعت — منبع: https://www.gladia.io — تایید: 2026-12-05
-- **Gling** — https://www.gling.ai — ادیت خودکار ویدیو؛ تیر رایگان — منبع: https://www.gling.ai — تایید: 2026-12-05
-- **Google Flow** — https://labs.google/fx/tools/flow — ساخت ویدیو با Veo 3.1؛ ۵۰ کردیت در روز — ⚠️ Veo 3.1 Fast و Quality در ۵ دسامبر بازنشسته شدند؛ فقط Lite مانده — منبع: https://labs.google/fx/tools/flow — تایید: 2026-12-05
 - **Google Flow Music** — https://flowmusic.app — استودیوی آهنگ‌سازی AI گوگل؛ پلن رایگان روزی ~۳۰ کردیت (~۶ آهنگ) + دانلود MP3/WAV — ⚠️ با Google Flow ویدیویی فرق دارد؛ این نسخه موزیک است — منبع: https://x.com/ds1dbx/status/2128774000222392642 — تایید: 2026-12-04
 - **Gradium** — https://gradium.ai — کلون صدا؛ هر ماه ۲۰٬۰۰۰ کردیت رایگان، بدون کارت؛ حدود ۲۵ دقیقه صدا؛ ۳ کلون فوری رایگان با ۱۰ ثانیه نمونه — منبع: https://gradium.ai — تایید: 2026-12-05
 - **Hannes Free Music Tools** — https://hannes-software.com/tools — ۸ ابزار موسیقی در مرورگر (آکورد گیتار، سیکوئنسر درام و…) با Rust-WASM؛ برای همیشه رایگان، بدون ورود و بدون تبلیغ — منبع: https://www.producthunt.com/products/hannes-free-music-tools — تایید: 2026-12-06
-- **Hexby.ai** — https://hexby.ai — ابزار AI؛ لانچ ۵ دسامبر — منبع: https://hexby.ai — تایید: 2026-12-05
-- **Higgsfield** — https://higgsfield.ai — ساخت عکس و ویدیو با AI با ۱۰ کردیت رایگان موقع ثبت‌نام — ⚠️ تریال ۳ روزه MCP داخل Claude کارت می‌خواهد و اگر لغو نکنی پولی می‌شود — منبع: https://aliteq.com/higgsfield-free-trial — تایید: 2026-12-05
-- **Higgsfield Isekai** — https://higgsfield.ai/isekai-intro — عکس خودت را در صحنه کارتونی/انیمه می‌گذارد؛ ۲ ویدیوی اول رایگان — منبع: https://x.com/ginipigi/status/2128512989552906479 — تایید: 2026-12-03
 - **Hume AI** — https://www.hume.ai — صدای AI؛ ۲۰ دلار کردیت یک‌باره و هر ماه ۱۰٬۰۰۰ کاراکتر و ۵ دقیقه EVI — منبع: https://www.hume.ai — تایید: 2026-12-05
+- **MaaC** — https://github.com/tksuns12/maac — زبان موسیقی متنی و DAW متن‌باز (Apache-2.0) با Rust که نت متنی را به WAV تبدیل می‌کند؛ پشتیبانی VST3/Clap — منبع: https://news.ycombinator.com/item?id=50789370 — تایید: 2026-12-07
+- **Mozart AI** — https://mozartai.com — روزی ۶۰ کردیت ≈ ۱۲ آهنگ (Hans 1.0) + ۲ تست رایگان Hans 2.0؛ دانلود MP3/WAV رایگان — منبع: https://mozartai.com/learn/free-ai-song-makers — تایید: 2026-12-08
+- **MusicGPT** — https://musicgpt.com — ۵۰۰ کردیت در ماه ≈ ۱۰ آهنگ؛ هر دانلود ۵۰ کردیت؛ استفاده شخصی — منبع: https://aiplantracker.com/tools/musicgpt/ — تایید: 2026-12-08
+- **MusicGenerate.ai** — https://musicgenerate.ai — آهنگ کامل با خواننده رایگان و بدون ثبت‌نام و بدون واترمارک؛ استفاده تجاری مجاز — منبع: https://musicgenerate.ai — تایید: 2026-12-05
+- **MyPaattu** — https://mypaattu.com — روزی ۳ آهنگ ۳۰ ثانیه‌ای با دانلود MP3 به زبان‌های هندی — منبع: https://www.soundverse.ai/blog/article/best-free-suno-alternative — تایید: 2026-12-08
+- **Nota** — https://github.com/nota-daw/nota — استودیوی موسیقی رایگان اوپن‌سورس؛ ~۳۵ ساز و افکت داخلی + VST3؛ بدون اشتراک و اکانت — منبع: https://x.com/bodhieco/status/2129117320224153641 — تایید: 2026-12-05
+- **RaoMusic** — https://www.raomusic.com/ — روزی ۲ آهنگ رایگان با مدل Rao Free + ۵۰ کردیت در ماه؛ دانلود MP3 و استفاده تجاری در پلن رایگان — منبع: https://aireiter.com/blog/best-free-ai-music-generators-2026 — تایید: 2026-12-08
+- **Rev AI** — https://www.rev.ai — رونویسی صدا؛ ۵ ساعت رایگان — منبع: https://www.rev.ai — تایید: 2026-12-05
+- **Soundverse** — https://www.soundverse.ai/ — پلن رایگان ۱٬۰۰۰ توکن آزمایشی یک‌باره، حدود ۳ آهنگ کامل با دانلود MP3 — منبع: https://www.soundverse.ai/blog/article/best-free-suno-alternative — تایید: 2026-12-07
+- **Speechmatics** — https://www.speechmatics.com — رونویسی صدا؛ ۱۰۰ دلار کردیت رایگان، ۱۲ ماه اعتبار، حدود ۸۳۳ ساعت — منبع: https://www.speechmatics.com — تایید: 2026-12-05
+- **Synsay** — https://x.com/synsayai/status/2129083941013614807 — فقط تست ۱۴ روزه Pro؛ پلن رایگان ندارد — ⚠️ فقط ۱۴ روز تست رایگان Pro است و پلن رایگان ندارد — منبع: https://x.com/synsayai/status/2129083941013614807 — تایید: 2026-12-05
+- **Tad AI** — https://tad.ai — ساخت آهنگ با AI؛ پلن رایگان ۲۱ کردیت در ماه (تا ۲ آهنگ + ۲ کاور AI + تبدیل متن به گفتار)، فقط مصرف شخصی (همچنین: https://tad.ai/pricing) — منبع: https://free-ai.today/updates/ — تایید: 2026-12-08
+- **Treblo** — https://treblo.com — ساخت آهنگ با AI، نامحدود و بدون کردیت و سقف روزانه، دانلود در همه فرمت‌ها، بدون کارت — ⚠️ تیم ۴–۵ نفره با تبلیغ و پلن Pro سرپا مانده؛ این سخاوت ممکن است دائمی نباشد — منبع: http://axtrivc.com/2026/12/06/freebie-daily-2026-12-06/ — تایید: 2026-12-06
+- **Tunee** — https://tunee.ai — چک‌این روزانه تا ۱۰۰ کردیت (≈ ۱۵ آهنگ + ۱ موزیک‌ویدیو)؛ آهنگ‌های رایگان متعلق به Tunee، غیرتجاری — منبع: https://aiplantracker.com/tools/tunee/ — تایید: 2026-12-08
+- **Tunolo** — https://tunolo.com — روزی ۲ آهنگ کامل با وکال + دانلود MP3 رایگان، بدون کارت؛ قابل استفاده در محتوای مانیتایزشده با ذکر منبع — منبع: https://aireiter.com/blog/best-free-ai-music-generators-2026 — تایید: 2026-12-08
+- **VoiceStudio** — https://github.com/debpalash/VoiceStudio — جایگزین محلی رایگان ElevenLabs: کلون صدا از نمونه ۳ ثانیه‌ای، ۶۴۶ زبان، AGPL-3.0 — منبع: https://github.com/debpalash/VoiceStudio — تایید: 2026-12-05
+- **Xiaomi MiMo TTS** — https://mimo.mi.com — ۳ مدل رایگان: سنتز صدا، کلون صدا، طراحی تمبر صوتی؛ با ثبت‌نام کلید می‌گیری — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
+- **Yangopen** — https://yangopen.com — تبدیل متن به صدای ویتنامی رایگان: ۲۰ هزار کاراکتر در روز بدون حساب، ۲۰۰ هزار با حساب؛ ۲ صدای رایگان — منبع: https://yangopen.com — تایید: 2026-12-05
+- **navid.me** — https://navid.me/free-tools/ai-music-generator — روزی ۶ آهنگ رایگان تا ۵ دقیقه بدون حساب و بدون واترمارک؛ استفاده تجاری مجاز — منبع: https://navid.me/free-tools/ai-music-generator — تایید: 2026-12-05
+
+## عکس (29)
+
+- **Arkivism** — https://arkivism.com — جستجوی معنایی رایگان روی بیش از ۴ میلیون عکس و ویدیوی پابلیک‌دامین از ۵۱ مجموعه — ⚠️ ثبت‌نام لازم است — عکس و ویدیو — منبع: https://x.com/ihteshamali/status/2128542855266471963 — تایید: 2026-12-05
+- **CVY.AI** — https://cvy.ai — اولین عکس بدون ثبت‌نام رایگان؛ با ثبت‌نام ۵ کردیت (فقط ۲۴ ساعت اعتبار)؛ عکس از ۲ کردیت — منبع: https://aiymao.com/guides/cvy-ai-free-ai-image-guide/ — تایید: 2026-12-08
+- **Canva Pro** — https://www.canva.com/ — پروموی ۴۵ روز رایگان به‌جای ۳۰ روز با کد همکاری (affiliate) آشکار BUILTFIRST45؛ هدیه جداگانه ۳ ماه با خرید DxO تا ۱۱ مه ۲۰۲۷ قابل استفاده است — ⚠️ وضعیت نامشخص و احتمالاً تمام شده؛ یک منبع می‌گوید تریال ۴۵ روزه دیگر در دسترس نیست — عکس و ویدیو — منبع: https://www.canva.com/ — تایید: 2026-12-05
+- **Cloudinary** — https://cloudinary.com — پلن Free دائمی با ۲۵ کردیت در ماه برای هاست و پردازش عکس و ویدیو و CDN، بدون کارت — عکس و ویدیو — منبع: https://x.com/xiaoguodunzhou/status/2128725398381117611 — تایید: 2026-12-05
+- **EYROVE** — https://eyrove.com/en/free-ai-image-generator — ساخت عکس از متن بدون ثبت‌نام و بدون واترمارک؛ هر بار یک عکس با ۰ پوینت + کتابخانه ۱۰۰٬۰۰۰+ پرامپت — منبع: https://buildvoyage.com/products/eyrove — تایید: 2026-12-07
+- **FLUX.2 [klein] 4B** — https://huggingface.co/black-forest-labs/FLUX.2-klein-4B — وزن‌های باز مدل تصویر FLUX.2 klein 4B از Black Forest Labs با لایسنس Apache 2.0؛ تولید و ویرایش عکس از متن و چند تصویر مرجع، بدون حساب، بدون کردیت و بدون سقف روزانه؛ استفاده تجاری مجاز؛ نیاز به حدود ۱۳ گیگابایت VRAM (ComfyUI یا Diffusers) — منبع: https://aifree.dev/offer/flux-2-klein-4b-open-image-model — تایید: 2026-12-08
+- **FastImg** — https://fastimg.ai — ساخت عکس AI رایگان در مرورگر، بدون ثبت‌نام و بدون واترمارک — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
+- **Flux Image AI** — https://www.fluximageai.com/ — پلن رایگان ۰ دلار: ۱۰ کردیت رایگان برای هفته اول، بدون واترمارک و با لایسنس تجاری — منبع: https://www.betterlaunch.co/product/flux-image-ai — تایید: 2026-12-07
+- **FreeAIGenerator** — https://freeaigenerator.ai — ساخت عکس و ویدیو با AI با ۳۰ کردیت آزمایشی یک‌باره بعد از تایید ایمیل، بدون کارت — ⚠️ ۷ روز اعتبار دارد — عکس و ویدیو — منبع: https://aifree.dev/offer/freeaigenerator-trial-credits — تایید: 2026-12-05
+- **Higgsfield** — https://higgsfield.ai — ساخت عکس و ویدیو با AI با ۱۰ کردیت رایگان موقع ثبت‌نام — ⚠️ تریال ۳ روزه MCP داخل Claude کارت می‌خواهد و اگر لغو نکنی پولی می‌شود — عکس و ویدیو — منبع: https://aliteq.com/higgsfield-free-trial — تایید: 2026-12-05
+- **Idea Maker AI** — https://ideamaker.ai — ساخت عکس و ویدیو نامحدود و رایگان روی مک خود کاربر با مدل‌های باز FLUX 3 Image Klein (عکس) و LTX-2.5 (کلیپ ۱۰ ثانیه‌ای 720p با صدا)؛ بدون کردیت و بدون اشتراک — عکس و ویدیو (همچنین: https://ideamaker.ai/vi/blog/tao-video-ai-mien-phi-khong-gioi-han) — منبع: https://ideamaker.ai/vi/blog/tao-anh-ai-mien-phi — تایید: 2026-12-08
 - **ImagEditorAI** — https://imageditorai.com/ — ویرایش عکس با جمله متنی، بدون ثبت‌نام؛ مهمان روزانه ۳ کردیت و حساب رایگان روزانه ۹ کردیت، دانلود بدون واترمارک — منبع: https://www.dotstore.io/launches/2026-w50/image-editor-ai — تایید: 2026-12-07
+- **ImgCutout** — https://www.imgcutout.com — حذف پس‌زمینه عکس با مدل متن‌باز ormbg در مرورگر؛ کاملاً رایگان، بدون حساب، بدون واترمارک، بدون سقف روزانه، خروجی PNG شفاف با کیفیت کامل؛ حالت دسته‌ای تا ۱۰۰ عکس — منبع: https://aifree.dev/offer/imgcutout-free-background-remover — تایید: 2026-12-08
+- **Openverse** — https://openverse.org — بیش از ۸۰۰ میلیون عکس و ۵٫۲ میلیون فایل صوتی؛ بدون کلید — منبع: https://openverse.org — تایید: 2026-12-05
+- **Orylia** — https://orylia.ai — روزی ۲۰ عکس بدون ثبت‌نام با مدل خانگی؛ با ورود گوگل/گیت‌هاب ۲۰۰ کردیت در مجموع (۵۰ در روز)؛ ۴۰+ مدل در یکجا — منبع: https://aiymao.com/guides/free-ai-image-generators-guide/ — تایید: 2026-12-08
+- **Pexels** — https://www.pexels.com — عکس و ویدیوی رایگان؛ صدور کلید API جدید متوقف شده — ⚠️ صدور کلید جدید از اوایل اکتبر ۲۰۲۶ متوقف شده — عکس و ویدیو — منبع: https://www.pexels.com — تایید: 2026-12-05
+- **Picsum Photos** — https://picsum.photos — عکس جایگزین؛ بدون کلید — منبع: https://picsum.photos — تایید: 2026-12-05
+- **Pixabay** — https://pixabay.com — بیش از ۶٫۲ میلیون فایل؛ API با ۱۰۰ درخواست در ۶۰ ثانیه — عکس و ویدیو — منبع: https://pixabay.com — تایید: 2026-12-05
+- **Raphael AI** — https://raphael.app — بدون ثبت‌نام؛ روزی ۱۰ کردیت سریع + صف کند نامحدود؛ سقف 1024px، واترمارک در رایگان — منبع: https://freeai.me/best/free-ai-image-generators — تایید: 2026-12-08
+- **Sketchly** — https://sketchly.me — ساخت لوگوی AI با ۲ ساخت رایگان بدون کارت — ⚠️ تصحیح: سایت فقط ۲ ساخت رایگان می‌دهد نه ۵۰ لوگو در ماه؛ کد GETFREE پلن Starter را یک ماه رایگان می‌کند — منبع: https://t.me/alstack — تایید: 2026-12-05
+- **Sociaro — Kling Week** — https://sociaro.com/kling-week — ۷ تا ۱۳ دسامبر ۲۰۲۶، هر سازمان ۵۰۰ تولید رایگان تصویر با Kling Image 4.0 روی API نسخه ۲ — منبع: https://ai.jishu5.com — تایید: 2026-12-08
+- **SparkPix** — https://sparkpix.ai/ — ویرایش عکس با دستور متنی؛ ۵ کردیت رایگان اول + ۱ کردیت روزانه — ⚠️ خروجی‌های آزمایشی واترمارک دارند — منبع: https://letslaunch.today/product/sparkpix — تایید: 2026-12-07
+- **Unsplash** — https://unsplash.com — عکس رایگان با API؛ دمو ۵۰ درخواست در ساعت، بعد از تایید ۱٬۰۰۰ در ساعت — منبع: https://unsplash.com — تایید: 2026-12-05
+- **Veida AI** — https://veida.ai/ — ساخت و ویرایش عکس با مدل خانگی Veida AI Image v1 کاملاً نامحدود و رایگان با ورود گوگل، بدون کارت — منبع: https://www.dotstore.io/launches/2026-w50/veida-ai — تایید: 2026-12-07
+- **Vogoo** — https://vogoo.ai — مدل تازهٔ FLUX 3.1 (۳ دسامبر)؛ ۲۰ کردیت ثبت‌نام = یک عکس 1K؛ دانلود بدون واترمارک — منبع: https://vogoo.ai/flux-3-1-image — تایید: 2026-12-08
+- **Wikimedia Commons** — https://commons.wikimedia.org — آرشیو عکس و رسانه؛ API بدون کلید، فقط User-Agent لازم است — عکس و ویدیو — منبع: https://commons.wikimedia.org — تایید: 2026-12-05
+- **ngini** — https://ngini.com — روزی ۳ عکس بدون ثبت‌نام و بدون واترمارک؛ با ورود روزی ۶ کردیت — منبع: https://aiymao.com/guides/free-ai-image-generators-guide/ — تایید: 2026-12-08
+- **plimo.ai** — https://plimo.ai — عکس/ویدیوی AI رایگان، بدون ثبت‌نام و بدون واترمارک؛ عکس و ویدیوی AI رایگان بدون ثبت‌نام و بدون واترمارک؛ با ثبت‌نام ۱۰۰ کردیت یک‌باره — ⚠️ استفاده تجاری عضویت می‌خواهد؛ نتایج بدون عضویت ۷ روز نگه داشته می‌شوند — عکس و ویدیو — منبع: https://plimo.ai — تایید: 2026-12-05
+- **toooools.app** — https://toooools.app — تبدیل دودل/عکس به افکت طراحی گرافیکی، بدون ثبت‌نام، آنی رایگان — ⚠️ با curl بلاک شد، با مرورگر تایید نشده — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
+
+## ویدیو (38)
+
+- **1min.ai** — https://1min.ai — پلتفرم همه‌کاره AI؛ ۱۵٬۰۰۰ کردیت رایگان روزانه با ورود روزانه، تبدیل عکس به ویدیو (Kling / Veo 3.1 / Seedance) بدون نیاز به ثبت‌نام و بدون واترمارک — عکس و ویدیو — منبع: https://1min.ai/vi/image-to-video-ai-free-unlimited — تایید: 2026-12-08
+- **Ad Films** — https://adfilms.site — هاست ویدیو بدون تبلیغ و سایت شخصی رایگان با ۵۰۰ مگ فضا و ساب‌دامین adfilms.site — منبع: https://adfilms.site — تایید: 2026-12-05
+- **Avatarity** — https://avatarity.dev — پلن Free با رندر نامحدود Veo 3.1 Lite و Nano Banana (۱ رندر هم‌زمان) در استودیو و REST API، بدون کارت — ⚠️ رایگان بودنش موقتی به نظر می‌رسد («برای چند هفته») — عکس و ویدیو — منبع: https://t.me/aiclub_id — تایید: 2026-12-05
+- **Coverr** — https://coverr.co — ویدیوی رایگان؛ API با ۱٬۰۰۰ تماس رایگان در ماه — منبع: https://coverr.co — تایید: 2026-12-05
+- **Dareful** — https://dareful.com — ویدیوی 4K و HD سینمایی؛ لایسنس CC BY 4.0 — منبع: https://dareful.com — تایید: 2026-12-05
+- **Descript** — https://www.descript.com — ادیت ویدیو و صدا با متن؛ تیر رایگان — منبع: https://www.descript.com — تایید: 2026-12-05
+- **Dreamina** — https://dreamina.capcut.com — ساخت ویدیو با AI؛ تیر رایگان روزانه — منبع: https://dreamina.capcut.com — تایید: 2026-12-05
+- **Dubtitle** — https://dubtitle.com/ — دوبله ویدیو به ۸۴ زبان با کلون صدا؛ تریال ۷ روزه رایگان با ۵ دقیقه دوبله — ⚠️ ویدیوها در تریال واترمارک دارند — منبع: https://www.betterlaunch.co/product/dubtitle — تایید: 2026-12-07
+- **FXI Studio** — https://fxi.studio — ۶۵ کردیت رایگان بدون کارت؛ ۳ ویدیوی رایگان 480p یا حدود ۱۶ عکس با استفاده تجاری آزاد — عکس و ویدیو — منبع: https://fxi.studio — تایید: 2026-12-05
+- **Flashloop** — https://flashloop.ai — پلن رایگان ندارد اما کد FREE1K در FAQ خود سایت ۱٬۰۰۰ کردیت می‌دهد؛ واقع‌بینانه فقط برای ۲–۵ عکس یا یک کلیپ ۴ ثانیه‌ای Veo 3.1 کافی است — منبع: https://x.com/flashloop_ai — تایید: 2026-12-08
+- **Genjutsu Generator** — https://genjutsugenerator.com — رپر مستقل مدل Genjutsu هیگزفیلد؛ ۸۰ کردیت راه‌اندازی (۷ دسامبر) = یک ویدیوی ۱۵ ثانیه‌ای 480p؛ واترمارک‌دار، ۳۰ روزه — منبع: https://buildvoyage.com/products/genjutsu-ai-vid — تایید: 2026-12-08
+- **Gling** — https://www.gling.ai — ادیت خودکار ویدیو؛ تیر رایگان — منبع: https://www.gling.ai — تایید: 2026-12-05
+- **GoEnhance** — https://goenhance.ai — ۳۰ توکن یک‌باره ثبت‌نام ≈ یک کلیپ ۵ ثانیه‌ای 480p؛ واترمارک کوچک، استفاده شخصی — منبع: https://www.goenhance.ai/blog/best-free-image-to-video-ai-generators — تایید: 2026-12-08
+- **Google Flow** — https://labs.google/fx/tools/flow — ساخت ویدیو با Veo 3.1؛ ۵۰ کردیت در روز — ⚠️ Veo 3.1 Fast و Quality در ۵ دسامبر بازنشسته شدند؛ فقط Lite مانده — منبع: https://labs.google/fx/tools/flow — تایید: 2026-12-05
+- **Higgsfield Isekai** — https://higgsfield.ai/isekai-intro — عکس خودت را در صحنه کارتونی/انیمه می‌گذارد؛ ۲ ویدیوی اول رایگان — منبع: https://x.com/ginipigi/status/2128512989552906479 — تایید: 2026-12-03
 - **Instagram Edits for Mac** — https://www.instagram.com/edits — ادیت ویدیو اینستاگرام؛ رایگان، 4K، بدون واترمارک؛ فقط مک M1 به بالا — منبع: https://www.instagram.com/edits — تایید: 2026-12-05
+- **JoggAI** — https://jogg.ai — ساخت ویدیو با آواتار واقعی‌نما و بیش از ۲۰ صدای ویتنامی؛ ۲۰۰ کردیت آزمایشی رایگان در ۳۱ روز، بدون کارت (همچنین: https://jogg.ai/pricing) — منبع: https://funova.ai/ai-lam-video-tu-hinh-anh/ — تایید: 2026-12-08
 - **Kapwing** — https://www.kapwing.com — ادیت ویدیو آنلاین؛ تیر رایگان — منبع: https://www.kapwing.com — تایید: 2026-12-05
 - **Kling AI** — https://kling.ai — پلن Basic صفر دلار با ۶۶ کردیت رایگان در ماه با هر بار لاگین و ساخت ویدیو با AI — ⚠️ بدون استفاده تجاری و با واترمارک — منبع: https://x.com/AIPICVIDEO/status/2129104734703190334 — تایید: 2026-12-05
 - **LoreMotion** — https://loremotion.com — ساخت ویدیوی AI نامحدود و رایگان، بدون واترمارک (یک تبلیغ کوتاه برای هر ویدیو)، ۷۲۰p با صدا — ⚠️ ویدیوهای رایگان فقط ۴۸ ساعت نگه داشته می‌شوند — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
-- **MaaC** — https://github.com/tksuns12/maac — زبان موسیقی متنی و DAW متن‌باز (Apache-2.0) با Rust که نت متنی را به WAV تبدیل می‌کند؛ پشتیبانی VST3/Clap — منبع: https://news.ycombinator.com/item?id=50789370 — تایید: 2026-12-07
-- **Meshy** — https://www.meshy.ai — ۱۰۰ کردیت در ماه — منبع: https://meshy.ai — تایید: 2026-12-05
+- **Magi2Free** — https://magi2free.com — ۴۰ کردیت خوش‌آمد با ورود گوگل، بدون کارت = یک کلیپ ۴ ثانیه‌ای 1080p مدل MAGI-2 با صدای هم‌زمان — منبع: https://buildvoyage.com/products/magi2free — تایید: 2026-12-08
 - **Mixkit** — https://mixkit.co — ویدیوی HD و 4K بدون واترمارک؛ دانلود نامحدود — منبع: https://mixkit.co — تایید: 2026-12-05
-- **MusicGenerate.ai** — https://musicgenerate.ai — آهنگ کامل با خواننده رایگان و بدون ثبت‌نام و بدون واترمارک؛ استفاده تجاری مجاز — منبع: https://musicgenerate.ai — تایید: 2026-12-05
-- **Nota** — https://github.com/nota-daw/nota — استودیوی موسیقی رایگان اوپن‌سورس؛ ~۳۵ ساز و افکت داخلی + VST3؛ بدون اشتراک و اکانت — منبع: https://x.com/bodhieco/status/2129117320224153641 — تایید: 2026-12-05
-- **Openverse** — https://openverse.org — بیش از ۸۰۰ میلیون عکس و ۵٫۲ میلیون فایل صوتی؛ بدون کلید — منبع: https://openverse.org — تایید: 2026-12-05
 - **OpusClip** — https://www.opus.pro — برش خودکار ویدیو به کلیپ کوتاه؛ تیر رایگان — منبع: https://www.opus.pro — تایید: 2026-12-05
-- **Pexels** — https://www.pexels.com — عکس و ویدیوی رایگان؛ صدور کلید API جدید متوقف شده — ⚠️ صدور کلید جدید از اوایل اکتبر ۲۰۲۶ متوقف شده — منبع: https://www.pexels.com — تایید: 2026-12-05
-- **Picsum Photos** — https://picsum.photos — عکس جایگزین؛ بدون کلید — منبع: https://picsum.photos — تایید: 2026-12-05
-- **Pitch** — https://pitch.com — ساخت اسلاید؛ ۵۰۰ کردیت AI یک‌باره رایگان — منبع: https://pitch.com — تایید: 2026-12-05
-- **Pixabay** — https://pixabay.com — بیش از ۶٫۲ میلیون فایل؛ API با ۱۰۰ درخواست در ۶۰ ثانیه — منبع: https://pixabay.com — تایید: 2026-12-05
-- **Presentations.ai** — https://www.presentations.ai — ساخت اسلاید با AI؛ پلن Starter با ۴۰۰ کردیت رایگان — منبع: https://www.presentations.ai — تایید: 2026-12-05
-- **Rev AI** — https://www.rev.ai — رونویسی صدا؛ ۵ ساعت رایگان — منبع: https://www.rev.ai — تایید: 2026-12-05
+- **Plazmapunk** — https://plazmapunk.com — موزیک‌ویدیوی واکنش‌گر به صدا؛ ۲۰۰ کردیت رایگان ثبت‌نام، بدون کارت؛ فقط 4:3، واترمارک‌دار — منبع: https://www.hookstudio.ai/blog/best-ai-music-video-generators — تایید: 2026-12-08
 - **Runway** — https://runwayml.com — ساخت ویدیو با AI؛ تیر رایگان — منبع: https://runwayml.com — تایید: 2026-12-05
 - **ShortsHero** — https://www.shortshero.com/tools/x-spaces-to-video — تبدیل اسپیس X به کلیپ عمودی؛ حساب رایگان ۳۰ دقیقه ویدیو + ۱۰ خروجی، بدون کارت — منبع: https://www.shortshero.com/tools/x-spaces-to-video — تایید: 2026-12-05
-- **Sketchly** — https://sketchly.me — ساخت لوگوی AI با ۲ ساخت رایگان بدون کارت — ⚠️ تصحیح: سایت فقط ۲ ساخت رایگان می‌دهد نه ۵۰ لوگو در ماه؛ کد GETFREE پلن Starter را یک ماه رایگان می‌کند — منبع: https://t.me/alstack — تایید: 2026-12-05
-- **Slidesgo** — https://slidesgo.com — قالب اسلاید رایگان — منبع: https://slidesgo.com — تایید: 2026-12-05
-- **Sloyd** — https://sloyd.ai — ساخت مدل سه‌بعدی با AI؛ پلن Guest با روزی ۱ تولید — منبع: https://sloyd.ai — تایید: 2026-12-05
-- **Soundverse** — https://www.soundverse.ai/ — پلن رایگان ۱٬۰۰۰ توکن آزمایشی یک‌باره، حدود ۳ آهنگ کامل با دانلود MP3 — منبع: https://www.soundverse.ai/blog/article/best-free-suno-alternative — تایید: 2026-12-07
-- **SparkPix** — https://sparkpix.ai/ — ویرایش عکس با دستور متنی؛ ۵ کردیت رایگان اول + ۱ کردیت روزانه — ⚠️ خروجی‌های آزمایشی واترمارک دارند — منبع: https://letslaunch.today/product/sparkpix — تایید: 2026-12-07
-- **Speechmatics** — https://www.speechmatics.com — رونویسی صدا؛ ۱۰۰ دلار کردیت رایگان، ۱۲ ماه اعتبار، حدود ۸۳۳ ساعت — منبع: https://www.speechmatics.com — تایید: 2026-12-05
-- **Synsay** — https://x.com/synsayai/status/2129083941013614807 — فقط تست ۱۴ روزه Pro؛ پلن رایگان ندارد — ⚠️ فقط ۱۴ روز تست رایگان Pro است و پلن رایگان ندارد — منبع: https://x.com/synsayai/status/2129083941013614807 — تایید: 2026-12-05
 - **TapNow Cinemap** — https://app.tapnow.ai/ — با حرف زدن دنیای سه‌بعدی برای ویدیوی AI می‌سازد؛ ۲۰۰ کردیت ثبت‌نام + هفته اول Cinemap رایگان؛ پلن رایگان با ۲۰۰ Tapies هنگام ثبت‌نام و حدود ۴۰ در هفته؛ Cinemap هفت روز اول رایگان — ⚠️ کد FWG95P تست نشده؛ کد FWG95P؛ فروش Creative OS 2.0 فقط تخفیف است نه رایگان — منبع: https://x.com/VibeEverything/status/2128462444926538088 — تایید: 2026-12-05
-- **Tencent Hunyuan3D** — https://hunyuan.tencent.com — مدل سه‌بعدی تنسنت؛ وب‌اپ رایگان با روزی ۵ مدل؛ API با ۲۰۰ کردیت یک‌باره و ۱ سال اعتبار — منبع: https://hunyuan.tencent.com — تایید: 2026-12-05
-- **The Sandbox Studio** — https://www.sandbox.game — ساخت و انتشار بازی رایگان؛ سازنده تا ۲۸ فوریه ۲۰۲۷، ۱۰۰٪ درآمدش را نگه می‌دارد — منبع: https://www.sandbox.game — تایید: 2026-12-05
-- **Treblo** — https://treblo.com — ساخت آهنگ با AI، نامحدود و بدون کردیت و سقف روزانه، دانلود در همه فرمت‌ها، بدون کارت — ⚠️ تیم ۴–۵ نفره با تبلیغ و پلن Pro سرپا مانده؛ این سخاوت ممکن است دائمی نباشد — منبع: http://axtrivc.com/2026/12/06/freebie-daily-2026-12-06/ — تایید: 2026-12-06
 - **TubeHaus** — https://github.com/biolend83/tubehaus — کلاینت خصوصی یوتیوب رایگان اوپن‌سورس؛ بدون اکانت گوگل، بدون تبلیغ و بدون ردیابی — ⚠️ پروژه جوان و بتا؛ فقط از ریپوی رسمی دانلود کن (نسخه‌های جعلی دارد) — منبع: https://x.com/bodhieco/status/2129117320224153641 — تایید: 2026-12-05
-- **Unsplash** — https://unsplash.com — عکس رایگان با API؛ دمو ۵۰ درخواست در ساعت، بعد از تایید ۱٬۰۰۰ در ساعت — منبع: https://unsplash.com — تایید: 2026-12-05
-- **Veida AI** — https://veida.ai/ — ساخت و ویرایش عکس با مدل خانگی Veida AI Image v1 کاملاً نامحدود و رایگان با ورود گوگل، بدون کارت — منبع: https://www.dotstore.io/launches/2026-w50/veida-ai — تایید: 2026-12-07
 - **Videvo** — https://videvo.net — کلیپ ویدیویی و موزیک و افکت صوتی رایگان — ⚠️ فری‌پیک آن را خریده و سایت حالا به کتابخانه ویدیویی فری‌پیک ریدایرکت می‌شود؛ لایسنس هر فایل را جداگانه بخوان — منبع: https://videvo.net — تایید: 2026-12-05
 - **Vidney (MAGI-2)** — https://vidney.ai/magi-2 — حساب تازه ۶ تا ۳۰ کردیت رایگان می‌گیرد؛ یک کلیپ ۴ تا ۵ ثانیه‌ای MAGI-2 با کیفیت 1080p و صدا، بدون کارت — ⚠️ ایران (IR) در لیست مناطق بدون کردیت است و صفر کردیت می‌گیرد؛ دانلود رایگان واترمارک دارد و فقط ۷ روز بعد از ثبت‌نام فرصت است — منبع: http://axtrivc.com/2026/12/06/freebie-daily-2026-12-06/ — تایید: 2026-12-06
 - **Vidu** — https://vidu.com — ساخت ویدیو با AI؛ تیر رایگان روزانه — منبع: https://vidu.com — تایید: 2026-12-05
+- **Viggle** — https://viggle.ai — ساخت ویدیوی رقص/میم با تعویض کاراکتر و حرکت؛ کردیت رایگان روزانه (ویدیوی Mix با واترمارک، ۵ دقیقه Real-Time Swap، نگهداری فایل ۷ روز) (همچنین: https://viggle.ai/pricing) — منبع: https://funova.ai/ai-lam-video-tu-hinh-anh/ — تایید: 2026-12-08
 - **Vizard** — https://vizard.ai — برش ویدیو به کلیپ با AI؛ تیر رایگان — منبع: https://vizard.ai — تایید: 2026-12-05
+- **Vmake** — https://vmake.ai — پلن رایگان با ۲۰ کردیت AI در روز، بدون کارت؛ ساخت تبلیغ UGC، ویدیوی سخنگو و کلیپ محصول با Sora 2 و Veo 3.1 و Seedance و Kling؛ ابزارهای رایگان حذف پس‌زمینه، ارتقای کیفیت، زیرنویس و تامنیل؛ کردیت روزانه فقط همان روز اعتبار دارد — منبع: https://aicredits.tech/blog/free-ai-credits-claim-december-2026 — تایید: 2026-12-08
 - **Vmaker AI Subtitle Generator** — https://www.vmaker.ai — ساخت زیرنویس با AI؛ ۲۰ دقیقه در ماه رایگان — منبع: https://www.vmaker.ai — تایید: 2026-12-05
-- **VoiceStudio** — https://github.com/debpalash/VoiceStudio — جایگزین محلی رایگان ElevenLabs: کلون صدا از نمونه ۳ ثانیه‌ای، ۶۴۶ زبان، AGPL-3.0 — منبع: https://github.com/debpalash/VoiceStudio — تایید: 2026-12-05
-- **Wikimedia Commons** — https://commons.wikimedia.org — آرشیو عکس و رسانه؛ API بدون کلید، فقط User-Agent لازم است — منبع: https://commons.wikimedia.org — تایید: 2026-12-05
-- **Xiaomi MiMo TTS** — https://mimo.mi.com — ۳ مدل رایگان: سنتز صدا، کلون صدا، طراحی تمبر صوتی؛ با ثبت‌نام کلید می‌گیری — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
-- **Yangopen** — https://yangopen.com — تبدیل متن به صدای ویتنامی رایگان: ۲۰ هزار کاراکتر در روز بدون حساب، ۲۰۰ هزار با حساب؛ ۲ صدای رایگان — منبع: https://yangopen.com — تایید: 2026-12-05
-- **aiimageto3d.net** — https://aiimageto3d.net — عکس به سه‌بعدی؛ ۲۴ کردیت ثبت‌نام — منبع: https://aiimageto3d.net — تایید: 2026-12-05
 - **fal.ai** — https://fal.ai — ران‌های رایگان MiniMax H3 Max؛ کلیپ ۵ ثانیه‌ای ۷۶۸p با صدای هم‌زمان، بدون کارت — منبع: https://aifree.dev/offer/freeaigenerator-trial-credits — تایید: 2026-12-05
+- **upsampler.com** — https://upsampler.com — ساخت ویدیو با AI بدون ثبت‌نام و بدون واترمارک؛ حدود ۳ کلیپ ۲ ثانیه‌ای در روز رایگان — منبع: https://upsampler.com — تایید: 2026-12-05
+- **Freebeat AI** — https://freebeat.ai — ساخت موزیک‌ویدیو با AI؛ ۵۰۰ کردیت رایگان، بدون کارت و خروجی بدون حق نشر — منبع: https://www.instagram.com/freebeat.ai — تایید: 2026-12-05
+
+## سه‌بعدی و طراحی (12)
+
+- **Hexby.ai** — https://hexby.ai — ابزار AI؛ لانچ ۵ دسامبر — منبع: https://hexby.ai — تایید: 2026-12-05
+- **Meshy** — https://www.meshy.ai — ۱۰۰ کردیت در ماه — منبع: https://meshy.ai — تایید: 2026-12-05
+- **Pitch** — https://pitch.com — ساخت اسلاید؛ ۵۰۰ کردیت AI یک‌باره رایگان — منبع: https://pitch.com — تایید: 2026-12-05
+- **Presentations.ai** — https://www.presentations.ai — ساخت اسلاید با AI؛ پلن Starter با ۴۰۰ کردیت رایگان — منبع: https://www.presentations.ai — تایید: 2026-12-05
+- **Slidesgo** — https://slidesgo.com — قالب اسلاید رایگان — منبع: https://slidesgo.com — تایید: 2026-12-05
+- **Sloyd** — https://sloyd.ai — ساخت مدل سه‌بعدی با AI؛ پلن Guest با روزی ۱ تولید — منبع: https://sloyd.ai — تایید: 2026-12-05
+- **Tencent Hunyuan3D** — https://hunyuan.tencent.com — مدل سه‌بعدی تنسنت؛ وب‌اپ رایگان با روزی ۵ مدل؛ API با ۲۰۰ کردیت یک‌باره و ۱ سال اعتبار — منبع: https://hunyuan.tencent.com — تایید: 2026-12-05
+- **The Sandbox Studio** — https://www.sandbox.game — ساخت و انتشار بازی رایگان؛ سازنده تا ۲۸ فوریه ۲۰۲۷، ۱۰۰٪ درآمدش را نگه می‌دارد — منبع: https://www.sandbox.game — تایید: 2026-12-05
+- **aiimageto3d.net** — https://aiimageto3d.net — عکس به سه‌بعدی؛ ۲۴ کردیت ثبت‌نام — منبع: https://aiimageto3d.net — تایید: 2026-12-05
 - **image-to-3d.app** — https://image-to-3d.app — عکس به سه‌بعدی؛ ثبت‌نام ۱۰۰ کردیت با ۳۰ روز اعتبار — ⚠️ کردیت فقط ۳۰ روز اعتبار دارد — منبع: https://image-to-3d.app — تایید: 2026-12-05
 - **imageto3d.com** — https://imageto3d.com — عکس به مدل سه‌بعدی؛ روزی ۳ مدل رایگان، بدون حساب و بدون کارت — منبع: https://imageto3d.com — تایید: 2026-12-05
-- **navid.me** — https://navid.me/free-tools/ai-music-generator — روزی ۶ آهنگ رایگان تا ۵ دقیقه بدون حساب و بدون واترمارک؛ استفاده تجاری مجاز — منبع: https://navid.me/free-tools/ai-music-generator — تایید: 2026-12-05
-- **plimo.ai** — https://plimo.ai — عکس/ویدیوی AI رایگان، بدون ثبت‌نام و بدون واترمارک؛ عکس و ویدیوی AI رایگان بدون ثبت‌نام و بدون واترمارک؛ با ثبت‌نام ۱۰۰ کردیت یک‌باره — ⚠️ استفاده تجاری عضویت می‌خواهد؛ نتایج بدون عضویت ۷ روز نگه داشته می‌شوند — منبع: https://plimo.ai — تایید: 2026-12-05
 - **three.ws** — https://three.ws — متن به مدل سه‌بعدی؛ نسخه ۳۰ نوامبر ۲۰۲۶ — منبع: https://three.ws — تایید: 2026-12-05
-- **toooools.app** — https://toooools.app — تبدیل دودل/عکس به افکت طراحی گرافیکی، بدون ثبت‌نام، آنی رایگان — ⚠️ با curl بلاک شد، با مرورگر تایید نشده — منبع: http://axtrivc.com/2026/12/04/freebie-daily-2026-12-04/ — تایید: 2026-12-04
-- **upsampler.com** — https://upsampler.com — ساخت ویدیو با AI بدون ثبت‌نام و بدون واترمارک؛ حدود ۳ کلیپ ۲ ثانیه‌ای در روز رایگان — منبع: https://upsampler.com — تایید: 2026-12-05
 
 ## کانال‌های تلگرام (65)
 
@@ -1263,7 +1370,7 @@
 - **fanout.sh** — https://fanout.sh/ai/community — دایرکتوری ۶۳ اکانت ML/AI در X برای دنبال کردن — منبع: https://fanout.sh/ai/community — تایید: 2026-12-05
 - **pixverse** — https://x.com/pixverse — حساب رسمی PixVerse با مدل‌های رایگان مناسبتی؛ ساخت ویدیو با AI؛ تیر رایگان روزانه — ⚠️ مدل‌های رایگان مناسبتی تا ۳۰ نوامبر بود و تمام شد — منبع: https://x.com/pixverse — تایید: 2026-12-05
 
-## ردیاب‌ها (62)
+## ردیاب‌ها (63)
 
 - **AGI Hunt** — https://agihunt.info — ردیاب آفرها و ابزارهای AI — منبع: https://agihunt.info — تایید: 2026-12-05
 - **AI Khuyến Mãi** — https://aikhuyenmai.com/khuyen-mai-ai — سایت ویتنامی جمع‌آوری تخفیف و کردیت رایگان AI که هر روز به‌روز می‌شود — منبع: https://aikhuyenmai.com/khuyen-mai-ai — تایید: 2026-12-06
@@ -1280,6 +1387,7 @@
 - **LINUX DO** — https://linux.do — مهم‌ترین مرکز API رایگان چینی؛ بخش 福利羊毛 با تاپیک‌های نوامبر تا دسامبر ۲۰۲۶ — ⚠️ کلیدهای عمومی ظرف چند ساعت تمام می‌شوند — منبع: https://linux.do — تایید: 2026-12-04
 - **LMSpeed** — https://lmspeed.ai — ردیاب آفرها با ۳۱ پرووایدر و ۴۱ آفر — ⚠️ آپدیت ۳ دسامبر — منبع: https://lmspeed.ai — تایید: 2026-12-05
 - **LowEndTalk** — https://lowendtalk.com — انجمن اصلی VPS ارزان با قرعه‌کشی‌های نوامبر تا دسامبر ۲۰۲۶ — منبع: https://lowendtalk.com — تایید: 2026-12-04
+- **Nghiên AI (nghien.ai)** — https://nghien.ai — کامیونیتی آموزشی AI ویتنام با ۸۱۰٬۹۳۹ عضو (+۱۶٬۹۲۴ عضو جدید در ۷ روز) و فهرست پیشنهادهای رایگان/دانشجویی ابزارهای AI؛ منبع کشف پیشنهادهای تازه ویتنامی — منبع: https://nghien.ai — تایید: 2026-12-08
 - **PerkRadar** — https://github.com/luobinger/PerkRadar — داشبورد اوپن‌سورس و خودمیزبان که هر ۲ ساعت آفرهای رایگان را از ۷ منبع جمع می‌کند — ⚠️ توییت خارج از بازه (۱۰ نوامبر) ولی امروز زنده تایید شد — منبع: https://x.com/DeepTechTR/status/2120259930414272807 — تایید: 2026-11-10
 - **Perq** — https://perq.sh — ردیاب زنده کردیت‌ها و پروموهای تازه — منبع: https://perq.sh — تایید: 2026-12-04
 - **Persistia free-tier compute** — https://github.com/search?q=Persistia+free-tier+compute&amp;type=repositories — مرجع تیرهای رایگان محاسباتی؛ آپدیت ۲ آوریل — ⚠️ لینک مستقیم ریپو در فایل نبود؛ با سرچ گیت‌هاب پیداش کن — منبع: https://github.com/search?q=Persistia+free-tier+compute&amp;type=repositories — تایید: 2026-12-05
@@ -1328,22 +1436,26 @@
 - **vpstested.com** — https://vpstested.com — راهنمای عمیق VPS و هاست رایگان — منبع: https://vpstested.com — تایید: 2026-12-04
 - **wonderfulline.blogspot.com** — https://wonderfulline.blogspot.com — جمع‌بندی هفتگی منابع رایگان AI به زبان چینی — منبع: https://wonderfulline.blogspot.com — تایید: 2026-12-05
 
-## منقضی‌شده (44)
+## منقضی‌شده (50)
 
 - **000webhost** — https://www.000webhost.com — در فهرست مرده‌ها آمده است — منبع: https://www.000webhost.com — تایید: 2026-12-04
 - **APinex** — https://apinex.ai — ادعای رایگان دروغ است؛ نرو سراغش — ⚠️ کلاهبرداری: ادعای ۳ میلیون توکن در روز رایگان ولی سایت می‌گوید ۲۵ میلیون بعد از یک بار شارژ ۵ دلار؛ عددها چند بار عوض شده‌اند و هیچ هویت حقوقی ندارد؛ ۵ دلار نده — منبع: https://apinex.ai — تایید: 2026-12-05
 - **Ando Infer** — https://x.com/Ando_Inference/status/2129030234771280083 — ادعای ۴۸ ساعت رایگان مدل Inkling 2 Mini؛ هیچ منبعی (صفحه رسمی infer.andoai.xyz، اخبار، فهرست‌ها) پیشنهاد رایگانی را تایید نمی‌کند و سرویس از روز اول پولی (USDC در Arc) معرفی شده است؛ پنجره ادعایی حدود ۷ دسامبر ۰۵:۰۰ UTC گذشته — منبع: https://infer.andoai.xyz — تایید: 2026-12-07
+- **Antihost** — https://antihost.com — قرعه‌کشی LowEndTalk؛ شانس یک سال VPS رایگان + گیفت‌کارت ۲۰ دلاری روزانه؛ قرعه‌کشی ۳ VPS رایگان برای یک سال با Ryzen و تا ۱۶ گیگ رم؛ شرکت فقط با کامنت — ⚠️ قرعه‌کشی ۷ دسامبر؛ گیفت‌کارت ۲۰ دلاری روزانه تا ۶ دسامبر؛ قرعه‌کشی ۷ دسامبر و گیفت‌کارت روزانه تا ۶ دسامبر؛ همین روزها تمام می‌شود — منبع: https://t.me/lowendtalk_new — تایید: 2026-12-05
 - **Bing Search API** — https://www.microsoft.com/en-us/bing/apis — API سرچ بینگ بازنشسته شده است — ⚠️ ۲۰۲۵ بازنشسته شد — منبع: https://www.microsoft.com/en-us/bing/apis — تایید: 2026-12-04
 - **Brave Search API** — https://brave.com/search/api — پلن رایگان ندارد؛ فقط ۵ دلار کردیت ماهانه با کارت — ⚠️ پلن رایگان فوریه ۲۰۲۶ حذف شد؛ هر پلن ۵ دلار کردیت در ماه می‌دهد ولی کارت لازم است — منبع: https://brave.com/search/api — تایید: 2026-12-05
+- **ChatGPT Business** — https://openai.com — ماه اول رایگان — ⚠️ مهلت ثبت‌نام ۷ دسامبر؛ فقط workspaceهای تازه؛ ۲ برابر استفاده تا ۳۱ دسامبر — منبع: https://openai.com — تایید: 2026-12-05
 - **Cyclic** — https://www.cyclic.sh — در فهرست مرده‌ها آمده است — منبع: https://www.cyclic.sh — تایید: 2026-12-04
 - **DeepInfra** — https://deepinfra.com — دیگر tier رایگان ندارد — ⚠️ tier رایگان ندارد — منبع: https://deepinfra.com — تایید: 2026-12-04
 - **Deta** — https://deta.space — در فهرست مرده‌ها آمده است — منبع: https://deta.space — تایید: 2026-12-04
+- **Fireworks** — https://fireworks.ai — ترین رایگان مدل Glimmer 30B تا ۷ دسامبر — ⚠️ ترین رایگان مدل Glimmer 30B تا ۷ دسامبر بدون کارت — منبع: https://fireworks.ai — تایید: 2026-12-05
 - **Freenom** — https://www.freenom.com — دامین رایگان؛ سرویس از فوریه ۲۰۲۴ تعطیل شده — ⚠️ سرویس از فوریه ۲۰۲۴ مرده است — منبع: https://www.freenom.com — تایید: 2026-12-05
 - **Freshping** — https://www.freshping.io — مانیتور آپتایم؛ در مارس ۲۰۲۶ تعطیل شد — ⚠️ سرویس در مارس ۲۰۲۶ بسته شد — منبع: https://www.freshping.io — تایید: 2026-12-05
 - **GitHub Models** — https://github.com — قبلاً API رایگان داشت؛ بازنشسته شد؛ مدل‌های رایگان گیت‌هاب؛ در ۳۰ جولای ۲۰۲۶ تعطیل شد — ⚠️ بازنشسته ۳۰ ژوئیه ۲۰۲۶؛ در ۳۰ جولای ۲۰۲۶ کامل تعطیل شد — منبع: https://github.com — تایید: 2026-12-05
 - **Glitch** — https://glitch.com — در فهرست مرده‌ها آمده است — منبع: https://glitch.com — تایید: 2026-12-04
 - **Google Jules** — https://jules.google.com — ایجنت کدنویسی گوگل؛ در ۳۱ دسامبر ۲۰۲۶ تعطیل می‌شود — ⚠️ در ۳۱ دسامبر ۲۰۲۶ تعطیل می‌شود؛ نرو سراغش — منبع: https://jules.google.com — تایید: 2026-12-05
 - **Heroku Free** — https://www.heroku.com — تیر رایگان Heroku حذف شده است — منبع: https://www.heroku.com — تایید: 2026-12-04
+- **Hetzner Inference API** — https://inference.hetzner.com/v1 — Qwen3.6-35B و Qwen3.8-27B رایگان با کانتکست ۲۶۲ هزار — ⚠️ انقضا ۸ دسامبر ۲۰۲۶؛ بعدش پولی می‌شود؛ کلید آزمایش جدید دیگر صادر نمی‌شود، فقط اگر از قبل توکن داری — منبع: https://inference.hetzner.com/v1 — تایید: 2026-12-05
 - **HostNamaste** — https://hostnamaste.com — پروموی بلک‌فرایدی مرده؛ قرعه‌کشی VPS رایگان ۱ گیگی با اعلام برنده در ۵ دسامبر — ⚠️ پروموی بلک‌فرایدی و بونوس ۱ گیگ رم اضافه در ۳۰ نوامبر ۲۰۲۶ تمام شد — منبع: https://t.me/lowendtalk_new — تایید: 2026-12-05
 - **Hugging Face Inference** — https://huggingface.co — اینفرنس رایگان هاگینگ‌فیس؛ سهمیه رایگان ماهانه صفر شده — ⚠️ سهمیه رایگان ماهانه صفر شده — منبع: https://huggingface.co — تایید: 2026-12-05
 - **Inception Mercury** — https://inceptionlabs.ai — کاربر جدید نمی‌تواند بگیرد؛ API در ۲۸ دسامبر خاموش می‌شود؛ ۱۰۰ میلیون توکن رایگان فقط برای کاربران قدیمی؛ کاربر جدید نمی‌تواند بگیرد — ⚠️ تصحیح ۲۰۲۶-۱۲-۰۵: ثبت‌نام بسته شد؛ صفحه ثبت‌نام به لاگین برمی‌گردد و نوشته «New sign-ups for the Inception API are closed»؛ ۱۰۰ میلیون توکن رایگان فقط برای اکانت‌های قدیمی مانده؛ API در ۲۸ دسامبر ۲۰۲۶ خاموش می‌شود؛ تصحیح: ثبت‌نام بسته شد — ۱۰۰ میلیون توکن رایگان فقط برای اکانت‌های قدیمی مانده — منبع: https://axtrivc.com — تایید: 2026-12-05
@@ -1363,6 +1475,8 @@
 - **Qualia** — https://qualia.ai — ۵۰ ساعت GPU رایگان؛ تمام شد — ⚠️ ۲ دسامبر تمام شد — منبع: https://qualia.ai — تایید: 2026-12-05
 - **Relay.app** — https://relay.app — اتوماسیون؛ در سپتامبر ۲۰۲۶ تعطیل شد — ⚠️ در سپتامبر ۲۰۲۶ برای همیشه تعطیل شد — منبع: https://relay.app — تایید: 2026-12-05
 - **Storj** — https://www.storj.io — ذخیره‌سازی غیرمتمرکز؛ شرکت ورشکست شد (۲۶ جولای ۲۰۲۶) — ⚠️ ورشکستگی در ۲۶ جولای ۲۰۲۶؛ استفاده نکن — منبع: https://www.storj.io — تایید: 2026-12-05
+- **TRAE MiniMax M4** — https://code.minimax.io/docs/changelog — MiniMax-M4 در TRAE سه روز رایگان؛ کاربران تازه TRAE چین می‌توانند MiniMax M4 را بدون کردیت تا اواخر ۶ دسامبر استفاده کنند — ⚠️ تا ۶ دسامبر؛ بعد از ۶ دسامبر منقضی می‌شود، نه رایگان دائمی — منبع: https://www.facebook.com/promptsforai/posts/pfbid02gr7SsfC9TzV3r6r6BmBBt1rMgGqHfjoBHS2RLhXPKJ6RFotDmq6QUqKgfDXxos57l — تایید: 2026-12-05
+- **TRAE چین** — https://trae.ai — هر کد دعوت ۵۰۰ کردیت می‌دهد — ⚠️ دعوت؛ هر کد تا ۷ دسامبر — منبع: https://trae.ai — تایید: 2026-12-05
 - **Terminator (Aéza)** — https://terminator.aeza.net — سرور مجازی رایگان مستقیم در مرورگر که رسماً متوقف شده است — ⚠️ کانال خود Aéza در دایجست ژوئن ۲۰۲۶ نوشت سرویس رایگان رسماً متوقف شد — منبع: https://t.me/aezahost_ru — تایید: 2026-12-05
 - **VN91** — https://vn91.net — گیت‌وی LLM ویتنامی پولی ولی ارزان؛ کردیت رایگان ندارد — ⚠️ سایت خودش می‌گوید کردیت آزمایشی رایگان ندارد — فقط شارژ کوچک (۵۰ هزار دونگ ≈ ۲ دلار) — منبع: https://vn91.net/blog/api-ai-mien-phi-dung-thu — تایید: 2026-11-27
 - **ZCode — بسته آخر هفته ۱۰۰M توکن GLM-5.4** — https://zcode.z.ai — بسته یک‌باره آخر هفته (۴ تا ۷ دسامبر)؛ منقضی شد ۷ دسامبر ۲۰۲۶ ساعت ۰۱:۰۰ UTC؛ توکن‌های استفاده‌نشده سوختند — ⚠️ حدود ۸۸٪ کاربران در ۵ دسامبر گزارش کردند اصلاً نتوانسته‌اند آن را بگیرند؛ کارت شبانه ۳۰۰ میلیون توکن GLM-5.3-Flash جداگانه و هنوز زنده است — منبع: https://digintoai.com/en/articles/zcode-glm-5-4-weekend-100m-2026-12-04 — تایید: 2026-12-07
