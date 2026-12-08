@@ -6,7 +6,7 @@ const PROFILES = /*__PROFILES__*/[]; // [شناسه، نوع، نام، کارب
 const NOTE = /*__NOTE__*/"";
 const EXPIRED = CATS.indexOf('منقضی‌شده');
 const CAT_GROUPS = [
-  {t:'هوش مصنوعی', cats:['API و مدل AI']},
+  {t:'هوش مصنوعی', cats:['API و مدل AI', 'اخبار هوش مصنوعی']},
   {t:'هاست و دامنه', cats:['VPS و هاستینگ', 'دامین']},
   {t:'ابزار و آموزش', cats:['ابزار اوپن‌سورس', 'دوره و گواهی']},
   {t:'شبکه', cats:['VPN و پروکسی']},
