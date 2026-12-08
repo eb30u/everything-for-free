@@ -1,20 +1,24 @@
 # Everything for Free
 
-Persian (RTL) community list of free services and tools, live at
-https://everything4free.dpdns.org
+<div dir="rtl">
 
-- `index.html` — landing page (built from `src/landing-template.html`)
-- `everything-for-free.html` — the feed app (built from `src/feed-template.html`,
-  `src/feed-app.js` and `data/free-providers-raw.md`)
-- `rules.html` — posting rules and privacy (static)
-- `server/` — small auth API (accounts only); see `server/README.md`
+فهرست فارسی سرویس‌ها و ابزارهای رایگان. در فهرست جست‌وجو کنید، بر اساس دسته‌بندی جلو بروید و وضعیت گزارش‌شدهٔ هر مورد را پیش از مراجعه به سایت آن ببینید.
 
-Build and check (Python 3 only):
+**[مشاهدهٔ فهرست](https://everything4free.dpdns.org/everything-for-free.html)** · [راهنمای سایت](https://everything4free.dpdns.org) · [راهنمای مشارکت](CONTRIBUTING.fa.md)
+
+</div>
+
+## Run locally
+
+Open `index.html` for the introduction or `everything-for-free.html` to browse the directory. The feed is static. Sign-in and registration use the separate [account service](server/README.md).
+
+## Update the directory
+
+Edit the [provider list](data/free-providers-raw.md) to change entries. The [source templates](src/) control how the landing page and feed look. From the project root, build and check the generated pages with Python 3:
 
 ```bash
 python3 build.py
-python3 tests/check.py   # rebuilds first, then runs all checks
+python3 tests/check.py
 ```
 
-Pushing to `main` deploys to the live site within about 5 minutes.
-Full docs in Persian: `README.fa.md` and `CONTRIBUTING.fa.md`.
+The check rebuilds the pages before testing them. Pushing to `main` deploys the site. See the [Persian project guide](README.fa.md) for the file layout and deployment details.
