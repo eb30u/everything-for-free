@@ -22,13 +22,15 @@ const SYSTEM = {id:'sys', name:'Everything for Free', handle:'eff', system:true,
 const SOURCES = PROFILES.map(r => ({id:'src_' + r[0], handle:r[0], kind:r[1], name:r[2], user:r[3], host:r[4], link:r[5], bio:r[6], source:true, joined:'2026-12-05'}));
 const SOURCE_BY_ID = new Map(SOURCES.map(s => [s.id, s]));
 
-/* زمان پست‌های اولیه همان تاریخ تایید است؛ داخل یک روز، دسته‌ها یکی‌درمیان می‌آیند */
+/* زمان پست‌های اولیه همان تاریخ تایید است؛ داخل یک روز، دسته‌ها یکی‌درمیان می‌آیند.
+   rk رتبهٔ آیتم در دسته‌اش است (ترتیب فایل خام = بهترین اول)؛ مرتب‌سازی «بهترین» با آن کار می‌کند. */
 const SEED = (() => {
-  const k = {};
+  const k = {}, kc = {};
   return RAW.map((r, i) => {
     const g = r[5] + '|' + r[6], rank = k[g] = (k[g] ?? -1) + 1;
+    const crk = kc[r[6]] = (kc[r[6]] ?? -1) + 1;
     return {id:'s' + (i + 1), author: r[9] >= 0 ? SOURCES[r[9]].id : 'sys', name:r[0], url:r[1], desc:r[2], warn:r[3] || '',
-      src: r[4] === 0 ? r[1] : r[4], verified:r[5], cat:r[6], st:ST_KEYS[r[7]], why:r[8] || '', blocked:r[10] === 1,
+      src: r[4] === 0 ? r[1] : r[4], verified:r[5], cat:r[6], st:ST_KEYS[r[7]], why:r[8] || '', blocked:r[10] === 1, rk:crk,
       ts: Date.parse(r[5] + 'T12:00:00Z') - (rank * CATS.length + r[6]) * 1000};
   });
 })();
@@ -376,7 +378,7 @@ function pagerHTML(page, pages, total, from, count, href){
 }
 
 /* ---------- فید ---------- */
-const F = {src:'all', sort:'new', st:'all', cat:-1, q:'', page:1};
+const F = {src:'all', sort:'best', st:'all', cat:-1, q:'', page:1};
 let feedKeyLast = null;
 const feedKey = () => [F.src, F.sort, F.st, F.cat, F.q].join('|');
 const feedHref = n => (F.src === 'following' ? '#/following' : '#/') + (n > 1 ? '?p=' + n : '');
@@ -386,6 +388,7 @@ let feedScroll = 0, justPosted = null;
 const hayCache = new Map();
 function hay(p){ let h = hayCache.get(p.id); if (h === undefined) { h = norm(p.name + ' ' + p.desc); hayCache.set(p.id, h); } return h; }
 function byTime(a, b){ return ((b.author.startsWith('a') ? 1 : 0) - (a.author.startsWith('a') ? 1 : 0)) || (b.ts - a.ts); } // پست کاربر همیشه بعد از گردآوری بایگانی است
+function byRank(a, b){ return ((b.author.startsWith('a') ? 1 : 0) - (a.author.startsWith('a') ? 1 : 0)) || ((a.rk ?? 1e9) - (b.rk ?? 1e9)) || byTime(a, b); } // بهترین اول: رتبهٔ آیتم در دسته‌اش (ترتیب فایل خام)
 function computeFeed(){
   let list = allPosts();
   if (F.src === 'following') { const fl = new Set(S.follows[S.current] || []), ft = new Set(myTopics()); list = list.filter(p => fl.has(p.author) || ft.has(p.cat)); }
@@ -393,7 +396,7 @@ function computeFeed(){
   if (F.st !== 'all') list = list.filter(p => status(p).k === F.st);
   const toks = norm(F.q).trim().split(/\s+/).filter(Boolean);
   if (toks.length) list = list.filter(p => { const h = hay(p); return toks.every(t => h.includes(t)); });
-  list.sort(F.sort === 'top' ? (a, b) => (views(b.id) - views(a.id)) || byTime(a, b) : byTime);
+  list.sort(F.sort === 'top' ? (a, b) => (views(b.id) - views(a.id)) || byTime(a, b) : F.sort === 'best' ? byRank : byTime);
   return list;
 }
 function personHTML(id){
@@ -892,7 +895,7 @@ $('#cmpForm').addEventListener('submit', e => {
   S.posts.unshift(post);
   if (!save()) { S.posts.shift(); try { localStorage.removeItem(IMGK + post.id); } catch (x) {} return; }
   $('#dlgCompose').close();
-  F.src = 'all'; F.sort = 'new'; F.cat = -1; F.q = ''; F.st = 'all'; F.page = 1; justPosted = post.id;
+  F.src = 'all'; F.sort = 'best'; F.cat = -1; F.q = ''; F.st = 'all'; F.page = 1; justPosted = post.id;
   renderFeed();
   if (curRoute.name !== 'feed' || curRoute.src !== 'all') { feedScroll = 0; location.hash = '#/'; } else window.scrollTo(0, 0);
   toast('در همین مرورگر ذخیره شد؛ فعلاً فقط خودت آن را می‌بینی');
